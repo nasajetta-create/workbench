@@ -482,7 +482,7 @@
   body[data-skin="D"] .dh-ver{margin:1rem 0 .4rem; text-align:center; font-size:.8rem; color:var(--sub); font-variant-numeric:tabular-nums;}
   body[data-skin="D"] .dh-tg{display:flex; flex-wrap:wrap; width:fit-content; max-width:100%; gap:1px; background:var(--sep); border:1px solid var(--sep); border-radius:.9rem; overflow:hidden;}
   body[data-skin="D"] .dh-tl{flex:0 0 13rem; display:flex; align-items:center; gap:.6rem; background:#fff; padding:.8rem 1rem; font-size:1rem; font-weight:700; cursor:pointer; min-width:0;}
-  @media (max-width:760px){ body[data-skin="D"] .dh-tg{width:100%;} body[data-skin="D"] .dh-tl{flex:1 1 9rem;} }
+  @media (max-width:900px){ body[data-skin="D"] .dh-tg{width:100%;} body[data-skin="D"] .dh-tl{flex:1 1 9rem;} }
   body[data-skin="D"] .dh-tl:hover{background:color-mix(in srgb, var(--navy) 6%, #fff);}
   body[data-skin="D"] .dh-tl .ic{width:1.35em; height:1.35em; color:var(--navy); flex:none;}
   body[data-skin="D"] .dh-tl small{display:block; font-size:.78rem; font-weight:400; color:var(--sub); margin-top:.1rem;}
@@ -574,7 +574,7 @@
   .ccsw > div{display:flex; gap:.45rem; flex-wrap:wrap;}
   .ccsw button{width:1.35rem; height:1.35rem; border-radius:50%; border:none;}
   .ccsw button.on{outline:2px solid var(--ink); outline-offset:2px;}
-  @media (max-width:760px){
+  @media (max-width:900px){
     body[data-skin="D"] .comac, body[data-skin="D"] .dmac{display:none;}
     body[data-skin="D"] .coios, body[data-skin="D"] .dios{display:block; margin-top:.4rem;}
     body[data-skin="D"] .ihd{display:flex; align-items:center; justify-content:space-between; margin:.3rem 0 .7rem;}
@@ -627,7 +627,7 @@
   .dpb{margin:.45rem 0 .2rem; display:flex;}
   body[data-skin="D"] .dpb .cpc{width:3rem !important; height:3rem !important; flex:none;}
   body[data-skin="D"] .dpb .cpc svg{width:100% !important; height:100% !important; max-width:none;}
-  body[data-skin="D"] .dpb .cpc b{font-size:.66rem !important;}
+  body[data-skin="D"] .dpb .cpc b{font-size:.6875rem !important;}
   .me-head h2{font-size:1.9rem; font-weight:800; margin:0 0 1rem;}
   .me-grid{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:1rem; align-items:start; margin-top:.4rem;}
   .me-col{display:flex; flex-direction:column; gap:1rem; min-width:0;}
@@ -675,16 +675,18 @@
     .me-row{gap:1rem;}
     .me-rgw{flex-direction:column;}
     .me-cd b{font-size:1.7rem;}
-    body[data-skin="D"] .dset{width:2.4rem; height:2.4rem; margin-left:auto;}
+  }
+  @media (max-width:900px){
+    body[data-skin="D"] .dset{width:2.75rem; height:2.75rem; margin-left:auto;}
   }
 
   /* 主題 D 手機 */
-  @media (max-width:760px){
+  @media (max-width:900px){
     body[data-skin="D"] .main{padding:0 1.1rem calc(2.5rem + env(safe-area-inset-bottom));}
     body[data-skin="D"] .dbar{display:contents;}
     body[data-skin="D"] .dhead{margin:0; padding-top:calc(.9rem + env(safe-area-inset-top)); justify-content:space-between;}
     body[data-skin="D"] .dq-t{display:none;}
-    body[data-skin="D"] .dquick{width:2.4rem; height:2.4rem; padding:0; justify-content:center; font-size:1.4rem; font-weight:300;}
+    body[data-skin="D"] .dquick{flex:none; width:2.75rem; height:2.75rem; min-width:2.75rem; padding:0; border-radius:50%; justify-content:center; font-size:1.4rem; font-weight:300;}
     body[data-skin="D"] .dtabs{position:sticky; top:0; z-index:25; margin:0 -1.1rem .4rem; padding:.7rem 1.1rem .6rem; gap:.2rem; justify-content:space-between;
       background:rgba(242,242,247,.92); -webkit-backdrop-filter:saturate(1.8) blur(14px); backdrop-filter:saturate(1.8) blur(14px);}
     body[data-skin="D"] .dtabs button{padding:.44rem .52rem; font-size:.84rem; font-weight:600; color:#6B6B70; background:#fff;}
@@ -754,7 +756,7 @@
     body[data-skin="D"] .cocat h3 .cocat-n{display:inline;}
     body[data-skin="D"] .corow{padding:.6rem 0; gap:.7rem;}
     body[data-skin="D"] .cpc{width:2.6rem; height:2.6rem;}
-    body[data-skin="D"] .cpc b{font-size:.64rem;}
+    body[data-skin="D"] .cpc b{font-size:.6875rem;}
     body[data-skin="D"] .cnm div{font-size:.95rem;}
     body[data-skin="D"] .cdue{font-size:.88rem;}
   }
@@ -1131,7 +1133,7 @@
   .tr-cl{font-size:.8rem; color:var(--sub); font-weight:600; margin-right:.2rem; align-self:center; min-width:2.2em;}
   .tr-chip.city small{color:var(--sub); font-size:.85em; margin-left:.1em;}
   .tr-chip.city .tr-x{font-style:normal; margin-left:.35em; opacity:.7;}
-  @media (max-width:760px){
+  @media (max-width:900px){
     body[data-skin="D"] .card, body[data-skin="D"] .dh-card, body[data-skin="D"] .cocat{border-radius:0; padding-left:.2rem; padding-right:.2rem;}
     body[data-skin="D"] .dh-lines{gap:0;}
     body[data-skin="D"] .dh-ln{background:transparent; border-radius:0; border-left:1px solid #D1D1D6; padding:.75rem .85rem;}
@@ -1140,6 +1142,7 @@
     body[data-skin="D"] .dh-lines.n3 .dh-ln:last-child{border-left:none;}
     body[data-skin="D"] .me-col{border-left:0; border-top:1px solid #C7C7CC;}
     body[data-skin="D"] .me-card{padding-left:.2rem; padding-right:.2rem;}
+    body[data-skin="D"] .card h3{margin-left:-.2rem; margin-right:-.2rem; padding-left:.4rem; padding-right:.4rem;}   /* W1130-01：卡片改平面後標題列不再超出卡片（320 寬財務頁溢出 10px） */
   }
   /* W1126-20：右上日期兩行（西元＋農曆） */
   .ddate .dd-1{display:block; line-height:1.2;}
@@ -1361,7 +1364,7 @@
   body[data-skin="D"] #page-cal .calhead{margin:0 -1rem .7rem; padding:.6rem 1rem; background:#F5F5F7; border-bottom:1px solid #E5E5EA;}
   body[data-skin="D"] #page-cal .calhead b{font-size:1.1rem;}
   body[data-skin="D"] #page-cal .calhead button{background:#fff; border-color:#D1D1D6;}
-  @media (max-width:760px){
+  @media (max-width:900px){
     body[data-skin="D"] .dios .ihd .btn.stat{background:none; border:none; display:inline-flex; align-items:center; gap:.25rem; color:#3C3C43;}
     body[data-skin="D"] .dios .ihd .btn.stat .ic{width:1.05em; height:1.05em;}
     body[data-skin="D"] .dios .irow > .tck{margin-right:.1rem;}
@@ -1383,6 +1386,27 @@
     body[data-skin="D"] #page-cal .card h3{margin:0 0 .3rem; padding:.65rem .85rem;}
     body[data-skin="D"] #page-cal .card .bd{padding:0 .6rem;}
     body[data-skin="D"] #page-cal .calhead{margin:0 -.6rem .5rem; padding:.55rem .85rem;}
+  }
+  /* ════ W1130-01 ════ */
+  /* 投標「已截止・待開標」灰色描邊小標 */
+  body[data-skin="D"] .dtag.gry{color:#8E8E93; background:rgba(142,142,147,.1); border:1px solid #8E8E93; padding:0 .4rem; font-weight:700;}
+  body[data-skin="D"] .dios .irow .s .dtag.gry{margin-left:.35rem;}
+  /* 點擊目標放大到 44px（透明 ::before 擴大命中區，外觀不變） */
+  body[data-skin="D"] :is(.tck, .dh-wks button, .calhead button, [data-dwtgt], [data-dwch], .iidle .lnk){position:relative;}
+  body[data-skin="D"] :is(.tck, .dh-wks button, .calhead button, [data-dwtgt], [data-dwch], .iidle .lnk)::before{content:""; position:absolute; left:50%; top:50%; width:max(100%, 2.75rem); height:max(100%, 2.75rem); transform:translate(-50%,-50%);}
+  body[data-skin="D"] .comac .msb .coCatEd{min-height:2.75rem;}
+  body[data-skin="D"] .memac .mtab tr.rw td{padding-top:.65rem; padding-bottom:.65rem;}   /* 列高 ≥44，勾選圈命中區不跟隔壁列重疊 */
+  /* 小於 11px 的字放大到 11px（0.6875rem） */
+  body[data-skin="D"] .ddate .dd-2{font-size:max(.6875rem, .72em);}
+  body[data-skin="D"] .dh-chip small{font-size:max(.6875rem, .84em);}
+  body[data-skin="D"] .cal td.clash > span{font-size:.6875rem !important;}
+  body[data-skin="D"] .tr-ring .cpc b{font-size:.6875rem;}
+  @media (max-width:900px){
+    body[data-skin="D"] .dh-st{font-size:.6875rem;}
+  }
+  @media (max-width:760px){
+    body[data-skin="D"] .dw-wk small{font-size:.6875rem;}
+    body[data-skin="D"] .me-rg.cpc b{font-size:.6875rem;}
   }
 </style>
 </head>
@@ -1460,7 +1484,7 @@
 
     <!-- ═══ 主題 D：頂部入口列（桌機一列；手機日期列＋入口列，入口列往下滑時固定） ═══ -->
     <div class="dbar" id="dBar">
-      <div class="dhead"><span class="ddate" id="dDate"></span><button class="dset" id="dSet" aria-label="設定・備份" title="設定・備份"><svg class="ic big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg></button><button class="dquick" id="dQuick" aria-label="快速記錄">＋<span class="dq-t">&nbsp;快速記錄</span></button></div>
+      <div class="dhead"><span class="ddate" id="dDate"></span><button class="dset" id="dSet" aria-label="設定・備份" title="設定・備份"><svg class="ic big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg></button><button class="dquick" id="dQuick" aria-label="快速記錄" title="快速記錄">＋<span class="dq-t">&nbsp;快速記錄</span></button></div>
       <nav class="dtabs" id="dTabs">
         <button data-dt="home">今天</button><button data-dt="proj">案場</button><button data-dt="bid">投標</button><button data-dt="company">公司<b id="dCoBad"></b></button><button data-dt="me">個人</button><button data-dt="cal">行事曆</button>
       </nav>
@@ -1998,7 +2022,7 @@
 <script>
 'use strict';
 /* ════════ 艋舺良的工作台 W1129-02（主題 D 案場、投標、個人頁改成桌機 Mac 版（分段切換＋側邊欄＋表格、10 格方格）／手機 iPhone 版（倒數小卡＋白色面板）；今天、行事曆外框對齊公司頁；共用 .dmac/.dios）／W1129-01（主題 D 公司事務頁：桌機 Mac 版＝工具列分段切換（全部／本週／逾期）＋左側邊欄類別＋右表格依類別分組；手機 iPhone 版＝最近到期倒數小卡＋白色面板；進度改 10 格長條、用類別顏色；類別可自訂：新增、改名、換色、排序，存 prefs.coCats）／W1127-15（偏好設定逐欄同步：每一欄各自記修改時間，只推真的改過的欄、收雲端逐欄比；自動算的國家數不推；地名快取兩邊合併）／W1127-14（全部表單改成「一個外框＋細線分隔」：左標題右填值，iPhone 日期框不再撐出去重疊）／W1127-13（旅遊頁國家那一排：每一洲自己一列，洲名在左、國家在右邊換行）／W1127-12（雲端同步改「先收再推、只推本機較新的」：不再每次開都重寫全部資料、也不會把雲端較新的蓋回舊的；設定頁「最後收到雲端」只算伺服器真的送來的，寫不進雲端時紅字；本機資料另存 IndexedDB、清掉卡住的同步紀錄）／W1127-07（地圖的字和點大小跟著地圖實際寬度調：手機 2.3 倍、桌機 1 倍、中間的平板照比例，iPad mini 直向不再過大）／W1127-06（地圖城市名不再重疊：只放在點的旁邊，擠不下、會蓋到別的點、會被邊緣切到的先不顯示（點還在），點國家放大就會出來；放大時那一國的城市先排）／W1127-05（足跡：地圖移到上面；國家收成一排、城市清單預設收起；點國家（地圖上或那一排）→地圖放大到那一國，再點一次或按「看全部」回來；展開清單裡的國家也會跟著放大）／W1127-04（地名表補 178 處：廣州、深圳等中國城市、芭達雅等泰國、東南亞、歐美澳常見旅遊地）／W1127-03（足跡國家／城市改成收折列表：每國一行（前三城＋座數），點開看全部；地名辨識：補日本四國、九州、熊本、青森、十和田等 36 處，認不得的名稱當城市放「其他」，舊補登裡不是國名的自動搬到城市）／W1127-02（補登城市畫航線：每個國家一條、終點 600 km 內不重畫；點「以前去過」的章→補上日期視窗（城市國家先帶好、已完成先勾），存檔後補登自動減一次）／W1127-01（Google 行事曆完全自動：勾選的日曆寫 meta/gcalcfg，Worker 每 30 分鐘抓好放 meta/gcalcache，不用開網頁也更新；補登城市也蓋護照章「以前去過」；地標補畫米蘭、佛羅倫斯、威尼斯、羅馬、梵蒂岡、里斯本、波多）／W1126-22（旅遊頁補登改成城市或國家、同城再補登＝×2、桌機地圖也放大到去過範圍、城市名避免重疊）／W1126-21（旅遊頁：近期｜想去兩欄、我的足跡＋世界地圖、護照章含地標；旅程加國家／城市；已踏國家自動算＋補登；新增 lib/worldmap.json）／W1126-20（右上日期加西元年份與農曆，兩行）／W1126-19（個人頁待辦：「今天到期」只算今天，逾期另外顯示「逾期 N 件」）／W1126-18（主題 D 全部分頁拿掉卡片框改線條分區；當月清單：行程過了顯示已結束並收起，只有待辦才叫逾期）／W1126-17（個人頁：拿掉大標、標題放大加圖示、鎖頭縮小放標題旁、左待辦右三張）／W1126-16（Google 行事曆過期後，點頁面第一下自動續連）／W1126-15（旅程：填出發後回程自動帶入出發日、不能選更早；「工程」改名「案場」，案場頁分段 在建案／已完工；沒有進行中投標案時頂部隱藏「投標」、首頁四格變三格、公司事務頁最上面多「投標」類）／W1126-14（首頁「這一週」可切 週一～週日／從今天起，預設週一，存 prefs.wkStart）／W1126-13（首頁「這一週」：人員休假「休：」拉到日期那一列）／W1126-12（主題 D 首頁「這一週」：沒行程的日子縮窄、有行程的變寬）／W1126-11（主題 D 首頁最下方加版號小字）／W1126-10（年度健檢 A～E：今年該做的事・自費建議・已知狀況・紅字白話說明・四年趨勢・部位分組・預約勾選・看診摘要・記錄看診・健檢前提醒・搜尋；新增 D.ckplan→meta/ckplan）／W1126-09（年度健檢超過 4 年：最近 3 年＋更早下拉）／W1126-08（首頁加小工具捷徑：PDF 解密）／W1126-07（主題 D 設為預設：每台裝置一次性切到 D）／W1126-06（健康頁新版套用到 A/B/C 主題）／W1126-05（設定頁加「小工具・移除 PDF 密碼」入口 pdfunlock.html）／W1126-04（主題 D 健康頁：體重有感版＋記一筆 7 項＋年度健檢；修 .pipe 投標四格）／W1126-03（W1126-02 主題 D＋合併 W0928-02 體重多指標目標值＋達標預估＋BMI 目標自動換算） ════════ */
-const VERSION = 'W1129-02';
+const VERSION = 'W1130-01';
 const GCAL_CLIENT_ID = '654856338073-ukdt5nvtc8riq2010lado0i0n5vuhcfl.apps.googleusercontent.com';
 const FB_CONFIG = {
   apiKey: "AIzaSyDG8bj4wB289Mzb05LsHjLfR0ofiTjyFoU",
@@ -3702,7 +3726,7 @@ function trMapSvg(st, mob){
   for (const n in WMAP.c){ const h = n === 'Taiwan', v = vis.has(n);
     const sel = v && !h && zh[n] === trZoomC;
     s += `<path d="${WMAP.c[n]}" class="${h?'tr-home':v?'tr-vis':'tr-land'}${sel?' tr-sel':''}"${v && !h && zh[n] ? ` data-zc="${esc(zh[n])}"` : ''} style="stroke-width:${((sel?2:v?1:.5)*sc).toFixed(2)}"/>`; }
-  const mapW = ($('#tripFoot') && $('#tripFoot').clientWidth) || innerWidth, lm = Math.min(2.3, Math.max(1, 1000/mapW));   /* W1127-07：字和點的大小跟著地圖實際寬度調（原本只分手機 2.3／其他 1，iPad mini 直向字太大）*/   // 手機字和點放大，才看得清楚
+  const mapW = ($('#tripFoot') && $('#tripFoot').clientWidth) || innerWidth, lm = Math.max(Math.min(2.3, Math.max(1, 1000/mapW)), D.settings.skin === 'D' ? 11.05*W/(13*mapW) : 0);   /* W1127-07：字和點的大小跟著地圖實際寬度調（原本只分手機 2.3／其他 1，iPad mini 直向字太大）*/   // 手機字和點放大，才看得清楚
   const fs = (13*sc*lm).toFixed(1), sw = (3*sc*lm).toFixed(1);
   st.done.forEach(t => {
     const ps = trCities(t).map(c => TR_CITY[c]).filter(Boolean).map(g => [g[0], g[1]]);
@@ -5243,24 +5267,27 @@ let bdFil = 'live', bdSide = '', bdDoneOpen = false;
 const BD_LIVE = ['prep','est','sub','open'], BD_SEG = {prep:2, est:4, sub:6, open:8, won:10, lost:10}, BD_AMB = '#BA7517';
 const bdClose = b => (b.dates && b.dates.close) || null;
 function bdTag(b){ const c = bdClose(b); if (!c || !BD_LIVE.includes(b.stage)) return ''; const n = dayDiff(c); return n >= 0 && n <= 7 ? `<i class="dtag">${n ? n + ' 天' : '今天'}</i>` : ''; }
+function bdPend(b){ const c = bdClose(b); return !!c && (b.stage === 'sub' || b.stage === 'open') && dayDiff(c) < 0; }   // W1130-01：截標已過、等開標
+function bdPendTag(b){ return bdPend(b) ? `<i class="dtag gry">已截 ${-dayDiff(bdClose(b))} 天</i>` : ''; }
 function bdSort(a, b){ const ka = bdKey(a), kb = bdKey(b); return ka < kb ? -1 : ka > kb ? 1 : 0; }
 function bdKey(b){ const c = bdClose(b); if (!c) return '3'; const n = dayDiff(c); return n >= 0 ? '1' + c : '2' + String(99999999 - +c.replace(/-/g, '')); }   // 未來的先（近→遠），已過截止的其次（新→舊），沒填的最後
 function bidRenderD(){
-  const bs = aliveB(), live = bs.filter(b => BD_LIVE.includes(b.stage)).sort(bdSort);
+  const bs = aliveB(), liveAll = bs.filter(b => BD_LIVE.includes(b.stage)).sort(bdSort);
+  const pend = liveAll.filter(bdPend), live = liveAll.filter(b => !bdPend(b));   /* W1130-01：截標已過＋已送標／待開標 → 另成「已截止・待開標」，不算進行中 */
   const won = bs.filter(b => b.stage === 'won').sort(bdSort), lost = bs.filter(b => b.stage === 'lost').sort(bdSort);
   if (bdSide && !STAGE_NAME[bdSide]) bdSide = '';
   /* ── 桌機：Mac 版 ── */
-  let list = bdFil === 'won' ? won : bdFil === 'lost' ? lost : live;
-  if (bdSide) list = list.filter(b => b.stage === bdSide);
+  let list = bdFil === 'won' ? won : bdFil === 'lost' ? lost : live, plist = bdFil === 'live' ? pend : [];
+  if (bdSide){ list = list.filter(b => b.stage === bdSide); plist = plist.filter(b => b.stage === bdSide); }
   const wk = b => { const c = bdClose(b); if (!c) return false; const n = dayDiff(c); return n >= 0 && n <= 7; };
-  const gs = bdFil === 'live' ? [{n:'本週截止', c:'var(--urgent)', its:list.filter(wk)}, {n:'之後', c:'#8E8E93', its:list.filter(b => !wk(b))}]
+  const gs = bdFil === 'live' ? [{n:'本週截止', c:'var(--urgent)', its:list.filter(wk)}, {n:'之後', c:'#8E8E93', its:list.filter(b => !wk(b))}, {n:'已截止・待開標', c:'#8E8E93', k:'pend', its:plist}]
     : [{n: bdFil === 'won' ? '已決標・得標' : '未得標', c:'#8E8E93', its:list}];
   const trow = b => { const c = bdClose(b), f = !BD_LIVE.includes(b.stage), past = c && dayDiff(c) < 0;
     return `<tr class="rw${b.stage === 'lost' ? ' fin' : ''}" data-bd="${esc(b.id)}"><td class="nm">${esc(b.name)}</td><td class="ow">${esc(b.owner || '—')}</td>`
-      + `<td class="dt${!c || past || f ? ' z' : ''}">${c ? dDateY(c) + ' 週' + WD[new Date(c + 'T00:00:00').getDay()] : '未定'}${bdTag(b)}</td>`
+      + `<td class="dt${!c || past || f ? ' z' : ''}">${c ? dDateY(c) + ' 週' + WD[new Date(c + 'T00:00:00').getDay()] : '未定'}${bdTag(b)}${bdPendTag(b)}</td>`
       + `<td class="pg">${coSeg(BD_SEG[b.stage] * 10, b.stage === 'lost' ? '#C7C7CC' : BD_AMB)}<em${b.stage === 'lost' ? ' class="z"' : ''}>${STAGE_NAME[b.stage] || ''}</em></td></tr>`; };
   const gsv = gs.filter(g => g.its.length);
-  const body = gsv.length ? gsv.map(g => `<tr class="gh"><td colspan="4" style="color:${g.c};">${g.n}<span>${g.its.length} 案</span></td></tr>` + g.its.map(trow).join('')).join('')
+  const body = gsv.length ? gsv.map(g => `<tr class="gh${g.k ? ' ' + g.k : ''}"><td colspan="4" style="color:${g.c};">${g.n}<span>${g.its.length} 案</span></td></tr>` + g.its.map(trow).join('')).join('')
     : `<tr class="emp"><td colspan="4">${bdFil === 'won' ? '還沒有得標的案子' : bdFil === 'lost' ? '沒有未得標的案子' : '目前沒有進行中的投標案'}</td></tr>`;
   const sc = st => st === 'won' ? 'var(--life)' : st === 'lost' ? '#AEAEB2' : BD_AMB;
   const mac = `<div class="dmac bdmac">
@@ -5274,12 +5301,13 @@ function bidRenderD(){
       return `<div class="ipn ihero" data-bd="${esc(nx.id)}"><div class="tx"><div class="k">最近截止${nx.owner ? '・<i>' + esc(nx.owner) + '</i>' : ''}</div><div class="t">${esc(nx.name)}</div><div class="s">${dDateW(c)}・${STAGE_NAME[nx.stage]}</div></div>
         <div class="cd big late">${n ? '<small>還剩</small>' + n + '<span>天</span>' : '<small>截止</small>今天'}</div></div>`; })()
     : `<div class="ipn ihero"><div class="tx"><div class="k">最近截止</div><div class="t">目前沒有即將截止的投標案</div></div></div>`;
-  const irow = b => { const c = bdClose(b), f = !BD_LIVE.includes(b.stage), r = c && !f ? dRemain(c) : null;
-    return `<div class="irow" data-bd="${esc(b.id)}"><div class="tx"><div class="t">${esc(b.name)}</div><div class="s ${r && dayDiff(c) >= 0 && dayDiff(c) <= 7 ? 'late' : ''}">${c ? '截止 ' + dDateW(c) + (r && dayDiff(c) >= 0 ? '・' + r.t : '') : '截止日未定'}${b.owner ? '・' + esc(b.owner) : ''}</div>`
+  const irow = b => { const c = bdClose(b), f = !BD_LIVE.includes(b.stage), r = c && !f && !bdPend(b) ? dRemain(c) : null;
+    return `<div class="irow" data-bd="${esc(b.id)}"><div class="tx"><div class="t">${esc(b.name)}</div><div class="s ${r && dayDiff(c) >= 0 && dayDiff(c) <= 7 ? 'late' : ''}">${c ? '截止 ' + dDateW(c) + (r && dayDiff(c) >= 0 ? '・' + r.t : '') : '截止日未定'}${b.owner ? '・' + esc(b.owner) : ''}${bdPendTag(b)}</div>`
       + `<div class="pb">${coSeg(BD_SEG[b.stage] * 10, b.stage === 'lost' ? '#C7C7CC' : BD_AMB)}<em${b.stage === 'lost' ? ' class="z"' : ''}>${STAGE_NAME[b.stage]}</em></div></div>${CHEV}</div>`; };
   const fin = won.concat(lost);
   const ios = `<div class="dios bdios"><div class="ihd"><h2>投標案</h2><button class="btn stat bdEye"><svg class="ic"><use href="#i-eye"></use></svg> 金額</button></div>${hero}
     <div class="ilab" style="color:${BD_AMB};"><u style="background:${BD_AMB};"></u>進行中<small>${live.length} 案</small></div><div class="ipn">${live.length ? live.map(irow).join('') : '<div class="iemp">目前沒有進行中的投標案</div>'}</div>
+    ${pend.length ? `<div class="ilab bdpend" style="color:#8E8E93;"><u style="background:#8E8E93;"></u>已截止・待開標<small>${pend.length} 案</small></div><div class="ipn bdpend">${pend.map(irow).join('')}</div>` : ''}
     <div class="ipn idone"><div class="irow ifold" id="bdDoneTgM"><div class="tx"><div class="t">已決標・未得標</div></div><span class="rt">${fin.length} 案</span><svg class="ic chev${bdDoneOpen ? ' on' : ''}"><use href="#i-chev"></use></svg></div>${bdDoneOpen ? fin.map(irow).join('') : ''}</div>
     <div class="ipn iadd"><button class="bdAdd">＋ 新增投標案</button></div></div>`;
   $('#bidD').innerHTML = mac + ios;
