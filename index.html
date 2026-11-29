@@ -509,8 +509,8 @@
   body[data-skin="D"] .cdue{font-size:1rem;}
 
   /* ═══ W1129-01：主題 D 公司事務——桌機 Mac 版／手機 iPhone 版；A/B/C 不受影響 ═══ */
-  .comac, .coios{display:none;}
-  body[data-skin="D"] .comac{display:block; background:#fff; border:1px solid #D1D1D6; border-radius:.9rem; overflow:hidden; margin-top:.4rem;}
+  .comac, .coios, .dmac, .dios{display:none;}   /* W1129-02：.dmac/.dios＝其他分頁共用同一套 Mac／iPhone 版面 */
+  body[data-skin="D"] .comac, body[data-skin="D"] .dmac{display:block; background:#fff; border:1px solid #D1D1D6; border-radius:.9rem; overflow:hidden; margin-top:.4rem;}
   body[data-skin="D"] .mtb{display:flex; align-items:center; gap:1rem; padding:.7rem 1rem; background:#F5F5F7; border-bottom:1px solid #E5E5EA;}
   body[data-skin="D"] .mtb h2{font-size:1.1rem; font-weight:800; margin-right:auto;}
   body[data-skin="D"] .mseg{display:inline-flex; background:#E3E3E8; border-radius:.55rem; padding:.15rem;}
@@ -575,8 +575,8 @@
   .ccsw button{width:1.35rem; height:1.35rem; border-radius:50%; border:none;}
   .ccsw button.on{outline:2px solid var(--ink); outline-offset:2px;}
   @media (max-width:760px){
-    body[data-skin="D"] .comac{display:none;}
-    body[data-skin="D"] .coios{display:block; margin-top:.4rem;}
+    body[data-skin="D"] .comac, body[data-skin="D"] .dmac{display:none;}
+    body[data-skin="D"] .coios, body[data-skin="D"] .dios{display:block; margin-top:.4rem;}
     body[data-skin="D"] .ihd{display:flex; align-items:center; justify-content:space-between; margin:.3rem 0 .7rem;}
     body[data-skin="D"] .ihd h2{font-size:1.9rem; font-weight:800;}
     body[data-skin="D"] .ihd .btn{padding:.45rem .85rem; font-size:.88rem;}
@@ -1285,6 +1285,105 @@
   body[data-skin="D"] .fgrp{border-radius:.8rem;}
   .fgrp input:focus, .fgrp select:focus{outline:none;}
   .fgrp .fr:focus-within{background:color-mix(in srgb, var(--navy) 5%, var(--card));}
+  /* ═══ W1129-02：主題 D 案場、投標、個人沿用公司頁 Mac 版／iPhone 版；今天、行事曆外框對齊 .comac ═══ */
+  body[data-skin="D"] #page-proj > .pagehead, body[data-skin="D"] #projSeg, body[data-skin="D"] #projTabs,
+  body[data-skin="D"] #page-bid > .pagehead, body[data-skin="D"] #page-bid > .bdboard{display:none !important;}
+  body[data-skin="D"] .msi.bt{margin-top:auto; padding-top:1rem;}
+  body[data-skin="D"] .dmac td.pg{white-space:nowrap;}
+  body[data-skin="D"] #bidD{margin-bottom:1.4rem;}
+  body[data-skin="D"] #projDetail{scroll-margin-top:1rem;}   /* 點列捲到詳細時不被頂部分頁列蓋住 */
+  body[data-skin="D"] .mtb .btn.stat{background:none; border:none; color:#3C3C43; display:inline-flex; align-items:center; gap:.3rem;}
+  body[data-skin="D"] .mtb .btn.stat .ic{width:1.05em; height:1.05em;}
+  body[data-skin="D"] .mtab tr.rw{cursor:pointer;}
+  body[data-skin="D"] .mtab tr.rw:hover td{background:#F5F7FB;}
+  body[data-skin="D"] .mtab tr.rw.on td{background:#EDF1F8;}
+  body[data-skin="D"] .mtab td.nd{font-weight:600; color:#3C3C43; overflow-wrap:anywhere;}
+  body[data-skin="D"] .mtab td.ow, body[data-skin="D"] .mtab td.nt{color:#3C3C43; overflow-wrap:anywhere;}
+  body[data-skin="D"] .mtab td.nt{font-size:.85rem; color:#8E8E93;}
+  body[data-skin="D"] .mtab td.dt small{display:block; font-size:.75rem; font-weight:700; color:#8E8E93; margin-top:.05rem;}
+  body[data-skin="D"] .mtab td.dt.soon small{color:var(--soon);} body[data-skin="D"] .mtab td.dt.late small{color:var(--urgent);}
+  body[data-skin="D"] .mtab tr.fin td, body[data-skin="D"] .mtab tr.fin td.nm, body[data-skin="D"] .mtab tr.fin td.nd, body[data-skin="D"] .mtab tr.fin td.ow{color:#8E8E93;}
+  body[data-skin="D"] .mtab tr.fin td.nm{font-weight:600;}
+  body[data-skin="D"] .mtab tr.gh.dg td{color:var(--navy); font-weight:700;}
+  body[data-skin="D"] .mtab td.ckc{padding-right:0;}
+  body[data-skin="D"] .dtag{font-style:normal; display:inline-block; margin-left:.4rem; font-size:.72rem; font-weight:800; line-height:1.4; color:var(--urgent); background:#FDECEC; padding:.02rem .42rem; border-radius:.35rem; vertical-align:.05em;}
+  body[data-skin="D"] .tck{width:1.3rem; height:1.3rem; border-radius:50%; border:.14rem solid #C7C7CC; background:#fff; flex:none; padding:0; cursor:pointer; vertical-align:middle;}
+  body[data-skin="D"] .tck.late{border-color:var(--urgent);}
+  body[data-skin="D"] .tck:hover{background:color-mix(in srgb, var(--navy) 12%, #fff);}
+  body[data-skin="D"] .msi.mei .me-ic{width:1.45rem; height:1.45rem; border-radius:.4rem;}
+  body[data-skin="D"] .msi.mei .me-ic .ic{width:.9rem; height:.9rem;}
+  body[data-skin="D"] .pjdh{display:flex; align-items:baseline; gap:.7rem; margin:1.4rem 0 .5rem;}
+  body[data-skin="D"] .pjdh b{font-size:1.3rem; font-weight:800; overflow-wrap:anywhere; min-width:0;}
+  body[data-skin="D"] .pjdh span{font-size:.85rem; color:#8E8E93; font-weight:700;}
+  body[data-skin="D"] .pjdh .lnk{margin-left:auto; background:none; border:none; color:var(--navy); font-weight:700; font-size:.88rem;}
+  /* 手機 iPhone 版新增的列型（只在 .dios 內出現） */
+  body[data-skin="D"] .dios .irow .rt{flex:none; font-size:.85rem; font-weight:700; color:#8E8E93; font-variant-numeric:tabular-nums; white-space:nowrap;}
+  body[data-skin="D"] .dios .irow .rt.soon{color:var(--soon);} body[data-skin="D"] .dios .irow .rt.late{color:var(--urgent);}
+  body[data-skin="D"] .dios .irow > .pb{flex:none; margin-top:0; white-space:nowrap;}
+  body[data-skin="D"] .dios .irow .me-ic{width:1.9rem; height:1.9rem;}
+  body[data-skin="D"] .dios .iemp{padding:.9rem 1rem; font-size:.88rem; color:#8E8E93;}
+  body[data-skin="D"] .dios .irow.imore .t{font-size:.9rem; color:var(--navy);}
+  body[data-skin="D"] .dios .ifold .chev{transition:transform .15s;}
+  body[data-skin="D"] .dios .ifold .chev.on{transform:rotate(90deg);}
+  body[data-skin="D"] .dios .iadd button{display:block; width:100%; padding:.85rem 1rem; background:none; border:none; color:var(--navy); font-size:1rem; font-weight:800; text-align:center;}
+  body[data-skin="D"] .dios .icd2{display:grid; grid-template-columns:repeat(2, minmax(0,1fr));}
+  body[data-skin="D"] .dios .icd2.one{grid-template-columns:minmax(0,1fr);}
+  body[data-skin="D"] .dios .icd2 .c{padding:.8rem .95rem .85rem; cursor:pointer; min-width:0;}
+  body[data-skin="D"] .dios .icd2 .c + .c{border-left:1px solid #E5E5EA;}
+  body[data-skin="D"] .dios .icd2 .k{font-size:.78rem; color:#8E8E93; font-weight:700; overflow-wrap:anywhere;}
+  body[data-skin="D"] .dios .icd2 .t{font-size:.95rem; font-weight:800; margin-top:.1rem; overflow-wrap:anywhere; line-height:1.3;}
+  body[data-skin="D"] .dios .icd2 .n{font-size:2rem; font-weight:800; line-height:1.05; margin-top:.35rem; font-variant-numeric:tabular-nums;}
+  body[data-skin="D"] .dios .icd2 .n small{display:block; font-size:.72rem; color:#8E8E93; font-weight:600;}
+  body[data-skin="D"] .dios .icd2 .n span{font-size:.85rem; margin-left:.1rem;}
+  body[data-skin="D"] .dios .icd2 .n.soon{color:var(--soon);} body[data-skin="D"] .dios .icd2 .n.late{color:var(--urgent);}
+  body[data-skin="D"] .dios .icd2 .s{font-size:.78rem; color:#8E8E93; margin-top:.15rem; font-variant-numeric:tabular-nums;}
+  body[data-skin="D"] .dios .ihero .cd.big{font-size:2.6rem;}
+  body[data-skin="D"] .dios .ihero .k i{font-style:normal;}
+  body[data-skin="D"] .dios .ilab{color:var(--ink);}
+  /* 今天：外框、圓角、字體對齊公司頁 Mac 版（白底、細外框、.9rem 圓角） */
+  body[data-skin="D"] #dHome .dh-next, body[data-skin="D"] #dHome .dh-card, body[data-skin="D"] #dHome .dh-lines{background:#fff; border:1px solid #D1D1D6; border-radius:.9rem; box-shadow:none;}
+  body[data-skin="D"] #dHome .dh-next, body[data-skin="D"] #dHome .dh-card{padding:1rem 1.25rem 1.1rem;}
+  body[data-skin="D"] #dHome .dh-lines{padding:0; overflow:hidden; margin-bottom:1.1rem;}
+  body[data-skin="D"] #dHome .dh-top{align-items:stretch; gap:1.1rem; margin-bottom:1.1rem;}
+  body[data-skin="D"] #dHome .dh-sec{margin-bottom:1.1rem;}
+  body[data-skin="D"] #dHome .dh-lab{font-size:1rem; font-weight:800; color:var(--ink);}
+  body[data-skin="D"] #dHome .dh-lab.red{color:var(--urgent);}
+  body[data-skin="D"] #dHome .dh-kick{font-size:.85rem; color:#8E8E93;}
+  body[data-skin="D"] #dHome .dh-track{background:#F5F5F7;}
+  body[data-skin="D"] #dHome .dh-tg{border:none; border-radius:0;}
+  body[data-skin="D"] #dHome .dh-tl{padding-left:0;}
+  body[data-skin="D"] #dHome .dh-tl+.dh-tl{padding-left:1rem;}
+  /* 行事曆：月曆本體不動，外框、圓角、字體對齊 */
+  body[data-skin="D"] #page-cal .card{background:#fff; border:1px solid #D1D1D6; border-radius:.9rem; box-shadow:none; padding:0 0 .9rem; overflow:hidden; margin-bottom:1.1rem;}
+  body[data-skin="D"] #page-cal .card h3{font-family:inherit; font-size:1.05rem; font-weight:800; color:var(--ink); margin:0 0 .4rem; padding:.7rem 1rem; background:#F5F5F7; border-bottom:1px solid #E5E5EA;}
+  body[data-skin="D"] #page-cal .card h3 .pn{font-size:.78rem; color:#8E8E93; font-weight:600;}
+  body[data-skin="D"] #page-cal .card .bd{padding:0 1rem;}
+  body[data-skin="D"] #page-cal .calhead{margin:0 -1rem .7rem; padding:.6rem 1rem; background:#F5F5F7; border-bottom:1px solid #E5E5EA;}
+  body[data-skin="D"] #page-cal .calhead b{font-size:1.1rem;}
+  body[data-skin="D"] #page-cal .calhead button{background:#fff; border-color:#D1D1D6;}
+  @media (max-width:760px){
+    body[data-skin="D"] .dios .ihd .btn.stat{background:none; border:none; display:inline-flex; align-items:center; gap:.25rem; color:#3C3C43;}
+    body[data-skin="D"] .dios .ihd .btn.stat .ic{width:1.05em; height:1.05em;}
+    body[data-skin="D"] .dios .irow > .tck{margin-right:.1rem;}
+    body[data-skin="D"] .pjdh{margin-top:1rem;}
+    body[data-skin="D"] #projDetail{scroll-margin-top:4.6rem;}
+    /* 今天：下一件事＝白色倒數小卡，今天、這一週＝白色面板（同 .ipn） */
+    body[data-skin="D"] #dHome .dh-next, body[data-skin="D"] #dHome .dh-card, body[data-skin="D"] #dHome .dh-lines{border:none; border-radius:1rem;}
+    body[data-skin="D"] #dHome .dh-next, body[data-skin="D"] #dHome .dh-card{padding:.85rem 1rem .95rem;}
+    body[data-skin="D"] #dHome .dh-top{gap:.75rem; margin-bottom:.75rem;}
+    body[data-skin="D"] #dHome .dh-sec, body[data-skin="D"] #dHome .dh-lines{margin-bottom:.75rem;}
+    body[data-skin="D"] #dHome .dh-big{display:flex; align-items:baseline; gap:.7rem; flex-wrap:wrap; margin-top:.2rem;}
+    body[data-skin="D"] #dHome .dh-tm{font-size:3.3rem; letter-spacing:-.04em; margin-top:0;}
+    body[data-skin="D"] #dHome .dh-tt{font-size:1.35rem; margin-top:0;}
+    body[data-skin="D"] #dHome .dh-left{font-size:.88rem; margin-top:.45rem; padding-top:.5rem; border-top:1px solid #E5E5EA;}
+    body[data-skin="D"] #dHome .dh-left .dh-ctx{display:inline; margin-left:.6rem;}
+    body[data-skin="D"] #dHome .dh-none{font-size:1.4rem;}
+    body[data-skin="D"] #dHome .dh-lab{font-size:.9rem;}
+    body[data-skin="D"] #page-cal .card{border:none; border-radius:1rem; margin-bottom:.75rem; padding-bottom:.7rem;}
+    body[data-skin="D"] #page-cal .card h3{margin:0 0 .3rem; padding:.65rem .85rem;}
+    body[data-skin="D"] #page-cal .card .bd{padding:0 .6rem;}
+    body[data-skin="D"] #page-cal .calhead{margin:0 -.6rem .5rem; padding:.55rem .85rem;}
+  }
 </style>
 </head>
 <body data-skin="A">
@@ -1430,6 +1529,7 @@
       </div>
       <div class="projseg" id="projSeg"></div>
       <div class="subtabs" id="projTabs"></div>
+      <div id="projD"></div>   <!-- W1129-02：主題 D 案場（Mac 版／iPhone 版） -->
       <div id="projDetail"></div>
     </section>
 
@@ -1439,7 +1539,8 @@
         <button class="btn stat" id="bidEye"><svg class="ic"><use href="#i-eye"></use></svg> 金額</button>
         <button class="btn pri" id="bidAdd">＋ 新增投標案</button>
       </div>
-      <div class="card"><h3>投標看板<span class="pn">（點卡片編輯・關鍵日期自動進行事曆）</span></h3><div class="bd"><div class="board" id="bidBoard"></div></div></div>
+      <div id="bidD"></div>   <!-- W1129-02：主題 D 投標（Mac 版／iPhone 版） -->
+      <div class="card bdboard"><h3>投標看板<span class="pn">（點卡片編輯・關鍵日期自動進行事曆）</span></h3><div class="bd"><div class="board" id="bidBoard"></div></div></div>
       <div style="display:flex; gap:12px; flex-wrap:wrap;">
         <div class="card" style="flex:1; min-width:260px;"><h3>待追款<span class="pn">（押標金・保固金）</span></h3><div class="bd" id="chaseBox"></div></div>
         <div class="card" style="flex:1; min-width:260px;"><h3>業主・協力名冊</h3><div class="bd" id="clientBox"></div></div>
@@ -1896,8 +1997,8 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>
 'use strict';
-/* ════════ 艋舺良的工作台 W1129-01（主題 D 公司事務頁：桌機 Mac 版＝工具列分段切換（全部／本週／逾期）＋左側邊欄類別＋右表格依類別分組；手機 iPhone 版＝最近到期倒數小卡＋白色面板；進度改 10 格長條、用類別顏色；類別可自訂：新增、改名、換色、排序，存 prefs.coCats）／W1127-15（偏好設定逐欄同步：每一欄各自記修改時間，只推真的改過的欄、收雲端逐欄比；自動算的國家數不推；地名快取兩邊合併）／W1127-14（全部表單改成「一個外框＋細線分隔」：左標題右填值，iPhone 日期框不再撐出去重疊）／W1127-13（旅遊頁國家那一排：每一洲自己一列，洲名在左、國家在右邊換行）／W1127-12（雲端同步改「先收再推、只推本機較新的」：不再每次開都重寫全部資料、也不會把雲端較新的蓋回舊的；設定頁「最後收到雲端」只算伺服器真的送來的，寫不進雲端時紅字；本機資料另存 IndexedDB、清掉卡住的同步紀錄）／W1127-07（地圖的字和點大小跟著地圖實際寬度調：手機 2.3 倍、桌機 1 倍、中間的平板照比例，iPad mini 直向不再過大）／W1127-06（地圖城市名不再重疊：只放在點的旁邊，擠不下、會蓋到別的點、會被邊緣切到的先不顯示（點還在），點國家放大就會出來；放大時那一國的城市先排）／W1127-05（足跡：地圖移到上面；國家收成一排、城市清單預設收起；點國家（地圖上或那一排）→地圖放大到那一國，再點一次或按「看全部」回來；展開清單裡的國家也會跟著放大）／W1127-04（地名表補 178 處：廣州、深圳等中國城市、芭達雅等泰國、東南亞、歐美澳常見旅遊地）／W1127-03（足跡國家／城市改成收折列表：每國一行（前三城＋座數），點開看全部；地名辨識：補日本四國、九州、熊本、青森、十和田等 36 處，認不得的名稱當城市放「其他」，舊補登裡不是國名的自動搬到城市）／W1127-02（補登城市畫航線：每個國家一條、終點 600 km 內不重畫；點「以前去過」的章→補上日期視窗（城市國家先帶好、已完成先勾），存檔後補登自動減一次）／W1127-01（Google 行事曆完全自動：勾選的日曆寫 meta/gcalcfg，Worker 每 30 分鐘抓好放 meta/gcalcache，不用開網頁也更新；補登城市也蓋護照章「以前去過」；地標補畫米蘭、佛羅倫斯、威尼斯、羅馬、梵蒂岡、里斯本、波多）／W1126-22（旅遊頁補登改成城市或國家、同城再補登＝×2、桌機地圖也放大到去過範圍、城市名避免重疊）／W1126-21（旅遊頁：近期｜想去兩欄、我的足跡＋世界地圖、護照章含地標；旅程加國家／城市；已踏國家自動算＋補登；新增 lib/worldmap.json）／W1126-20（右上日期加西元年份與農曆，兩行）／W1126-19（個人頁待辦：「今天到期」只算今天，逾期另外顯示「逾期 N 件」）／W1126-18（主題 D 全部分頁拿掉卡片框改線條分區；當月清單：行程過了顯示已結束並收起，只有待辦才叫逾期）／W1126-17（個人頁：拿掉大標、標題放大加圖示、鎖頭縮小放標題旁、左待辦右三張）／W1126-16（Google 行事曆過期後，點頁面第一下自動續連）／W1126-15（旅程：填出發後回程自動帶入出發日、不能選更早；「工程」改名「案場」，案場頁分段 在建案／已完工；沒有進行中投標案時頂部隱藏「投標」、首頁四格變三格、公司事務頁最上面多「投標」類）／W1126-14（首頁「這一週」可切 週一～週日／從今天起，預設週一，存 prefs.wkStart）／W1126-13（首頁「這一週」：人員休假「休：」拉到日期那一列）／W1126-12（主題 D 首頁「這一週」：沒行程的日子縮窄、有行程的變寬）／W1126-11（主題 D 首頁最下方加版號小字）／W1126-10（年度健檢 A～E：今年該做的事・自費建議・已知狀況・紅字白話說明・四年趨勢・部位分組・預約勾選・看診摘要・記錄看診・健檢前提醒・搜尋；新增 D.ckplan→meta/ckplan）／W1126-09（年度健檢超過 4 年：最近 3 年＋更早下拉）／W1126-08（首頁加小工具捷徑：PDF 解密）／W1126-07（主題 D 設為預設：每台裝置一次性切到 D）／W1126-06（健康頁新版套用到 A/B/C 主題）／W1126-05（設定頁加「小工具・移除 PDF 密碼」入口 pdfunlock.html）／W1126-04（主題 D 健康頁：體重有感版＋記一筆 7 項＋年度健檢；修 .pipe 投標四格）／W1126-03（W1126-02 主題 D＋合併 W0928-02 體重多指標目標值＋達標預估＋BMI 目標自動換算） ════════ */
-const VERSION = 'W1129-01';
+/* ════════ 艋舺良的工作台 W1129-02（主題 D 案場、投標、個人頁改成桌機 Mac 版（分段切換＋側邊欄＋表格、10 格方格）／手機 iPhone 版（倒數小卡＋白色面板）；今天、行事曆外框對齊公司頁；共用 .dmac/.dios）／W1129-01（主題 D 公司事務頁：桌機 Mac 版＝工具列分段切換（全部／本週／逾期）＋左側邊欄類別＋右表格依類別分組；手機 iPhone 版＝最近到期倒數小卡＋白色面板；進度改 10 格長條、用類別顏色；類別可自訂：新增、改名、換色、排序，存 prefs.coCats）／W1127-15（偏好設定逐欄同步：每一欄各自記修改時間，只推真的改過的欄、收雲端逐欄比；自動算的國家數不推；地名快取兩邊合併）／W1127-14（全部表單改成「一個外框＋細線分隔」：左標題右填值，iPhone 日期框不再撐出去重疊）／W1127-13（旅遊頁國家那一排：每一洲自己一列，洲名在左、國家在右邊換行）／W1127-12（雲端同步改「先收再推、只推本機較新的」：不再每次開都重寫全部資料、也不會把雲端較新的蓋回舊的；設定頁「最後收到雲端」只算伺服器真的送來的，寫不進雲端時紅字；本機資料另存 IndexedDB、清掉卡住的同步紀錄）／W1127-07（地圖的字和點大小跟著地圖實際寬度調：手機 2.3 倍、桌機 1 倍、中間的平板照比例，iPad mini 直向不再過大）／W1127-06（地圖城市名不再重疊：只放在點的旁邊，擠不下、會蓋到別的點、會被邊緣切到的先不顯示（點還在），點國家放大就會出來；放大時那一國的城市先排）／W1127-05（足跡：地圖移到上面；國家收成一排、城市清單預設收起；點國家（地圖上或那一排）→地圖放大到那一國，再點一次或按「看全部」回來；展開清單裡的國家也會跟著放大）／W1127-04（地名表補 178 處：廣州、深圳等中國城市、芭達雅等泰國、東南亞、歐美澳常見旅遊地）／W1127-03（足跡國家／城市改成收折列表：每國一行（前三城＋座數），點開看全部；地名辨識：補日本四國、九州、熊本、青森、十和田等 36 處，認不得的名稱當城市放「其他」，舊補登裡不是國名的自動搬到城市）／W1127-02（補登城市畫航線：每個國家一條、終點 600 km 內不重畫；點「以前去過」的章→補上日期視窗（城市國家先帶好、已完成先勾），存檔後補登自動減一次）／W1127-01（Google 行事曆完全自動：勾選的日曆寫 meta/gcalcfg，Worker 每 30 分鐘抓好放 meta/gcalcache，不用開網頁也更新；補登城市也蓋護照章「以前去過」；地標補畫米蘭、佛羅倫斯、威尼斯、羅馬、梵蒂岡、里斯本、波多）／W1126-22（旅遊頁補登改成城市或國家、同城再補登＝×2、桌機地圖也放大到去過範圍、城市名避免重疊）／W1126-21（旅遊頁：近期｜想去兩欄、我的足跡＋世界地圖、護照章含地標；旅程加國家／城市；已踏國家自動算＋補登；新增 lib/worldmap.json）／W1126-20（右上日期加西元年份與農曆，兩行）／W1126-19（個人頁待辦：「今天到期」只算今天，逾期另外顯示「逾期 N 件」）／W1126-18（主題 D 全部分頁拿掉卡片框改線條分區；當月清單：行程過了顯示已結束並收起，只有待辦才叫逾期）／W1126-17（個人頁：拿掉大標、標題放大加圖示、鎖頭縮小放標題旁、左待辦右三張）／W1126-16（Google 行事曆過期後，點頁面第一下自動續連）／W1126-15（旅程：填出發後回程自動帶入出發日、不能選更早；「工程」改名「案場」，案場頁分段 在建案／已完工；沒有進行中投標案時頂部隱藏「投標」、首頁四格變三格、公司事務頁最上面多「投標」類）／W1126-14（首頁「這一週」可切 週一～週日／從今天起，預設週一，存 prefs.wkStart）／W1126-13（首頁「這一週」：人員休假「休：」拉到日期那一列）／W1126-12（主題 D 首頁「這一週」：沒行程的日子縮窄、有行程的變寬）／W1126-11（主題 D 首頁最下方加版號小字）／W1126-10（年度健檢 A～E：今年該做的事・自費建議・已知狀況・紅字白話說明・四年趨勢・部位分組・預約勾選・看診摘要・記錄看診・健檢前提醒・搜尋；新增 D.ckplan→meta/ckplan）／W1126-09（年度健檢超過 4 年：最近 3 年＋更早下拉）／W1126-08（首頁加小工具捷徑：PDF 解密）／W1126-07（主題 D 設為預設：每台裝置一次性切到 D）／W1126-06（健康頁新版套用到 A/B/C 主題）／W1126-05（設定頁加「小工具・移除 PDF 密碼」入口 pdfunlock.html）／W1126-04（主題 D 健康頁：體重有感版＋記一筆 7 項＋年度健檢；修 .pipe 投標四格）／W1126-03（W1126-02 主題 D＋合併 W0928-02 體重多指標目標值＋達標預估＋BMI 目標自動換算） ════════ */
+const VERSION = 'W1129-02';
 const GCAL_CLIENT_ID = '654856338073-ukdt5nvtc8riq2010lado0i0n5vuhcfl.apps.googleusercontent.com';
 const FB_CONFIG = {
   apiKey: "AIzaSyDG8bj4wB289Mzb05LsHjLfR0ofiTjyFoU",
@@ -2467,6 +2568,11 @@ function projLists(){
   return {act, fin: wr.concat(dn)};
 }
 function renderProjPage(){
+  if (isD()){ projRenderD(); return; }            // W1129-02：主題 D 走 Mac／iPhone 版
+  $('#projD').innerHTML = '';
+  projRenderOld();
+}
+function projRenderOld(){
   const L = projLists();
   if (projSel){                                   // 從別處指定案場（首頁卡、得標轉入）→自動切到它所在的分段
     if (L.act.find(p => p.id === projSel)) setProjSeg('active');
@@ -2486,7 +2592,11 @@ function renderProjPage(){
   if (!p){ box.innerHTML = projSeg === 'done'
       ? '<div class="card"><div class="empty">目前沒有已完工案場。案場狀態改為「保固中」或「已結案」後會出現在這裡。</div></div>'
       : '<div class="card"><div class="empty">目前無在建案。按「＋ 新增案場」，或在投標案得標後一鍵轉入。</div></div>'; return; }
-
+  projDetailRender(p);
+}
+/* 案場詳細（基本資料、請款期數、支出）：A/B/C 與主題 D 共用 */
+function projDetailRender(p){
+  const box = $('#projDetail');
   const spent = (p.expenses||[]).reduce((s,e)=>s+(+e.amt||0),0);
   const inPaid = (p.billing||[]).filter(b=>b.status==='入帳').reduce((s,b)=>s+(+p.contract||0)*(+b.pct||0)/100,0);
   const spendPct = p.budget>0 ? Math.round(spent/p.budget*100) : 0;
@@ -2590,7 +2700,7 @@ $('#pSave').onclick = () => {
     wEnd:$('#p_wend').value||null, ret:+$('#p_ret').value||0, retOk:$('#p_retok').checked, g95:$('#p_g95').value.trim()||null};
   let p = pEditing;
   if (p){ Object.assign(p, v, {rv:p.rv+1, mt:now()}); }
-  else { p = Object.assign({id:uid(), billing:[], expenses:[], rv:1, mt:now(), del:false}, v); D.projects.push(p); projSel = p.id; }
+  else { p = Object.assign({id:uid(), billing:[], expenses:[], rv:1, mt:now(), del:false}, v); D.projects.push(p); projSel = p.id; pjOpen = p.id; }
   save(); fbPushDoc('projects', p); $('#pmask').classList.remove('on'); renderAll(); toast('已儲存 ✓');
 };
 $('#pDel').onclick = () => {
@@ -2603,6 +2713,7 @@ $('#pDel').onclick = () => {
 /* ════════ 投標案頁 ════════ */
 const STAGE_NAME = {prep:'領標・備標', est:'估算中', sub:'已送標', open:'待開標', won:'得標', lost:'未得標'};
 function renderBidPage(){
+  if (isD()) bidRenderD(); else $('#bidD').innerHTML = '';   // W1129-02：主題 D 看板換成 Mac／iPhone 版；待追款、名冊照舊
   const bs = aliveB();
   const colHtml = (stages, title, extra) => {
     const list = bs.filter(b => stages.includes(b.stage));
@@ -2693,7 +2804,7 @@ $('#bWin').onclick = () => {
     wEnd:null, ret:0, retOk:false, g95:null,
     billing:[{pct:30,due:null,status:'待請'},{pct:40,due:null,status:'待請'},{pct:30,due:null,status:'待請'}],
     expenses:[], rv:1, mt:now(), del:false};
-  D.projects.push(p); projSel = p.id;
+  D.projects.push(p); projSel = p.id; pjOpen = p.id;
   save(); fbPushDoc('bids', b); fbPushDoc('projects', p);
   $('#bmask').classList.remove('on'); go('proj'); toast('已轉為在建案，估價金額成為預算基準');
 };
@@ -4973,49 +5084,7 @@ function pBar(pct, col, st){
 }
 
 /* ════════ W1126-02：主題 D 個人頁（待辦、財務、健康、旅遊） ════════ */
-function renderMePage(){
-  const t = todayStr();
-  /* ① 待辦 */
-  const tds = alive().filter(i => i.kind==='td' && !i.done).sort((a,b)=> (a.date||'9999') < (b.date||'9999') ? -1:1);
-  const dueN = tds.filter(i => i.date === t).length;            // W1126-19：只算今天，逾期另計
-  const overN = tds.filter(i => i.date && i.date < t).length;
-  const tdRows = tds.slice(0,3).map(i => {
-    const late = i.date && i.date < t;
-    return `<div class="me-li"><i class="me-ck"></i><span>${esc(i.title)}</span>${i.date?`<em class="${late?'late':''}">${late?'逾期':dWhen(i.date)}</em>`:''}</div>`;
-  }).join('');
-  const cTodo = `<div class="me-card me-todo" data-me="todo"><div class="me-hd"><i class="me-ic" style="--mc:var(--case);"><svg class="ic"><use href="#i-todo"></use></svg></i>待辦<span>›</span></div>
-    <div class="me-big">${dueN}<small>件今天到期</small></div>
-    <div class="me-sub">未完成共 ${tds.length} 件${overN ? `・<span class="late">逾期 ${overN} 件</span>` : ''}</div>
-    ${tdRows ? `<div class="me-list">${tdRows}</div>` : '<div class="me-empty">沒有未完成待辦</div>'}</div>`;
-  /* ② 財務：維持「首頁不顯示金額」規則，只當入口 */
-  const nPend = pendingRecurs().length;
-  const cFin = `<div class="me-card" data-me="fin"><div class="me-hd"><i class="me-ic" style="--mc:var(--soon);"><svg class="ic"><use href="#i-fin"></use></svg></i>財務<em class="me-lk"><svg class="ic"><use href="#i-lock"></use></svg>已上鎖</em><span>›</span></div>
-    <div class="me-sub">${nPend ? `<b class="warn">${nPend} 筆固定收支待確認</b>` : '點進去看金額'}</div></div>`;
-  /* ③ 健康 */
-  const ws = D.weights.filter(w => !w.del && w.kg).sort((a,b)=> a.date<b.date?-1:1);
-  const cur = ws[ws.length-1];
-  const m30 = ws.filter(w => w.date >= ymd(new Date(Date.now()-30*86400000)));
-  const d30 = (cur && m30.length>1) ? (cur.kg - m30[0].kg) : null;
-  const exN = exerciseWeekCount(), exT = (D.prefs.health && D.prefs.health.exWeek) || 3;
-  const cHealth = `<div class="me-card" data-me="health"><div class="me-hd"><i class="me-ic" style="--mc:var(--life);"><svg class="ic"><use href="#i-health"></use></svg></i>健康<span>›</span></div>
-    <div class="me-row"><div class="me-rgw"><span class="cpc me-rg">${ringSvg(Math.min(100, exN/exT*100), 'var(--life)')}<b>${exN}/${exT}</b></span><small>本週運動</small></div>
-    <div><div class="me-sub">最近體重</div><div class="me-big sm">${cur ? cur.kg + '<small>kg</small>' : '—'}</div>
-    ${d30===null ? '' : `<div class="me-sub">30 天 ${d30>0?'+':''}${d30.toFixed(1)} kg</div>`}</div></div></div>`;
-  /* ④ 旅遊 */
-  const near = D.trips.filter(x => !x.del && x.kind==='near' && !x.done && x.start && (x.end||x.start) >= t)
-    .sort((a,b)=> a.start < b.start ? -1:1);
-  const nx = near[0], n2 = near[1];
-  let tripIn;
-  if (nx){
-    const n = dayDiff(nx.start);
-    tripIn = `<div class="me-sub">下一趟</div><div class="me-big sm">${esc(nx.name)}</div>
-      <div class="me-cd">${n>0 ? `<b>${n}</b><span>天後出發</span>` : '<b class="sm">旅行中</b>'}<span>${mdS(nx.start)}${nx.end?'～'+mdS(nx.end):''}</span></div>
-      ${n2 ? `<div class="me-li plain"><span>之後：${esc(n2.name)}</span><em>${mdS(n2.start)}</em></div>` : ''}`;
-  } else tripIn = '<div class="me-empty">還沒有近期旅程</div>';
-  const cTrip = `<div class="me-card" data-me="trip"><div class="me-hd"><i class="me-ic" style="--mc:var(--co);"><svg class="ic"><use href="#i-trip"></use></svg></i>旅遊<span>›</span></div>${tripIn}</div>`;
-  $('#meBox').innerHTML = `<div class="me-grid">${cTodo}<div class="me-col">${cHealth}${cFin}${cTrip}</div></div>`;   // W1126-17：拿掉大標；左待辦、右三張
-  $$('#meBox [data-me]').forEach(n => n.onclick = () => go(n.dataset.me));
-}
+/* （W1129-02：個人頁改到下方 renderMePage，Mac／iPhone 版） */
 function coRow(c){
   const di = coDueInfo(c), p = Math.max(0, Math.min(100, +c.pct||0));
   const col = c.done ? 'var(--life)' : di.cls==='late' ? 'var(--urgent)' : 'var(--case)';
@@ -5103,6 +5172,167 @@ function coRenderD(){
   $$('#coBox [data-cobid]').forEach(n => n.onclick = () => { const id = n.dataset.cobid; go('bid'); openBid(id); });
   const bl = $('#coBidGo'); if (bl) bl.onclick = () => go('bid');
   const ba = $('#coBidAdd'); if (ba) ba.onclick = () => openBid(null);
+}
+/* ════════ W1129-02：主題 D 案場、投標、個人——沿用公司頁的 Mac 版（.dmac）／iPhone 版（.dios）同一套樣式 ════════ */
+const CHEV = '<svg class="ic chev"><use href="#i-chev"></use></svg>';
+function dDateW(ds){ return mdS(ds) + ' 週' + WD[new Date(ds + 'T00:00:00').getDay()]; }
+function dDateY(ds){ return ds.slice(0,4) === todayStr().slice(0,4) ? mdS(ds) : (+ds.slice(0,4)) + '/' + mdS(ds); }
+function dRemain(ds){ const n = dayDiff(ds); return n < 0 ? {t:'晚 ' + (-n) + ' 天', cls:'late'} : n === 0 ? {t:'今天', cls:'soon'} : {t:'剩 ' + n + ' 天', cls: n <= 3 ? 'soon' : ''}; }
+function dSegBtn(attr, cur, k, t, n){ return `<button ${attr}="${k}" class="${cur === k ? 'on' : ''}">${t} <span>${n}</span></button>`; }
+function dSide(attr, cur, k, label, col, n){ return `<button class="msi${cur === k ? ' on' : ''}${n ? '' : ' z'}" ${attr}="${esc(k)}"><u style="background:${col};"></u><span>${esc(label)}</span><small>${n}</small></button>`; }
+function dCd(n){ return n < 0 ? '<small>已晚</small>' + (-n) + '<span>天</span>' : n === 0 ? '<small>就是</small>今天' : '<small>還有</small>' + n + '<span>天</span>'; }
+
+/* ── 案場 ── */
+let pjFil = 'all', pjSide = '', pjOpen = null;
+const PJ_ST = {active:{n:'施工中', c:'#E07B2A'}, warranty:{n:'保固中', c:'#8E8E93'}, done:{n:'已結案', c:'#AEAEB2'}};
+function pjNode(p){
+  if (p.status === 'warranty') return p.wEnd ? {t:'保固到期', d:p.wEnd} : {t:'保固到期日未設', d:null};
+  if (p.status === 'done') return {t:'已結案', d:null};
+  const bl = (p.billing||[]).map((b,i) => Object.assign({i}, b)).filter(b => b.due && b.status !== '入帳').sort((a,b) => a.due < b.due ? -1 : 1)[0];
+  return bl ? {t:'第 ' + (bl.i+1) + ' 期請款・' + (bl.status || '待請'), d:bl.due} : {t:'尚無請款節點', d:null};
+}
+function projRenderD(){
+  const all = aliveP(), L = projLists();
+  const act = L.act, wr = L.fin.filter(p => p.status === 'warranty'), dn = L.fin.filter(p => p.status === 'done');
+  const st = {active:act, warranty:wr, done:dn};
+  if (pjOpen && !all.find(p => p.id === pjOpen)) pjOpen = null;
+  /* ── 桌機：Mac 版 ── */
+  const segOk = p => pjFil === 'all' || (pjFil === 'active' ? p.status === 'active' : p.status !== 'active');
+  const gs = ['active','warranty','done'].map(k => ({k, its: st[k].filter(p => segOk(p) && (!pjSide || p.status === pjSide))})).filter(g => g.its.length);
+  const trow = p => { const nd = pjNode(p), f = p.status !== 'active', r = nd.d && !f ? dRemain(nd.d) : null;
+    return `<tr class="rw${f ? ' fin' : ''}${pjOpen === p.id ? ' on' : ''}" data-pj="${esc(p.id)}"><td class="nm">${esc(p.name)}</td><td class="nd">${esc(nd.t)}</td>`
+      + `<td class="dt${nd.d ? '' : ' z'}${r ? ' ' + r.cls : ''}">${nd.d ? dDateY(nd.d) + ' 週' + WD[new Date(nd.d + 'T00:00:00').getDay()] : '—'}${r ? `<small>${r.t}</small>` : ''}</td>`
+      + `<td class="pg">${coSeg(p.prog, f ? '#C7C7CC' : PJ_ST.active.c)}<em${f ? ' class="z"' : ''}>${+p.prog || 0}%</em></td></tr>`; };
+  const body = gs.length ? gs.map(g => `<tr class="gh"><td colspan="4" style="color:${g.k === 'active' ? PJ_ST.active.c : '#8E8E93'};">${PJ_ST[g.k].n}<span>${g.its.length} 案</span></td></tr>` + g.its.map(trow).join('')).join('')
+    : `<tr class="emp"><td colspan="4">${all.length ? '這一類目前沒有案場' : '目前沒有案場。按「＋ 新增案場」，或在投標案得標後一鍵轉入。'}</td></tr>`;
+  const mac = `<div class="dmac pjmac">
+    <div class="mtb"><h2>案場</h2><div class="mseg">${dSegBtn('data-pjf', pjFil, 'all', '全部', all.length)}${dSegBtn('data-pjf', pjFil, 'active', '施工中', act.length)}${dSegBtn('data-pjf', pjFil, 'fin', '保固', wr.length + dn.length)}</div><button class="btn stat pjEye"><svg class="ic"><use href="#i-eye"></use></svg> 金額</button></div>
+    <div class="mbd"><nav class="msb"><div class="msh">案場</div>${dSide('data-pjside', pjSide, '', '全部案場', '#8E8E93', all.length)}${['active','warranty','done'].map(k => dSide('data-pjside', pjSide, k, PJ_ST[k].n, PJ_ST[k].c, st[k].length)).join('')}<button class="msi med bt pjAdd">＋ 新增案場</button></nav>
+      <div class="mtw"><table class="mtab"><colgroup><col><col style="width:11rem"><col style="width:8rem"><col style="width:10.5rem"></colgroup>
+        <thead><tr><th>案場</th><th>下一個節點</th><th>日期</th><th>進度</th></tr></thead><tbody>${body}</tbody></table></div></div></div>`;
+  /* ── 手機：iPhone 版 ── */
+  const nodes = act.map(p => ({p, nd:pjNode(p)})).concat(wr.map(p => ({p, nd:pjNode(p)}))).filter(x => x.nd.d)
+    .sort((a,b) => a.nd.d < b.nd.d ? -1 : 1).slice(0, 2);
+  const hero = nodes.length ? `<div class="ilab">最近的節點</div><div class="ipn icd2${nodes.length === 1 ? ' one' : ''}">` + nodes.map(x => { const n = dayDiff(x.nd.d), r = dRemain(x.nd.d);
+      return `<div class="c" data-pj="${esc(x.p.id)}"><div class="k">${esc(x.p.name)}</div><div class="t">${esc(x.nd.t)}</div><div class="n ${r.cls}">${dCd(n)}</div><div class="s">${dDateW(x.nd.d)}</div></div>`; }).join('') + '</div>' : '';
+  const ia = act.length ? act.map(p => `<div class="irow" data-pj="${esc(p.id)}"><div class="tx"><div class="t">${esc(p.name)}</div></div><div class="pb">${coSeg(p.prog, PJ_ST.active.c)}<em>${+p.prog || 0}%</em></div>${CHEV}</div>`).join('')
+    : '<div class="iemp">目前沒有施工中的案場</div>';
+  const fin = wr.concat(dn);
+  const iw = fin.map(p => `<div class="irow" data-pj="${esc(p.id)}"><div class="tx"><div class="t">${esc(p.name)}</div><div class="s">${PJ_ST[p.status].n}</div></div><span class="rt">${p.status === 'warranty' ? (p.wEnd ? '保固至 ' + dDateY(p.wEnd) : '未設') : (p.wEnd ? dDateY(p.wEnd) : '—')}</span>${CHEV}</div>`).join('');
+  const ios = `<div class="dios pjios"><div class="ihd"><h2>案場</h2><button class="btn stat pjEye"><svg class="ic"><use href="#i-eye"></use></svg> 金額</button></div>${hero}
+    <div class="ilab" style="color:${PJ_ST.active.c};"><u style="background:${PJ_ST.active.c};"></u>施工中<small>${act.length} 案</small></div><div class="ipn">${ia}</div>
+    ${fin.length ? `<div class="ilab" style="color:#8E8E93;"><u style="background:#8E8E93;"></u>保固中・已結案<small>${fin.length} 案</small></div><div class="ipn">${iw}</div>` : ''}
+    <div class="ipn iadd"><button class="pjAdd">＋ 新增案場</button></div></div>`;
+  $('#projD').innerHTML = mac + ios;
+  const p = pjOpen && all.find(x => x.id === pjOpen);
+  if (p){ projDetailRender(p);
+    $('#projDetail').insertAdjacentHTML('afterbegin', `<div class="pjdh"><b>${esc(p.name)}</b><span>${PJ_ST[p.status] ? PJ_ST[p.status].n : ''}</span><button class="lnk" id="pjClose">收起</button></div>`);
+    $('#pjClose').onclick = () => { pjOpen = null; renderProjPage(); };
+  } else $('#projDetail').innerHTML = '';
+  const B = $('#projD');
+  B.querySelectorAll('.pjAdd').forEach(n => n.onclick = () => openProj(null));
+  B.querySelectorAll('.pjEye').forEach(n => n.onclick = toggleMoney);
+  B.querySelectorAll('[data-pjf]').forEach(n => n.onclick = () => { pjFil = n.dataset.pjf; pjSide = ''; renderProjPage(); });
+  B.querySelectorAll('[data-pjside]').forEach(n => n.onclick = () => { pjSide = n.dataset.pjside; pjFil = 'all'; renderProjPage(); });
+  B.querySelectorAll('[data-pj]').forEach(n => n.onclick = () => { const id = n.dataset.pj; pjOpen = pjOpen === id ? null : id; projSel = id; renderProjPage();
+    if (pjOpen){ const d = $('#projDetail'); if (d.scrollIntoView) d.scrollIntoView({block:'start'}); } });
+}
+
+/* ── 投標 ── */
+let bdFil = 'live', bdSide = '', bdDoneOpen = false;
+const BD_LIVE = ['prep','est','sub','open'], BD_SEG = {prep:2, est:4, sub:6, open:8, won:10, lost:10}, BD_AMB = '#BA7517';
+const bdClose = b => (b.dates && b.dates.close) || null;
+function bdTag(b){ const c = bdClose(b); if (!c || !BD_LIVE.includes(b.stage)) return ''; const n = dayDiff(c); return n >= 0 && n <= 7 ? `<i class="dtag">${n ? n + ' 天' : '今天'}</i>` : ''; }
+function bdSort(a, b){ const ka = bdKey(a), kb = bdKey(b); return ka < kb ? -1 : ka > kb ? 1 : 0; }
+function bdKey(b){ const c = bdClose(b); if (!c) return '3'; const n = dayDiff(c); return n >= 0 ? '1' + c : '2' + String(99999999 - +c.replace(/-/g, '')); }   // 未來的先（近→遠），已過截止的其次（新→舊），沒填的最後
+function bidRenderD(){
+  const bs = aliveB(), live = bs.filter(b => BD_LIVE.includes(b.stage)).sort(bdSort);
+  const won = bs.filter(b => b.stage === 'won').sort(bdSort), lost = bs.filter(b => b.stage === 'lost').sort(bdSort);
+  if (bdSide && !STAGE_NAME[bdSide]) bdSide = '';
+  /* ── 桌機：Mac 版 ── */
+  let list = bdFil === 'won' ? won : bdFil === 'lost' ? lost : live;
+  if (bdSide) list = list.filter(b => b.stage === bdSide);
+  const wk = b => { const c = bdClose(b); if (!c) return false; const n = dayDiff(c); return n >= 0 && n <= 7; };
+  const gs = bdFil === 'live' ? [{n:'本週截止', c:'var(--urgent)', its:list.filter(wk)}, {n:'之後', c:'#8E8E93', its:list.filter(b => !wk(b))}]
+    : [{n: bdFil === 'won' ? '已決標・得標' : '未得標', c:'#8E8E93', its:list}];
+  const trow = b => { const c = bdClose(b), f = !BD_LIVE.includes(b.stage), past = c && dayDiff(c) < 0;
+    return `<tr class="rw${b.stage === 'lost' ? ' fin' : ''}" data-bd="${esc(b.id)}"><td class="nm">${esc(b.name)}</td><td class="ow">${esc(b.owner || '—')}</td>`
+      + `<td class="dt${!c || past || f ? ' z' : ''}">${c ? dDateY(c) + ' 週' + WD[new Date(c + 'T00:00:00').getDay()] : '未定'}${bdTag(b)}</td>`
+      + `<td class="pg">${coSeg(BD_SEG[b.stage] * 10, b.stage === 'lost' ? '#C7C7CC' : BD_AMB)}<em${b.stage === 'lost' ? ' class="z"' : ''}>${STAGE_NAME[b.stage] || ''}</em></td></tr>`; };
+  const gsv = gs.filter(g => g.its.length);
+  const body = gsv.length ? gsv.map(g => `<tr class="gh"><td colspan="4" style="color:${g.c};">${g.n}<span>${g.its.length} 案</span></td></tr>` + g.its.map(trow).join('')).join('')
+    : `<tr class="emp"><td colspan="4">${bdFil === 'won' ? '還沒有得標的案子' : bdFil === 'lost' ? '沒有未得標的案子' : '目前沒有進行中的投標案'}</td></tr>`;
+  const sc = st => st === 'won' ? 'var(--life)' : st === 'lost' ? '#AEAEB2' : BD_AMB;
+  const mac = `<div class="dmac bdmac">
+    <div class="mtb"><h2>投標案</h2><div class="mseg">${dSegBtn('data-bdf', bdFil, 'live', '進行中', live.length)}${dSegBtn('data-bdf', bdFil, 'won', '已決標', won.length)}${dSegBtn('data-bdf', bdFil, 'lost', '未得標', lost.length)}</div><button class="btn stat bdEye"><svg class="ic"><use href="#i-eye"></use></svg> 金額</button></div>
+    <div class="mbd"><nav class="msb"><div class="msh">作業階段</div>${dSide('data-bdside', bdSide, '', '全部階段', '#8E8E93', bs.length)}${Object.keys(STAGE_NAME).map(k => dSide('data-bdside', bdSide, k, STAGE_NAME[k], sc(k), bs.filter(b => b.stage === k).length)).join('')}<button class="msi med bt bdAdd">＋ 新增投標案</button></nav>
+      <div class="mtw"><table class="mtab"><colgroup><col><col style="width:8.5rem"><col style="width:10rem"><col style="width:12.5rem"></colgroup>
+        <thead><tr><th>投標案</th><th>業主</th><th>截止</th><th>階段</th></tr></thead><tbody>${body}</tbody></table></div></div></div>`;
+  /* ── 手機：iPhone 版 ── */
+  const nx = live.filter(b => bdClose(b) && dayDiff(bdClose(b)) >= 0)[0];
+  const hero = nx ? (() => { const c = bdClose(nx), n = dayDiff(c);
+      return `<div class="ipn ihero" data-bd="${esc(nx.id)}"><div class="tx"><div class="k">最近截止${nx.owner ? '・<i>' + esc(nx.owner) + '</i>' : ''}</div><div class="t">${esc(nx.name)}</div><div class="s">${dDateW(c)}・${STAGE_NAME[nx.stage]}</div></div>
+        <div class="cd big late">${n ? '<small>還剩</small>' + n + '<span>天</span>' : '<small>截止</small>今天'}</div></div>`; })()
+    : `<div class="ipn ihero"><div class="tx"><div class="k">最近截止</div><div class="t">目前沒有即將截止的投標案</div></div></div>`;
+  const irow = b => { const c = bdClose(b), f = !BD_LIVE.includes(b.stage), r = c && !f ? dRemain(c) : null;
+    return `<div class="irow" data-bd="${esc(b.id)}"><div class="tx"><div class="t">${esc(b.name)}</div><div class="s ${r && dayDiff(c) >= 0 && dayDiff(c) <= 7 ? 'late' : ''}">${c ? '截止 ' + dDateW(c) + (r && dayDiff(c) >= 0 ? '・' + r.t : '') : '截止日未定'}${b.owner ? '・' + esc(b.owner) : ''}</div>`
+      + `<div class="pb">${coSeg(BD_SEG[b.stage] * 10, b.stage === 'lost' ? '#C7C7CC' : BD_AMB)}<em${b.stage === 'lost' ? ' class="z"' : ''}>${STAGE_NAME[b.stage]}</em></div></div>${CHEV}</div>`; };
+  const fin = won.concat(lost);
+  const ios = `<div class="dios bdios"><div class="ihd"><h2>投標案</h2><button class="btn stat bdEye"><svg class="ic"><use href="#i-eye"></use></svg> 金額</button></div>${hero}
+    <div class="ilab" style="color:${BD_AMB};"><u style="background:${BD_AMB};"></u>進行中<small>${live.length} 案</small></div><div class="ipn">${live.length ? live.map(irow).join('') : '<div class="iemp">目前沒有進行中的投標案</div>'}</div>
+    <div class="ipn idone"><div class="irow ifold" id="bdDoneTgM"><div class="tx"><div class="t">已決標・未得標</div></div><span class="rt">${fin.length} 案</span><svg class="ic chev${bdDoneOpen ? ' on' : ''}"><use href="#i-chev"></use></svg></div>${bdDoneOpen ? fin.map(irow).join('') : ''}</div>
+    <div class="ipn iadd"><button class="bdAdd">＋ 新增投標案</button></div></div>`;
+  $('#bidD').innerHTML = mac + ios;
+  const B = $('#bidD');
+  B.querySelectorAll('.bdAdd').forEach(n => n.onclick = () => openBid(null));
+  B.querySelectorAll('.bdEye').forEach(n => n.onclick = toggleMoney);
+  B.querySelectorAll('[data-bdf]').forEach(n => n.onclick = () => { bdFil = n.dataset.bdf; bdSide = ''; renderBidPage(); });
+  B.querySelectorAll('[data-bdside]').forEach(n => n.onclick = () => { const k = n.dataset.bdside; bdSide = k; if (k) bdFil = k === 'won' ? 'won' : k === 'lost' ? 'lost' : 'live'; renderBidPage(); });
+  B.querySelectorAll('[data-bd]').forEach(n => n.onclick = () => openBid(n.dataset.bd));
+  const tg = $('#bdDoneTgM'); if (tg) tg.onclick = () => { bdDoneOpen = !bdDoneOpen; renderBidPage(); };
+}
+
+/* ── 個人頁（主題 D 專用）：待辦表格＋財務、健康、旅遊入口 ── */
+function meTodoDue(i){ if (!i.date) return {t:'無期限', cls:'z'}; const n = dayDiff(i.date);
+  return n < 0 ? {t:'逾期 ' + (-n) + ' 天', cls:'late'} : n === 0 ? {t:'今天' + (i.time ? ' ' + i.time : ''), cls:'soon'} : {t:dWhen(i.date) + (i.time ? ' ' + i.time : ''), cls: n <= 3 ? 'soon' : ''}; }
+function renderMePage(){
+  const we = weekEndStr();
+  const tds = alive().filter(i => i.kind==='td' && !i.done).sort((a,b) => ((a.date||'9999') + (a.time||'')) < ((b.date||'9999') + (b.time||'')) ? -1 : 1);
+  const wkT = tds.filter(i => i.date && i.date <= we), later = tds.filter(i => !i.date || i.date > we);
+  const ws = D.weights.filter(w => !w.del && w.kg).sort((a,b) => a.date < b.date ? -1 : 1), cur = ws[ws.length-1];
+  const t = todayStr(), trips = D.trips.filter(x => !x.del && x.kind==='near' && !x.done && x.start && (x.end||x.start) >= t);
+  const OT = [
+    {k:'fin', n:'財務', ic:'i-fin', c:'var(--soon)', s:'入口'},
+    {k:'health', n:'健康', ic:'i-health', c:'var(--life)', s: cur ? cur.kg + ' kg' : '未記錄'},
+    {k:'trip', n:'旅遊', ic:'i-trip', c:'var(--co)', s: trips.length + ' 趟'}];
+  const icon = (ic, c) => `<i class="me-ic" style="--mc:${c};"><svg class="ic"><use href="#${ic}"></use></svg></i>`;
+  /* ── 桌機：Mac 版 ── */
+  const trow = i => { const d = meTodoDue(i);
+    return `<tr class="rw" data-td="${esc(i.id)}"><td class="ckc"><button class="tck${d.cls === 'late' ? ' late' : ''}" data-tdck="${esc(i.id)}" aria-label="標為完成"></button></td><td class="nm">${esc(i.title)}</td><td class="lf ${d.cls}">${d.t}</td><td class="nt">${esc(DSC[i.scope] || '個人')}</td></tr>`; };
+  const gs = [{n:'本週', its:wkT}, {n:'之後', its:later}].filter(g => g.its.length);
+  const body = gs.length ? gs.map(g => `<tr class="gh"><td colspan="4" style="color:${g.n === '本週' ? 'var(--navy)' : '#8E8E93'};">${g.n}<span>${g.its.length} 件</span></td></tr>` + g.its.map(trow).join('')).join('')
+    : '<tr class="emp"><td colspan="4">沒有未完成的待辦</td></tr>';
+  const side = `<button class="msi mei on" data-mesel="todo">${icon('i-todo', 'var(--case)')}<span>待辦</span><small>${tds.length}</small></button>`
+    + OT.map(o => `<button class="msi mei" data-mego="${o.k}">${icon(o.ic, o.c)}<span>${o.n}</span><small>${esc(o.s)}</small></button>`).join('');
+  const mac = `<div class="dmac memac">
+    <div class="mtb"><h2>個人・待辦</h2><button class="btn pri meAddTd">＋ 新增待辦</button></div>
+    <div class="mbd"><nav class="msb"><div class="msh">個人</div>${side}</nav>
+      <div class="mtw"><table class="mtab"><colgroup><col style="width:3rem"><col><col style="width:8.5rem"><col style="width:6.5rem"></colgroup>
+        <thead><tr><th></th><th>事項</th><th>期限</th><th>備註</th></tr></thead><tbody>${body}<tr class="gh dg" data-mego="todo"><td colspan="4">待辦清單・已完成 ›</td></tr></tbody></table></div></div></div>`;
+  /* ── 手機：iPhone 版 ── */
+  const irow = i => { const d = meTodoDue(i);
+    return `<div class="irow" data-td="${esc(i.id)}"><button class="tck${d.cls === 'late' ? ' late' : ''}" data-tdck="${esc(i.id)}" aria-label="標為完成"></button><div class="tx"><div class="t">${esc(i.title)}</div></div><span class="rt ${d.cls}">${d.t}</span></div>`; };
+  const ios = `<div class="dios meios"><div class="ihd"><h2>個人</h2><button class="btn pri meAddTd">＋ 待辦</button></div>
+    <div class="ilab" style="color:var(--case);"><u style="background:var(--case);"></u>待辦<small>未完成 ${tds.length} 件</small></div>
+    <div class="ipn metd">${tds.length ? tds.slice(0, 3).map(irow).join('') : '<div class="iemp">沒有未完成的待辦</div>'}<div class="irow imore" data-mego="todo"><div class="tx"><div class="t">${tds.length > 3 ? '全部 ' + tds.length + ' 件' : '待辦清單・已完成'}</div></div>${CHEV}</div></div>
+    <div class="ilab">其他</div>
+    <div class="ipn meot">${OT.map(o => `<div class="irow" data-mego="${o.k}">${icon(o.ic, o.c)}<div class="tx"><div class="t">${o.n}</div></div><span class="rt">${esc(o.s)}</span>${CHEV}</div>`).join('')}</div></div>`;
+  $('#meBox').innerHTML = mac + ios;
+  const B = $('#meBox');
+  B.querySelectorAll('.meAddTd').forEach(n => n.onclick = () => openAdd('td'));
+  B.querySelectorAll('[data-mego]').forEach(n => n.onclick = () => go(n.dataset.mego));
+  B.querySelectorAll('[data-td]').forEach(n => n.onclick = e => { if (e.target.closest('[data-tdck]')) return; openEdit(n.dataset.td); });
+  B.querySelectorAll('[data-tdck]').forEach(n => n.onclick = e => { e.stopPropagation(); toggleDone(n.dataset.tdck); toast('已完成'); });
 }
 /* ── 編輯類別：新增、改名（底下事項跟著改）、換顏色、排順序、0 件才能刪 ── */
 let ccWork = [], ccNewC = CO_SW[4];
