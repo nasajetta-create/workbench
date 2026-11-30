@@ -778,10 +778,9 @@
   #page-health.dwmode.dwtgt #whCard{display:block;}
   body:not([data-skin="D"]){--navy:var(--case); --gold:var(--soon); --sep:color-mix(in srgb, var(--line) 55%, var(--card));}
   body:not([data-skin="D"]) .dw-card{border:1px solid var(--line); box-shadow:none;}
-  body:not([data-skin="D"]) :is(.dw-card,.dw-six,.dw-wk,.dw-seg,.dw-seg button,.dw-seg select,.ck-list,.ws-pm,.dw-add,.ck-up,.ws-btns .btn,#ckTxt,.ck-pv,.ws-grab,.dw-tg .btn){border-radius:0;}
+  body:not([data-skin="D"]) :is(.dw-card,.dw-six,.dw-wk,.dw-seg,.dw-seg button,.dw-seg select,.ck-list,.dw-add,.ck-up,.ws-btns .btn,#ckTxt,.ck-pv,.ws-grab,.dw-tg .btn){border-radius:0;}
+  body:not([data-skin="D"]) #wsMask :is(.ws-grp,.ws-r input,.ws-auto){border-radius:0;}
   body:not([data-skin="D"]) .dw-add{display:none !important;}
-  .ws-kg input::-webkit-inner-spin-button, .ws-kg input::-webkit-outer-spin-button, .ws-row input::-webkit-inner-spin-button, .ws-row input::-webkit-outer-spin-button{-webkit-appearance:none; margin:0;}
-  .ws-kg input, .ws-row input{-moz-appearance:textfield; appearance:textfield;}
   .dw-card{background:var(--card); border-radius:1.25rem; padding:1.1rem 1.3rem; margin-bottom:.9rem; box-shadow:0 1px 2px rgba(0,0,0,.03);}
   .dw-h{display:flex; align-items:center; justify-content:space-between; gap:.6rem; margin-bottom:.6rem; flex-wrap:wrap;}
   .dw-h b{font-size:1.05rem; font-weight:800;}
@@ -858,6 +857,88 @@
   .dw-tbl td.k{font-weight:800;}
   .dw-more{display:block; margin:.6rem auto 0; font-size:.9rem; font-weight:700; color:var(--navy);}
   .dw-add{display:none;}
+  /* ════ W1130-02：主題 D 案場詳細（一個外框＋三欄） ════ */
+  body[data-skin="D"] .pjd{background:#fff; border:1px solid #D1D1D6; border-radius:.9rem; overflow:hidden; margin:1.2rem 0 1rem;}
+  body[data-skin="D"] .pjd .pjd-hd{display:flex; align-items:center; flex-wrap:wrap; gap:.3rem .8rem; margin:0; padding:.75rem 1.1rem; border-bottom:1px solid #E5E5EA;}
+  body[data-skin="D"] .pjd .pjd-hd b{font-size:1.35rem; font-weight:800;}
+  body[data-skin="D"] .pjd-tag{font-size:.75rem; font-weight:700; border:1px solid currentColor; border-radius:.4rem; padding:.05rem .45rem; background:color-mix(in srgb, currentColor 10%, transparent);}
+  body[data-skin="D"] .pjd .pjd-hd span.pjd-tag{font-size:.75rem;}
+  body[data-skin="D"] .pjd-sp{flex:1;}
+  body[data-skin="D"] .pjd .pjd-hd .pjd-w{font-size:.85rem; color:#8E8E93; font-weight:600;}
+  body[data-skin="D"] .pjd .pjd-hd .lnk{margin-left:0; min-height:2.75rem; padding:0 .3rem; font-size:.92rem;}
+  body[data-skin="D"] .pjd-cols{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1.3fr);}
+  body[data-skin="D"] .pjd-col{border-left:1px solid #E5E5EA; min-width:0;}
+  body[data-skin="D"] .pjd-col:first-child{border-left:0;}
+  body[data-skin="D"] .pjd-ch{display:flex; align-items:center; justify-content:space-between; gap:.5rem; min-height:2.9rem; padding:.45rem 1rem; background:#F7F7F9; border-bottom:1px solid #E5E5EA;}
+  body[data-skin="D"] .pjd-ch b{font-size:1rem; font-weight:800; white-space:nowrap;}
+  body[data-skin="D"] .pjd-ch small{font-size:.72rem; color:#8E8E93; text-align:right;}
+  body[data-skin="D"] .pjd-pg{display:flex; align-items:center; gap:.5rem; width:100%; min-height:2.9rem; padding:.4rem 1rem; border-bottom:1px solid #F0F0F2; background:none; text-align:left; font-size:.92rem; color:var(--ink);}
+  body[data-skin="D"] .pjd-pg[hidden]{display:none;}
+  body[data-skin="D"] button.pjd-pg:hover{background:#FAFAFB;}
+  body[data-skin="D"] .pjd-pb{display:flex; align-items:center; gap:.5rem; width:100%; justify-content:flex-end;}
+  body[data-skin="D"] .pjd-pl{margin-right:auto; color:#3A3A3C; font-weight:600; white-space:nowrap;}
+  body[data-skin="D"] .pjd-pb > b{min-width:2.8rem; text-align:right; font-variant-numeric:tabular-nums; font-weight:800;}
+  body[data-skin="D"] .pjd-pb > b.o{color:#C0661A;} body[data-skin="D"] .pjd-pb > b.g{color:var(--life);} body[data-skin="D"] .pjd-pb > b.b{color:#2F5FB3;}
+  body[data-skin="D"] .pjd-pge input{width:4.5rem; text-align:right; padding:.35rem .5rem; font-size:1rem;}
+  body[data-skin="D"] .pjd-pge .lnk{min-height:2.75rem; color:var(--navy); font-weight:700; background:none; border:0;}
+  body[data-skin="D"] .pjd-sum{padding:.55rem 1rem; border-bottom:1px solid #F0F0F2; font-size:.88rem;}
+  body[data-skin="D"] .pjd-sum > div{display:flex; justify-content:space-between; align-items:center; gap:.5rem; margin:.25rem 0; flex-wrap:wrap;}
+  body[data-skin="D"] .pjd-sum span{color:#636366;}
+  body[data-skin="D"] .pjd-sum .pjd-pb{width:auto;}
+  body[data-skin="D"] .pjd-sum > div > b{font-variant-numeric:tabular-nums;}
+  body[data-skin="D"] .pjd-sum > div > b.g{color:var(--life);} body[data-skin="D"] .pjd-sum > div > b.rr{color:var(--urgent);}
+  body[data-skin="D"] .pjd-tb{width:100%; border-collapse:collapse; font-size:.86rem; table-layout:auto;}
+  body[data-skin="D"] .pjd-tb th{font-size:.72rem; color:#8E8E93; font-weight:600; text-align:left; padding:.45rem .5rem; border-bottom:1px solid #E5E5EA; white-space:nowrap;}
+  body[data-skin="D"] .pjd-tb td{padding:.2rem .5rem; border-bottom:1px solid #F0F0F2; font-variant-numeric:tabular-nums; height:2.75rem; overflow-wrap:anywhere;}
+  body[data-skin="D"] .pjd-tb :is(th,td):first-child{padding-left:1rem;} body[data-skin="D"] .pjd-tb :is(th,td):last-child{padding-right:1rem;}
+  body[data-skin="D"] .pjd-tb .r{text-align:right; white-space:nowrap;}
+  body[data-skin="D"] .pjd-tb .x{width:2.75rem; padding:0 .4rem 0 0;}
+  body[data-skin="D"] .pjd-emp{color:#8E8E93; text-align:center;}
+  body[data-skin="D"] .pjd-st{min-height:2.75rem; min-width:2.75rem; background:none; border:0; padding:0;}
+  body[data-skin="D"] .pjd-del{width:2.75rem; height:2.75rem; background:none; border:0; color:#8E8E93; display:grid; place-items:center;}
+  body[data-skin="D"] .pjd-t{display:inline-block; font-size:.72rem; font-weight:700; border:1px solid currentColor; border-radius:.4rem; padding:0 .4rem; line-height:1.5; white-space:nowrap; background:color-mix(in srgb, currentColor 10%, transparent);}
+  body[data-skin="D"] .pjd-t.w{color:#8E8E93;} body[data-skin="D"] .pjd-t.c{color:#B8701F;} body[data-skin="D"] .pjd-t.b{color:#2F5FB3;} body[data-skin="D"] .pjd-t.d{color:var(--life);} body[data-skin="D"] .pjd-t.r{color:var(--urgent);}
+  body[data-skin="D"] .pjd-add{display:flex; align-items:center; gap:.4rem; flex-wrap:wrap; padding:.55rem 1rem .7rem;}
+  body[data-skin="D"] .pjd-add input{flex:1 1 5rem; min-width:0; width:auto; padding:.45rem .6rem; font-size:.88rem; border-radius:.5rem;}
+  body[data-skin="D"] .pjd-add input[type="date"]{flex:1 1 8rem;}
+  body[data-skin="D"] .pjd-add .lnk{min-height:2.75rem; padding:0 .3rem; background:none; border:0; color:var(--navy); font-weight:700; font-size:.92rem; white-space:nowrap;}
+  @media (max-width:900px){
+    body[data-skin="D"] .pjd-cols{grid-template-columns:minmax(0,1fr);}
+    body[data-skin="D"] .pjd-col{border-left:0; border-top:1px solid #D1D1D6;}
+    body[data-skin="D"] .pjd-col:first-child{border-top:0;}
+    body[data-skin="D"] .pjd .pjd-hd{padding:.6rem .9rem;}
+  }
+  @media (max-width:360px){
+    body[data-skin="D"] .pjd-tb{font-size:.8rem;}
+    body[data-skin="D"] .pjd-tb th, body[data-skin="D"] .pjd-tb td{padding-left:.3rem; padding-right:.3rem;}
+    body[data-skin="D"] .pjd-tb :is(th,td):first-child{padding-left:.7rem;} body[data-skin="D"] .pjd-tb :is(th,td):last-child{padding-right:.5rem;}
+  }
+  /* ════ W1130-02：主題 D 投標下方・待辦・財務・健康下半・設定——一個區塊一個外框＋淺灰標題列，括號說明變右邊灰字 ════ */
+  .pp{font-style:normal;}
+  body[data-skin="D"] .pp{display:none;}
+  body[data-skin="D"] .card.dfx{background:#fff; border:1px solid #D1D1D6; border-radius:.9rem; box-shadow:none; padding:0; overflow:hidden; margin-bottom:1rem;}
+  body[data-skin="D"] .card.dfx > h3{display:flex; align-items:center; flex-wrap:wrap; gap:.3rem .6rem; margin:0; padding:.5rem 1rem; min-height:2.9rem; background:#F7F7F9; border-bottom:1px solid #E5E5EA; font-family:inherit; font-size:1rem; font-weight:800;}
+  body[data-skin="D"] .card.dfx > h3 .pn{display:inline-block; margin-left:auto; font-size:.75rem; color:#8E8E93; font-weight:600; text-align:right;}
+  body[data-skin="D"] .card.dfx > h3 .pn + .sp{margin-left:.4rem;}
+  body[data-skin="D"] .card.dfx > h3 .sp .btn{position:relative;}
+  body[data-skin="D"] .card.dfx > h3 .sp .btn::before{content:''; position:absolute; inset:-.55rem -.2rem;}
+  body[data-skin="D"] .card.dfx > .bd{padding:.5rem 1rem .8rem;}
+  body[data-skin="D"] .card.dfx.folded > h3, body[data-skin="D"] .card.dfx.afold > h3{margin-bottom:0;}
+  /* W1130-02：跟標準比 */
+  .sd-grp{border:1px solid var(--line); border-radius:.9rem; overflow:hidden; margin-top:.7rem;}
+  .sd-r{display:grid; grid-template-columns:1.4rem minmax(0,1fr) auto; column-gap:.65rem; padding:.75rem .9rem; border-top:1px solid var(--sep); align-items:center;}
+  .sd-r:first-child{border-top:0;}
+  .sd-n{width:1.4rem; height:1.4rem; border-radius:50%; background:var(--navy); color:#fff; font-size:.72rem; font-weight:700; display:grid; place-items:center;}
+  .sd-nm{font-size:1rem; font-weight:700; min-width:0;}
+  .sd-v{text-align:right; font-size:1.35rem; font-weight:800; font-variant-numeric:tabular-nums; white-space:nowrap;}
+  .sd-v small{font-size:.75rem; font-weight:500; color:var(--sub); margin-left:.2rem;}
+  .sd-ex{grid-column:2/4; font-size:.72rem; color:var(--sub); margin-top:.1rem; line-height:1.45;}
+  .sd-d{grid-column:2/4; display:flex; align-items:center; flex-wrap:wrap; gap:.25rem .55rem; margin-top:.3rem; font-size:.82rem; color:var(--sub);}
+  .sd-d b{color:var(--ink);}
+  .sd-t{font-size:.72rem; font-weight:700; border:1px solid currentColor; border-radius:.4rem; padding:0 .35rem; line-height:1.5; white-space:nowrap; background:color-mix(in srgb, currentColor 10%, transparent);}
+  .sd-t.ok{color:var(--life);} .sd-t.mh{color:var(--soon);} .sd-t.hi{color:var(--urgent);} .sd-t.lo{color:var(--case);}
+  .sd-src{font-size:.72rem; color:var(--sub); margin-top:.6rem; line-height:1.6;}
+  body:not([data-skin="D"]) :is(.sd-grp,.sd-t){border-radius:0;}
   /* 記一筆（半頁） */
   #wsMask .modal{max-width:460px; padding:.6rem 1.3rem 1.2rem;}
   .ws-grab{width:2.6rem; height:.3rem; border-radius:999px; background:var(--line); margin:.2rem auto .6rem;}
@@ -865,21 +946,21 @@
   .ws-top b{font-size:1.15rem; font-weight:800;}
   .ws-top button{font-size:1rem; color:var(--sub); font-weight:600;}
   .ws-top input[type="date"]{width:auto; font-weight:700; color:var(--navy); padding:.3rem .5rem;}
-  .ws-kgl{text-align:center; font-size:.9rem; color:var(--sub); margin-top:.9rem;}
-  .ws-kg{display:flex; align-items:center; justify-content:center; gap:.8rem;}
-  .ws-pm{width:3.4rem; height:3.4rem; border-radius:50%; background:var(--page); font-size:1.7rem; font-weight:500; flex:none; display:flex; align-items:center; justify-content:center;}
-  .ws-pm.s{width:2.5rem; height:2.5rem; font-size:1.25rem;}
-  .ws-pm:active{transform:scale(.94);}
-  .ws-kg input{width:10.5rem; font-size:3.6rem; font-weight:800; text-align:center; border:none; background:transparent; padding:0; font-variant-numeric:tabular-nums;}
-  .ws-kg span{font-size:1.2rem; font-weight:700; margin-left:-.6rem;}
-  .ws-tip{text-align:center; font-size:.82rem; color:var(--sub); margin:.2rem 0 .6rem;}
-  .ws-sec{display:flex; justify-content:space-between; font-size:.95rem; font-weight:800; padding:.5rem 0; border-bottom:1px solid var(--line);}
-  .ws-sec span{font-weight:600; color:var(--sub); font-size:.85rem;}
-  .ws-row{display:flex; align-items:center; gap:.5rem; padding:.42rem 0; border-bottom:1px solid var(--sep);}
-  .ws-row label{flex:1; font-size:1rem; font-weight:700; margin:0;}
-  .ws-row label small{display:block; font-size:.72rem; color:var(--sub); font-weight:600;}
-  .ws-row input{width:5.4rem; text-align:center; font-size:1.2rem; font-weight:800; border:none; background:transparent; padding:.2rem 0; font-variant-numeric:tabular-nums;}
-  .ws-row .u{width:2.2rem; font-size:.8rem; color:var(--sub); margin-left:-.4rem;}
+  .ws-cap{display:flex; flex-wrap:wrap; justify-content:space-between; gap:.2rem .6rem; font-size:.78rem; color:var(--sub); margin:.8rem 0 .4rem;}
+  .ws-cap span{font-weight:600;}
+  .ws-grp{border:1px solid var(--line); border-radius:.9rem; overflow:hidden; background:var(--card);}
+  .ws-r{display:flex; align-items:center; gap:.6rem; min-height:3.5rem; padding:0 .85rem; margin:0; border-top:1px solid var(--sep); cursor:text;}
+  .ws-r:first-child{border-top:0;}
+  .ws-n{width:1.4rem; height:1.4rem; border-radius:50%; background:var(--navy); color:#fff; font-size:.75rem; font-weight:700; display:grid; place-items:center; flex:none;}
+  .ws-lb{flex:1; min-width:0; font-size:1rem; font-weight:700; color:var(--ink, inherit); display:flex; align-items:center; flex-wrap:wrap; gap:.2rem .4rem;}
+  .ws-auto{font-size:.7rem; font-weight:600; color:var(--navy); border:1px solid var(--navy); background:color-mix(in srgb, var(--navy) 10%, transparent); border-radius:.4rem; padding:0 .3rem; line-height:1.4; white-space:nowrap;}
+  .ws-auto.hand{color:var(--sub); border-color:var(--sub); background:color-mix(in srgb, var(--sub) 10%, transparent);}
+  #wsMask .ws-r input{width:6.9rem; height:2.6rem; flex:none; box-sizing:border-box; border:1.5px solid var(--navy); border-radius:.6rem; background:var(--card); padding:0 .6rem; text-align:right; font-size:1.35rem; font-weight:800; font-variant-numeric:tabular-nums; color:inherit; -moz-appearance:textfield; appearance:textfield;}
+  .ws-r input::-webkit-inner-spin-button, .ws-r input::-webkit-outer-spin-button{-webkit-appearance:none; margin:0;}
+  #wsMask .ws-r input.pre{color:color-mix(in srgb, var(--sub) 70%, transparent); font-weight:400; border-color:var(--line);}
+  #wsMask .ws-r input:focus{outline:none; background:color-mix(in srgb, var(--navy) 8%, var(--card)); border-color:var(--navy);}
+  .ws-u{width:2.2rem; flex:none; font-size:.8rem; color:var(--sub);}
+  @media (max-width:360px){ .ws-r{gap:.45rem; padding:0 .6rem;} #wsMask .ws-r input{width:6rem;} .ws-u{width:1.9rem;} #wsMask .modal{padding-left:.9rem; padding-right:.9rem;} }
   .ws-btns{display:flex; gap:.6rem; margin-top:1rem;}
   .ws-btns .btn{flex:1; padding:.85rem; font-size:1.05rem;}
   .ws-btns .btn.del{flex:none; padding:.85rem 1.2rem;}
@@ -1533,8 +1614,8 @@
 
     <!-- ═══ 待辦 ═══ -->
     <section class="page" id="page-todo">
-      <div class="card"><h3>待辦清單</h3><div class="bd"><ul class="list" id="todoAll"></ul></div></div>
-      <div class="card"><h3>已完成<span class="pn">（近 30 天）</span></h3><div class="bd"><ul class="list" id="todoDone"></ul></div></div>
+      <div class="card dfx"><h3>待辦清單</h3><div class="bd"><ul class="list" id="todoAll"></ul></div></div>
+      <div class="card dfx"><h3>已完成<span class="pn"><i class="pp">（</i>近 30 天<i class="pp">）</i></span></h3><div class="bd"><ul class="list" id="todoDone"></ul></div></div>
     </section>
 
     <!-- ═══ 個人（W1126-02，主題 D） ═══ -->
@@ -1566,8 +1647,8 @@
       <div id="bidD"></div>   <!-- W1129-02：主題 D 投標（Mac 版／iPhone 版） -->
       <div class="card bdboard"><h3>投標看板<span class="pn">（點卡片編輯・關鍵日期自動進行事曆）</span></h3><div class="bd"><div class="board" id="bidBoard"></div></div></div>
       <div style="display:flex; gap:12px; flex-wrap:wrap;">
-        <div class="card" style="flex:1; min-width:260px;"><h3>待追款<span class="pn">（押標金・保固金）</span></h3><div class="bd" id="chaseBox"></div></div>
-        <div class="card" style="flex:1; min-width:260px;"><h3>業主・協力名冊</h3><div class="bd" id="clientBox"></div></div>
+        <div class="card dfx" style="flex:1; min-width:260px;"><h3>待追款<span class="pn"><i class="pp">（</i>押標金・保固金<i class="pp">）</i></span></h3><div class="bd" id="chaseBox"></div></div>
+        <div class="card dfx" style="flex:1; min-width:260px;"><h3>業主・協力名冊</h3><div class="bd" id="clientBox"></div></div>
       </div>
     </section>
 
@@ -1583,13 +1664,13 @@
           <button data-fsc="all">全部</button><button data-fsc="work">案場</button><button data-fsc="life">個人</button>
         </div>
         <div style="display:flex; gap:12px; flex-wrap:wrap;">
-          <div class="card" style="flex:1; min-width:260px;"><h3>淨資產・財務自由</h3><div class="bd" id="netBox"></div></div>
-          <div class="card" style="flex:1.2; min-width:300px;"><h3>月現金流<span class="pn">（近六個月）</span></h3><div class="bd" id="cfBox"></div></div>
+          <div class="card dfx" style="flex:1; min-width:260px;"><h3>淨資產・財務自由</h3><div class="bd" id="netBox"></div></div>
+          <div class="card dfx" style="flex:1.2; min-width:300px;"><h3>月現金流<span class="pn"><i class="pp">（</i>近六個月<i class="pp">）</i></span></h3><div class="bd" id="cfBox"></div></div>
         </div>
-        <div class="card"><h3><svg class="ic"><use href="#i-sched"></use></svg>固定收支<span class="pn">（每月自動或待確認）</span><span class="sp"><button class="btn" style="padding:3px 12px; font-size:.82rem;" id="recurAdd">＋固定項目</button></span></h3><div class="bd" id="recurBox"></div></div>
-        <div class="card"><h3><svg class="ic"><use href="#i-fin"></use></svg>還款計畫<span class="sp"><button class="btn" style="padding:3px 12px; font-size:.82rem;" id="loanAdd">＋貸款</button></span></h3><div class="bd" id="loanBox"></div></div>
-        <div class="card"><h3><svg class="ic"><use href="#i-bid"></use></svg>明年報稅預估<span class="pn">（點金額列展開稅務參數）</span></h3><div class="bd" id="taxBox"></div></div>
-        <div class="card"><h3>本月收支<span class="pn">（點項目編輯；請款「入帳」自動記收入）</span></h3><div class="bd" id="txBox"></div></div>
+        <div class="card dfx"><h3><svg class="ic"><use href="#i-sched"></use></svg>固定收支<span class="pn"><i class="pp">（</i>每月自動或待確認<i class="pp">）</i></span><span class="sp"><button class="btn" style="padding:3px 12px; font-size:.82rem;" id="recurAdd">＋固定項目</button></span></h3><div class="bd" id="recurBox"></div></div>
+        <div class="card dfx"><h3><svg class="ic"><use href="#i-fin"></use></svg>還款計畫<span class="sp"><button class="btn" style="padding:3px 12px; font-size:.82rem;" id="loanAdd">＋貸款</button></span></h3><div class="bd" id="loanBox"></div></div>
+        <div class="card dfx"><h3><svg class="ic"><use href="#i-bid"></use></svg>明年報稅預估<span class="pn"><i class="pp">（</i>點金額列展開稅務參數<i class="pp">）</i></span></h3><div class="bd" id="taxBox"></div></div>
+        <div class="card dfx"><h3>本月收支<span class="pn"><i class="pp">（</i>點項目編輯；請款「入帳」自動記收入<i class="pp">）</i></span></h3><div class="bd" id="txBox"></div></div>
       </div>
     </section>
 
@@ -1604,11 +1685,11 @@
         <div class="card" id="whCard"><h3><svg class="ic"><use href="#i-weight"></use></svg>體重・體組成<span class="pn">（十年趨勢）</span></h3><div class="bd" id="whBox"></div></div>
         <div class="dwonly" id="dCk"></div>
         <div style="display:flex; gap:12px; flex-wrap:wrap;">
-          <div class="card" style="flex:1; min-width:280px;"><h3><svg class="ic"><use href="#i-health"></use></svg>血壓</h3><div class="bd" id="bpBox"></div></div>
-          <div class="card" style="flex:1; min-width:280px;"><h3><svg class="ic"><use href="#i-focus"></use></svg>運動</h3><div class="bd" id="exBox"></div></div>
+          <div class="card dfx" style="flex:1; min-width:280px;"><h3><svg class="ic"><use href="#i-health"></use></svg>血壓</h3><div class="bd" id="bpBox"></div></div>
+          <div class="card dfx" style="flex:1; min-width:280px;"><h3><svg class="ic"><use href="#i-focus"></use></svg>運動</h3><div class="bd" id="exBox"></div></div>
         </div>
-        <div class="card"><h3><svg class="ic"><use href="#i-cal"></use></svg>回診・用藥<span class="pn">（醫療日曆自動帶入）</span></h3><div class="bd" id="medBox"></div></div>
-        <div class="card" style="border-color:var(--urgent);"><h3 style="color:var(--urgent);"><svg class="ic"><use href="#i-warn"></use></svg>藥物過敏記錄<span class="pn">（就醫時出示）</span></h3><div class="bd" id="algBox"></div></div>
+        <div class="card dfx"><h3><svg class="ic"><use href="#i-cal"></use></svg>回診・用藥<span class="pn"><i class="pp">（</i>醫療日曆自動帶入<i class="pp">）</i></span></h3><div class="bd" id="medBox"></div></div>
+        <div class="card dfx" style="border-color:var(--urgent);"><h3 style="color:var(--urgent);"><svg class="ic"><use href="#i-warn"></use></svg>藥物過敏記錄<span class="pn"><i class="pp">（</i>就醫時出示<i class="pp">）</i></span></h3><div class="bd" id="algBox"></div></div>
       </div>
     </section>
 
@@ -1638,7 +1719,7 @@
     <!-- ═══ 設定 ═══ -->
     <section class="page" id="page-set">
       <div style="font-size:.82rem; color:var(--sub); margin-bottom:10px;" id="vtagSet">—</div>
-      <div class="card"><h3><svg class="ic"><use href="#i-page"></use></svg>頁面</h3><div class="bd">
+      <div class="card dfx"><h3><svg class="ic"><use href="#i-page"></use></svg>頁面</h3><div class="bd">
         <div class="setrow" style="cursor:pointer;" onclick="go('todo')">待辦清單<span style="margin-left:auto; color:var(--sub);">▸</span></div>
         <div class="setrow" style="cursor:pointer;" onclick="go('company')">公司事務<span style="margin-left:auto; color:var(--sub);">▸</span></div>
         <div class="setrow" style="cursor:pointer;" onclick="go('fin')">財務看板<span style="margin-left:auto; color:var(--sub);">▸</span></div>
@@ -1646,10 +1727,10 @@
         <div class="setrow" style="cursor:pointer;" onclick="go('trip')">旅遊規劃<span style="margin-left:auto; color:var(--sub);">▸</span></div>
         <div class="setrow" style="cursor:pointer;" onclick="go('note')">靈感筆記<span style="margin-left:auto; color:var(--sub);">▸</span></div>
       </div></div>
-      <div class="card"><h3><svg class="ic"><use href="#i-page"></use></svg>小工具</h3><div class="bd">
+      <div class="card dfx"><h3><svg class="ic"><use href="#i-page"></use></svg>小工具</h3><div class="bd">
         <div class="setrow" style="cursor:pointer;" onclick="location.href='pdfunlock.html'">移除 PDF 密碼<span style="margin-left:auto; color:var(--sub);">▸</span></div>
       </div></div>
-      <div class="card"><h3><svg class="ic"><use href="#i-look"></use></svg>外觀</h3><div class="bd">
+      <div class="card dfx"><h3><svg class="ic"><use href="#i-look"></use></svg>外觀</h3><div class="bd">
         <div class="setrow">主題
           <span class="skins" id="skinCtl2" style="margin-left:auto;">
             <button data-k="A" title="墨線紙感"><i style="background:#f5f2ea;"></i></button>
@@ -1669,7 +1750,7 @@
         <div class="setrow">首頁卡片排序<button class="btn" id="resetOrder" style="margin-left:auto;">還原預設</button>
           <small>桌機：拖 ⠿ 排序；點 ▾ 收合。手機：長按卡片標題上下移。</small></div>
       </div></div>
-      <div class="card"><h3><svg class="ic"><use href="#i-backup"></use></svg>備份・還原</h3><div class="bd">
+      <div class="card dfx"><h3><svg class="ic"><use href="#i-backup"></use></svg>備份・還原</h3><div class="bd">
         <div class="setrow">匯出備份（JSON）<button class="btn pri" id="expBtn" style="margin-left:auto;">匯出</button>
           <small>完整資料含刪除紀錄，可用於還原或轉移</small></div>
         <div class="setrow">匯入／還原<label class="btn" style="margin-left:auto;">選擇檔案<input type="file" id="impFile" accept=".json" style="display:none;"></label>
@@ -1679,9 +1760,9 @@
           <button class="btn" id="fsFix" style="margin-left:.4rem;">重新同步</button>
           <small id="authInfo">用 Google 帳號登入後，資料即時同步到雲端（mengjia-workbench），手機電腦共用同一份。</small></div>
       </div></div>
-      <div class="card"><h3><svg class="ic"><use href="#i-gcal"></use></svg>Google 行事曆</h3><div class="bd" id="gcalBox">—</div></div>
-      <div class="card"><h3><svg class="ic"><use href="#i-bell"></use></svg>每朝推播</h3><div class="bd" id="pushBox">—</div></div>
-      <div class="card"><h3><svg class="ic"><use href="#i-lock"></use></svg>安全<span class="pn">（PIN 鎖・僅此裝置）</span></h3><div class="bd">
+      <div class="card dfx"><h3><svg class="ic"><use href="#i-gcal"></use></svg>Google 行事曆</h3><div class="bd" id="gcalBox">—</div></div>
+      <div class="card dfx"><h3><svg class="ic"><use href="#i-bell"></use></svg>每朝推播</h3><div class="bd" id="pushBox">—</div></div>
+      <div class="card dfx"><h3><svg class="ic"><use href="#i-lock"></use></svg>安全<span class="pn"><i class="pp">（</i>PIN 鎖・僅此裝置<i class="pp">）</i></span></h3><div class="bd">
         <div class="setrow">PIN 密碼
           <span class="iform" style="margin:0 0 0 auto;"><input type="password" id="pinSet" placeholder="4-8 碼，留空=關閉" style="max-width:150px;"><button class="btn" id="pinSave">設定</button></span>
           <small>PIN 僅存在此裝置。設定後配合下面兩個開關決定鎖哪裡。</small></div>
@@ -1698,7 +1779,7 @@
           <button class="btn" id="lockHealthBtn" style="margin-left:auto;">關</button>
           <small>開啟後進「健康管理」需輸入 PIN</small></div>
       </div></div>
-      <div class="card"><h3><svg class="ic"><use href="#i-db"></use></svg>資料</h3><div class="bd">
+      <div class="card dfx"><h3><svg class="ic"><use href="#i-db"></use></svg>資料</h3><div class="bd">
         <div class="setrow" id="statRow">—</div>
         <div class="setrow">版本 <span style="margin-left:auto; color:var(--sub);" id="vtag2"></span></div>
       </div></div>
@@ -1721,16 +1802,16 @@
 <div class="mask" id="wsMask"><div class="modal" role="dialog" aria-label="記一筆">
   <div class="ws-grab"></div>
   <div class="ws-top"><button id="wsCancel">取消</button><b>記一筆</b><input type="date" id="wsDate" aria-label="日期"></div>
-  <div class="ws-kgl">體重</div>
-  <div class="ws-kg"><button class="ws-pm" data-wsp="kg" data-d="-1" aria-label="體重減">−</button><input type="number" step="0.1" inputmode="decimal" id="ws_kg" aria-label="體重"><span>kg</span><button class="ws-pm" data-wsp="kg" data-d="1" aria-label="體重加">＋</button></div>
-  <div class="ws-tip">每按一下 0.1；也可以直接點數字打字</div>
-  <div class="ws-sec">體組成<span id="wsLast"></span></div>
-  <div class="ws-row"><label>體脂</label><button class="ws-pm s" data-wsp="fat" data-d="-1">−</button><input type="number" step="0.1" inputmode="decimal" id="ws_fat" aria-label="體脂"><span class="u">%</span><button class="ws-pm s" data-wsp="fat" data-d="1">＋</button></div>
-  <div class="ws-row"><label>肌肉</label><button class="ws-pm s" data-wsp="muscle" data-d="-1">−</button><input type="number" step="0.1" inputmode="decimal" id="ws_muscle" aria-label="肌肉"><span class="u">%</span><button class="ws-pm s" data-wsp="muscle" data-d="1">＋</button></div>
-  <div class="ws-row"><label>內臟脂肪</label><button class="ws-pm s" data-wsp="visceral" data-d="-1">−</button><input type="number" step="1" inputmode="numeric" id="ws_visceral" aria-label="內臟脂肪"><span class="u"></span><button class="ws-pm s" data-wsp="visceral" data-d="1">＋</button></div>
-  <div class="ws-row"><label>BMI<small id="wsBmiTag"></small></label><button class="ws-pm s" data-wsp="bmi" data-d="-1">−</button><input type="number" step="0.1" inputmode="decimal" id="ws_bmi" aria-label="BMI"><span class="u"></span><button class="ws-pm s" data-wsp="bmi" data-d="1">＋</button></div>
-  <div class="ws-row"><label>基礎代謝</label><button class="ws-pm s" data-wsp="bmr" data-d="-1">−</button><input type="number" step="1" inputmode="numeric" id="ws_bmr" aria-label="基礎代謝"><span class="u">kcal</span><button class="ws-pm s" data-wsp="bmr" data-d="1">＋</button></div>
-  <div class="ws-row"><label>身體年齡</label><button class="ws-pm s" data-wsp="bodyAge" data-d="-1">−</button><input type="number" step="1" inputmode="numeric" id="ws_bodyAge" aria-label="身體年齡"><span class="u">歲</span><button class="ws-pm s" data-wsp="bodyAge" data-d="1">＋</button></div>
+  <div class="ws-cap">照體重計的順序，打完按「下一個」<span id="wsLast"></span></div>
+  <div class="ws-grp">
+    <label class="ws-r" for="ws_kg"><span class="ws-n">1</span><span class="ws-lb">體重</span><input type="number" step="0.1" inputmode="decimal" enterkeyhint="next" id="ws_kg" aria-label="體重"><span class="ws-u">kg</span></label>
+    <label class="ws-r" for="ws_fat"><span class="ws-n">2</span><span class="ws-lb">體脂</span><input type="number" step="0.1" inputmode="decimal" enterkeyhint="next" id="ws_fat" aria-label="體脂"><span class="ws-u">%</span></label>
+    <label class="ws-r" for="ws_visceral"><span class="ws-n">3</span><span class="ws-lb">內臟脂肪</span><input type="number" step="1" inputmode="numeric" enterkeyhint="next" id="ws_visceral" aria-label="內臟脂肪"><span class="ws-u"></span></label>
+    <label class="ws-r" for="ws_muscle"><span class="ws-n">4</span><span class="ws-lb">骨骼肌率</span><input type="number" step="0.1" inputmode="decimal" enterkeyhint="next" id="ws_muscle" aria-label="骨骼肌率"><span class="ws-u">%</span></label>
+    <label class="ws-r" for="ws_bodyAge"><span class="ws-n">5</span><span class="ws-lb">體年齡</span><input type="number" step="1" inputmode="numeric" enterkeyhint="next" id="ws_bodyAge" aria-label="體年齡"><span class="ws-u">歲</span></label>
+    <label class="ws-r" for="ws_bmr"><span class="ws-n">6</span><span class="ws-lb">基礎代謝</span><input type="number" step="1" inputmode="numeric" enterkeyhint="next" id="ws_bmr" aria-label="基礎代謝"><span class="ws-u">kcal</span></label>
+    <label class="ws-r" for="ws_bmi"><span class="ws-n">7</span><span class="ws-lb">BMI<span class="ws-auto" id="wsBmiTag">自動算</span></span><input type="number" step="0.1" inputmode="decimal" enterkeyhint="done" id="ws_bmi" aria-label="BMI"><span class="ws-u"></span></label>
+  </div>
   <div class="ws-btns"><button class="btn del" id="wsDel">刪除</button><button class="btn pri" id="wsSave">儲存</button></div>
 </div></div>
 <!-- W1126-04：上傳健檢報告 -->
@@ -1801,7 +1882,7 @@
     <div class="fgrp" id="mWtRow" style="display:none;">
       <label class="fr"><span>體重 kg</span><input type="number" step="0.1" inputmode="decimal" id="mKg" placeholder="72.5"></label>
       <label class="fr"><span>體脂 %</span><input type="number" step="0.1" inputmode="decimal" id="mFat" placeholder="選填"></label>
-      <label class="fr"><span>肌肉 %</span><input type="number" step="0.1" inputmode="decimal" id="mMuscle" placeholder="選填"></label>
+      <label class="fr"><span>骨骼肌率 %</span><input type="number" step="0.1" inputmode="decimal" id="mMuscle" placeholder="選填"></label>
       <label class="fr"><span>內臟脂肪</span><input type="number" step="0.5" inputmode="decimal" id="mVisceral" placeholder="選填"></label>
     </div>
     <div class="fgrp">
@@ -2021,8 +2102,8 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>
 'use strict';
-/* ════════ 艋舺良的工作台 W1129-02（主題 D 案場、投標、個人頁改成桌機 Mac 版（分段切換＋側邊欄＋表格、10 格方格）／手機 iPhone 版（倒數小卡＋白色面板）；今天、行事曆外框對齊公司頁；共用 .dmac/.dios）／W1129-01（主題 D 公司事務頁：桌機 Mac 版＝工具列分段切換（全部／本週／逾期）＋左側邊欄類別＋右表格依類別分組；手機 iPhone 版＝最近到期倒數小卡＋白色面板；進度改 10 格長條、用類別顏色；類別可自訂：新增、改名、換色、排序，存 prefs.coCats）／W1127-15（偏好設定逐欄同步：每一欄各自記修改時間，只推真的改過的欄、收雲端逐欄比；自動算的國家數不推；地名快取兩邊合併）／W1127-14（全部表單改成「一個外框＋細線分隔」：左標題右填值，iPhone 日期框不再撐出去重疊）／W1127-13（旅遊頁國家那一排：每一洲自己一列，洲名在左、國家在右邊換行）／W1127-12（雲端同步改「先收再推、只推本機較新的」：不再每次開都重寫全部資料、也不會把雲端較新的蓋回舊的；設定頁「最後收到雲端」只算伺服器真的送來的，寫不進雲端時紅字；本機資料另存 IndexedDB、清掉卡住的同步紀錄）／W1127-07（地圖的字和點大小跟著地圖實際寬度調：手機 2.3 倍、桌機 1 倍、中間的平板照比例，iPad mini 直向不再過大）／W1127-06（地圖城市名不再重疊：只放在點的旁邊，擠不下、會蓋到別的點、會被邊緣切到的先不顯示（點還在），點國家放大就會出來；放大時那一國的城市先排）／W1127-05（足跡：地圖移到上面；國家收成一排、城市清單預設收起；點國家（地圖上或那一排）→地圖放大到那一國，再點一次或按「看全部」回來；展開清單裡的國家也會跟著放大）／W1127-04（地名表補 178 處：廣州、深圳等中國城市、芭達雅等泰國、東南亞、歐美澳常見旅遊地）／W1127-03（足跡國家／城市改成收折列表：每國一行（前三城＋座數），點開看全部；地名辨識：補日本四國、九州、熊本、青森、十和田等 36 處，認不得的名稱當城市放「其他」，舊補登裡不是國名的自動搬到城市）／W1127-02（補登城市畫航線：每個國家一條、終點 600 km 內不重畫；點「以前去過」的章→補上日期視窗（城市國家先帶好、已完成先勾），存檔後補登自動減一次）／W1127-01（Google 行事曆完全自動：勾選的日曆寫 meta/gcalcfg，Worker 每 30 分鐘抓好放 meta/gcalcache，不用開網頁也更新；補登城市也蓋護照章「以前去過」；地標補畫米蘭、佛羅倫斯、威尼斯、羅馬、梵蒂岡、里斯本、波多）／W1126-22（旅遊頁補登改成城市或國家、同城再補登＝×2、桌機地圖也放大到去過範圍、城市名避免重疊）／W1126-21（旅遊頁：近期｜想去兩欄、我的足跡＋世界地圖、護照章含地標；旅程加國家／城市；已踏國家自動算＋補登；新增 lib/worldmap.json）／W1126-20（右上日期加西元年份與農曆，兩行）／W1126-19（個人頁待辦：「今天到期」只算今天，逾期另外顯示「逾期 N 件」）／W1126-18（主題 D 全部分頁拿掉卡片框改線條分區；當月清單：行程過了顯示已結束並收起，只有待辦才叫逾期）／W1126-17（個人頁：拿掉大標、標題放大加圖示、鎖頭縮小放標題旁、左待辦右三張）／W1126-16（Google 行事曆過期後，點頁面第一下自動續連）／W1126-15（旅程：填出發後回程自動帶入出發日、不能選更早；「工程」改名「案場」，案場頁分段 在建案／已完工；沒有進行中投標案時頂部隱藏「投標」、首頁四格變三格、公司事務頁最上面多「投標」類）／W1126-14（首頁「這一週」可切 週一～週日／從今天起，預設週一，存 prefs.wkStart）／W1126-13（首頁「這一週」：人員休假「休：」拉到日期那一列）／W1126-12（主題 D 首頁「這一週」：沒行程的日子縮窄、有行程的變寬）／W1126-11（主題 D 首頁最下方加版號小字）／W1126-10（年度健檢 A～E：今年該做的事・自費建議・已知狀況・紅字白話說明・四年趨勢・部位分組・預約勾選・看診摘要・記錄看診・健檢前提醒・搜尋；新增 D.ckplan→meta/ckplan）／W1126-09（年度健檢超過 4 年：最近 3 年＋更早下拉）／W1126-08（首頁加小工具捷徑：PDF 解密）／W1126-07（主題 D 設為預設：每台裝置一次性切到 D）／W1126-06（健康頁新版套用到 A/B/C 主題）／W1126-05（設定頁加「小工具・移除 PDF 密碼」入口 pdfunlock.html）／W1126-04（主題 D 健康頁：體重有感版＋記一筆 7 項＋年度健檢；修 .pipe 投標四格）／W1126-03（W1126-02 主題 D＋合併 W0928-02 體重多指標目標值＋達標預估＋BMI 目標自動換算） ════════ */
-const VERSION = 'W1130-01';
+/* ════════ 艋舺良的工作台 W1130-02（記一筆照體重計順序、Enter 跳下一格、無 ± 鍵；肌肉→骨骼肌率、身體年齡→體年齡；健康頁「跟標準比」；主題 D 案場詳細一個外框三欄；投標下方／待辦／財務／健康下半／設定 外框＋淺灰標題列）／W1129-02（主題 D 案場、投標、個人頁改成桌機 Mac 版（分段切換＋側邊欄＋表格、10 格方格）／手機 iPhone 版（倒數小卡＋白色面板）；今天、行事曆外框對齊公司頁；共用 .dmac/.dios）／W1129-01（主題 D 公司事務頁：桌機 Mac 版＝工具列分段切換（全部／本週／逾期）＋左側邊欄類別＋右表格依類別分組；手機 iPhone 版＝最近到期倒數小卡＋白色面板；進度改 10 格長條、用類別顏色；類別可自訂：新增、改名、換色、排序，存 prefs.coCats）／W1127-15（偏好設定逐欄同步：每一欄各自記修改時間，只推真的改過的欄、收雲端逐欄比；自動算的國家數不推；地名快取兩邊合併）／W1127-14（全部表單改成「一個外框＋細線分隔」：左標題右填值，iPhone 日期框不再撐出去重疊）／W1127-13（旅遊頁國家那一排：每一洲自己一列，洲名在左、國家在右邊換行）／W1127-12（雲端同步改「先收再推、只推本機較新的」：不再每次開都重寫全部資料、也不會把雲端較新的蓋回舊的；設定頁「最後收到雲端」只算伺服器真的送來的，寫不進雲端時紅字；本機資料另存 IndexedDB、清掉卡住的同步紀錄）／W1127-07（地圖的字和點大小跟著地圖實際寬度調：手機 2.3 倍、桌機 1 倍、中間的平板照比例，iPad mini 直向不再過大）／W1127-06（地圖城市名不再重疊：只放在點的旁邊，擠不下、會蓋到別的點、會被邊緣切到的先不顯示（點還在），點國家放大就會出來；放大時那一國的城市先排）／W1127-05（足跡：地圖移到上面；國家收成一排、城市清單預設收起；點國家（地圖上或那一排）→地圖放大到那一國，再點一次或按「看全部」回來；展開清單裡的國家也會跟著放大）／W1127-04（地名表補 178 處：廣州、深圳等中國城市、芭達雅等泰國、東南亞、歐美澳常見旅遊地）／W1127-03（足跡國家／城市改成收折列表：每國一行（前三城＋座數），點開看全部；地名辨識：補日本四國、九州、熊本、青森、十和田等 36 處，認不得的名稱當城市放「其他」，舊補登裡不是國名的自動搬到城市）／W1127-02（補登城市畫航線：每個國家一條、終點 600 km 內不重畫；點「以前去過」的章→補上日期視窗（城市國家先帶好、已完成先勾），存檔後補登自動減一次）／W1127-01（Google 行事曆完全自動：勾選的日曆寫 meta/gcalcfg，Worker 每 30 分鐘抓好放 meta/gcalcache，不用開網頁也更新；補登城市也蓋護照章「以前去過」；地標補畫米蘭、佛羅倫斯、威尼斯、羅馬、梵蒂岡、里斯本、波多）／W1126-22（旅遊頁補登改成城市或國家、同城再補登＝×2、桌機地圖也放大到去過範圍、城市名避免重疊）／W1126-21（旅遊頁：近期｜想去兩欄、我的足跡＋世界地圖、護照章含地標；旅程加國家／城市；已踏國家自動算＋補登；新增 lib/worldmap.json）／W1126-20（右上日期加西元年份與農曆，兩行）／W1126-19（個人頁待辦：「今天到期」只算今天，逾期另外顯示「逾期 N 件」）／W1126-18（主題 D 全部分頁拿掉卡片框改線條分區；當月清單：行程過了顯示已結束並收起，只有待辦才叫逾期）／W1126-17（個人頁：拿掉大標、標題放大加圖示、鎖頭縮小放標題旁、左待辦右三張）／W1126-16（Google 行事曆過期後，點頁面第一下自動續連）／W1126-15（旅程：填出發後回程自動帶入出發日、不能選更早；「工程」改名「案場」，案場頁分段 在建案／已完工；沒有進行中投標案時頂部隱藏「投標」、首頁四格變三格、公司事務頁最上面多「投標」類）／W1126-14（首頁「這一週」可切 週一～週日／從今天起，預設週一，存 prefs.wkStart）／W1126-13（首頁「這一週」：人員休假「休：」拉到日期那一列）／W1126-12（主題 D 首頁「這一週」：沒行程的日子縮窄、有行程的變寬）／W1126-11（主題 D 首頁最下方加版號小字）／W1126-10（年度健檢 A～E：今年該做的事・自費建議・已知狀況・紅字白話說明・四年趨勢・部位分組・預約勾選・看診摘要・記錄看診・健檢前提醒・搜尋；新增 D.ckplan→meta/ckplan）／W1126-09（年度健檢超過 4 年：最近 3 年＋更早下拉）／W1126-08（首頁加小工具捷徑：PDF 解密）／W1126-07（主題 D 設為預設：每台裝置一次性切到 D）／W1126-06（健康頁新版套用到 A/B/C 主題）／W1126-05（設定頁加「小工具・移除 PDF 密碼」入口 pdfunlock.html）／W1126-04（主題 D 健康頁：體重有感版＋記一筆 7 項＋年度健檢；修 .pipe 投標四格）／W1126-03（W1126-02 主題 D＋合併 W0928-02 體重多指標目標值＋達標預估＋BMI 目標自動換算） ════════ */
+const VERSION = 'W1130-02';
 const GCAL_CLIENT_ID = '654856338073-ukdt5nvtc8riq2010lado0i0n5vuhcfl.apps.googleusercontent.com';
 const FB_CONFIG = {
   apiKey: "AIzaSyDG8bj4wB289Mzb05LsHjLfR0ofiTjyFoU",
@@ -2059,7 +2140,7 @@ function blank(){ return {
   trips: [],                       // {id,kind:'near'|'wish',name,start,end,year,budget,split,note,done,rv,mt,del}
   notes: [],                       // {id,txt,tag,pin,rv,mt,del}
   company: [],                     // W1126-01 公司事務 {id,cat,title,due,pct,note,done,rv,mt,del}
-  prefs: {netBase:0, goalMoney:0, countries:0, countriesTarget:50, extraCountries:[], extraCities:[], extraGeo:{}, weightTarget:0, whTargets:{fat:0, muscle:0, visceral:0, bmi:0}, whStart:{}, mt:0},
+  prefs: {netBase:0, goalMoney:0, countries:0, countriesTarget:50, extraCountries:[], extraCities:[], extraGeo:{}, weightTarget:0, whTargets:{fat:0, muscle:0, visceral:0, bmi:0}, whStart:{}, birthYear:1979, mt:0},
   settings: {skin:'D', skinV:1, fs:'m', scope:'all', order:DEF_ORDER.slice(), folded:{}, showMoney:false, pin:null, lockApp:true, lockMoney:false},
   ver: 1
 };}
@@ -2085,7 +2166,7 @@ function load(){
   d.ckplan = ckPlanFix(d.ckplan);   /* W1126-10 */
   d.prefs = d.prefs || {};
   d.prefs.health = Object.assign({bpSys:130, bpDia:80, exWeek:3}, (d.prefs||{}).health||{});
-  d.prefs = Object.assign({netBase:0, goalMoney:0, countries:0, countriesTarget:50, extraCountries:[], extraCities:[], extraGeo:{}, weightTarget:0, whTargets:{fat:0, muscle:0, visceral:0, bmi:0}, whStart:{}, mt:0}, d.prefs||{});
+  d.prefs = Object.assign({netBase:0, goalMoney:0, countries:0, countriesTarget:50, extraCountries:[], extraCities:[], extraGeo:{}, weightTarget:0, whTargets:{fat:0, muscle:0, visceral:0, bmi:0}, whStart:{}, birthYear:1979, mt:0}, d.prefs||{});
   d.prefs.whTargets = Object.assign({fat:0, muscle:0, visceral:0, bmi:0}, (d.prefs.whTargets && typeof d.prefs.whTargets==='object') ? d.prefs.whTargets : {});   /* W0928：巢狀物件另補 default */
   if (!d.prefs.whStart || typeof d.prefs.whStart !== 'object') d.prefs.whStart = {};
   d.prefs.taxP = Object.assign(JSON.parse(JSON.stringify(TAXP_DEF)), d.prefs.taxP||{});
@@ -2620,6 +2701,7 @@ function projRenderOld(){
 }
 /* 案場詳細（基本資料、請款期數、支出）：A/B/C 與主題 D 共用 */
 function projDetailRender(p){
+  if (isD()){ projDetailD(p); return; }   /* W1130-02：主題 D 一個外框＋三欄 */
   const box = $('#projDetail');
   const spent = (p.expenses||[]).reduce((s,e)=>s+(+e.amt||0),0);
   const inPaid = (p.billing||[]).filter(b=>b.status==='入帳').reduce((s,b)=>s+(+p.contract||0)*(+b.pct||0)/100,0);
@@ -2696,6 +2778,89 @@ function projDetailRender(p){
     p.expenses.splice(+b.dataset.exdel, 1);
     p.rv++; p.mt = now(); save(); fbPushDoc('projects', p); renderProjPage();
   });
+}
+
+/* ── W1130-02：主題 D 案場詳細——一個外框；頂列案名＋狀態色籤＋保固到期＋開啟 G95／編輯／收起；三欄 施工進度｜請款｜支出・損益 ── */
+const PJ_BILL_C = {'待請':'w', '可請':'c', '已請':'b', '入帳':'d'};
+const PJC = {prog:'#E07B2A', bill:'var(--life)', spend:'#2F5FB3'};   // 施工 橘、請款 綠、花費 藍
+function pjNum(v){ return money(v).replace(/^NT\$ /, ''); }
+function pjYmd(ds){ return ds ? ds.slice(0,4) + '/' + ds.slice(5,7) + '/' + ds.slice(8,10) : '—'; }
+function projDetailD(p){
+  const box = $('#projDetail');
+  const prog = Math.max(0, Math.min(100, +p.prog || 0));
+  const bills = p.billing || [], exps = p.expenses || [];
+  const spent = exps.reduce((s, e) => s + (+e.amt || 0), 0);
+  const inPaid = bills.filter(b => b.status === '入帳').reduce((s, b) => s + (+p.contract || 0) * (+b.pct || 0) / 100, 0);
+  const billPct = p.contract > 0 ? Math.round(inPaid / p.contract * 100) : 0;
+  const spendPct = p.budget > 0 ? Math.round(spent / p.budget * 100) : 0;
+  const over = p.budget > 0 && spendPct > prog + 5;
+  const st = PJ_ST[p.status] || PJ_ST.active;
+  const wEnd = p.wEnd ? pjYmd(p.wEnd) + (p.status === 'warranty' ? '（剩 ' + dayDiff(p.wEnd) + ' 天）' : '') : '—';
+  const pgRow = (lb, pct, col, cls) => `<span class="pjd-pb"><span class="pjd-pl">${lb}</span>${coSeg(pct, col)}<b class="${cls}">${pct}%</b></span>`;
+  const expDate = e => e.date ? mdS(e.date) : e.at ? mdS(ymd(new Date(e.at))) : '—';
+  box.innerHTML = `<div class="pjd">
+    <div class="pjdh pjd-hd"><b>${esc(p.name)}</b><span class="pjd-tag" style="color:${st.c};">${st.n}</span>
+      <span class="pjd-sp"></span><span class="pjd-w">保固到期 ${wEnd}</span>
+      ${p.g95 ? `<button class="lnk" id="pjG95">開啟 G95 ›</button>` : ''}<button class="lnk" id="pEdit">編輯</button><button class="lnk" id="pjClose">收起</button></div>
+    <div class="pjd-cols">
+      <div class="pjd-col pjd-prog"><div class="pjd-ch"><b>施工進度</b><small>點一下改 %</small></div>
+        <button class="pjd-pg" id="pjProgBtn" aria-label="改施工進度">${pgRow('施工進度', prog, PJC.prog, 'o')}</button>
+        <div class="pjd-pg pjd-pge" id="pjProgEd" hidden><span class="pjd-pl">施工進度</span><input type="number" inputmode="numeric" min="0" max="100" step="1" id="pjProgIn" value="${prog}" aria-label="施工進度 %"><span>%</span><button class="lnk" id="pjProgOk">好</button></div>
+      </div>
+      <div class="pjd-col pjd-bill"><div class="pjd-ch"><b>請款</b><small>點狀態切換：待請 → 可請 → 已請 → 入帳</small></div>
+        <div class="pjd-sum"><div><span>合約金額</span><b>${money(p.contract)}</b></div><div><span>已入帳</span><b class="g">${money(inPaid)}</b></div>
+          <div><span>請款進度　已入帳 ÷ 合約</span>${pgRow('', billPct, PJC.bill, 'g')}</div></div>
+        <table class="pjd-tb" id="billList"><thead><tr><th>期</th><th>比例</th><th>預計日期</th><th class="r">金額</th><th>狀態</th></tr></thead><tbody>
+        ${bills.map((b, i) => `<tr><td>${i + 1}</td><td>${+b.pct || 0}%</td><td>${pjYmd(b.due)}</td><td class="r">${pjNum(Math.round((+p.contract || 0) * (+b.pct || 0) / 100))}</td>
+          <td><button class="pjd-st" data-bill="${i}" aria-label="第 ${i + 1} 期狀態"><span class="pjd-t ${PJ_BILL_C[b.status || '待請']}">${b.status || '待請'}</span></button></td></tr>`).join('') || '<tr><td colspan="5" class="pjd-emp">尚無期數</td></tr>'}
+        </tbody></table>
+        <div class="pjd-add"><input type="number" inputmode="decimal" id="nb_pct" placeholder="比例 %" aria-label="比例 %"><input type="date" id="nb_due" aria-label="預計日期"><button class="lnk" id="nb_add">＋ 加一期</button></div>
+      </div>
+      <div class="pjd-col pjd-spend"><div class="pjd-ch"><b>支出・損益</b><span class="pjd-t ${over ? 'r' : 'd'}" id="pjOver">${over ? '超支' : '正常'}</span></div>
+        <div class="pjd-sum"><div><span>實際支出／預算</span><b>${money(spent)} ／ ${pjNum(p.budget)}</b></div>
+          <div><span>花費進度　已花 ÷ 預算</span>${pgRow('', spendPct, PJC.spend, 'b')}</div>
+          <div><span>花費 ${spendPct}% ${spendPct > prog ? '＞' : '＜'} 施工 ${prog}%</span><b class="${over ? 'rr' : 'g'}">${over ? '超支' : '沒有超支'}</b></div></div>
+        <table class="pjd-tb"><thead><tr><th>支出項目</th><th>日期</th><th class="r">金額</th><th class="x"></th></tr></thead><tbody>
+        ${exps.slice(-8).reverse().map((e, ri) => { const i = exps.length - 1 - ri;
+          return `<tr><td>${esc(e.t)}</td><td>${expDate(e)}</td><td class="r">${pjNum(e.amt)}</td><td class="x"><button class="pjd-del" data-exdel="${i}" aria-label="刪除 ${esc(e.t)}"><svg class="ic"><use href="#i-close"></use></svg></button></td></tr>`; }).join('') || '<tr><td colspan="4" class="pjd-emp">還沒有支出</td></tr>'}
+        </tbody></table>
+        <div class="pjd-add"><input id="ne_t" placeholder="項目（例：泥作點工）" aria-label="支出項目"><input type="number" inputmode="numeric" id="ne_amt" placeholder="金額" aria-label="金額"><button class="lnk" id="ne_add">＋ 記支出</button></div>
+      </div>
+    </div></div>`;
+  const push = () => { p.rv = (p.rv || 0) + 1; p.mt = now(); save(); fbPushDoc('projects', p); };
+  $('#pEdit').onclick = () => openProj(p.id);
+  if ($('#pjG95')) $('#pjG95').onclick = () => window.open(p.g95);
+  const ed = $('#pjProgEd'), btn = $('#pjProgBtn'), ip = $('#pjProgIn');
+  btn.onclick = () => { btn.hidden = true; ed.hidden = false; ip.focus(); try { ip.select(); } catch(e){} };
+  const okProg = () => { const v = Math.max(0, Math.min(100, Math.round(+ip.value || 0)));
+    if (v !== prog){ p.prog = v; push(); toast('施工進度 ' + v + '%'); } renderProjPage(); };
+  $('#pjProgOk').onclick = okProg;
+  ip.onkeydown = e => { if (e.key === 'Enter'){ e.preventDefault(); okProg(); } else if (e.key === 'Escape') renderProjPage(); };
+  box.querySelectorAll('[data-bill]').forEach(b => b.onclick = () => {
+    const i = +b.dataset.bill;
+    p.billing[i].status = billStatusNext(p.billing[i].status);
+    push();
+    if (p.billing[i].status === '入帳'){
+      const amt = Math.round((+p.contract||0) * (+p.billing[i].pct||0) / 100);
+      if (amt > 0){
+        const t = {id:uid(), t:p.name+' 第'+(i+1)+'期請款入帳', amt, dir:'in', scope:'site', proj:p.id, date:todayStr(), tax:'biz', rv:1, mt:now(), del:false};
+        D.txs.push(t); save(); fbPushTx(t); toast('已自動記收入 '+money(amt));
+      }
+    }
+    renderProjPage();
+  });
+  $('#nb_add').onclick = () => {
+    const pct = +$('#nb_pct').value || 0; if (!pct){ toast('填比例 %'); return; }
+    (p.billing = p.billing || []).push({pct, due: $('#nb_due').value || null, status:'待請'});
+    push(); renderProjPage();
+  };
+  $('#ne_add').onclick = () => {
+    const t = $('#ne_t').value.trim(), amt = +$('#ne_amt').value || 0;
+    if (!t || !amt){ toast('項目與金額都要填'); return; }
+    (p.expenses = p.expenses || []).push({t, amt, at: now()});
+    push(); renderProjPage(); toast('已記支出');
+  };
+  box.querySelectorAll('[data-exdel]').forEach(b => b.onclick = () => { p.expenses.splice(+b.dataset.exdel, 1); push(); renderProjPage(); });
 }
 
 /* 案場編輯彈窗 */
@@ -3224,10 +3389,10 @@ function exerciseWeekCount(){
   const mon = weekMonday(), sun = ymd(new Date(new Date(weekMonday()+'T00:00:00').getTime()+6*86400000));
   return allEvents().filter(e => e.date && e.date >= mon && e.date <= sun && /運動|健身/.test(e.title)).length;
 }
-const WH_METRICS = {kg:{lb:'體重', unit:'kg'}, fat:{lb:'體脂%', unit:'%'}, muscle:{lb:'肌肉%', unit:'%'}, visceral:{lb:'內臟', unit:''}, bmi:{lb:'BMI', unit:''}};
+const WH_METRICS = {kg:{lb:'體重', unit:'kg'}, fat:{lb:'體脂%', unit:'%'}, muscle:{lb:'骨骼肌率%', unit:'%'}, visceral:{lb:'內臟', unit:''}, bmi:{lb:'BMI', unit:''}};
 let whMetric = 'kg', whRange = 'all';
 /* ── W0928：多指標目標值＋達標預估 helpers ── */
-const whBetterUp = m => m === 'muscle';                       // 肌肉越高越好，其餘越低越好
+const whBetterUp = m => m === 'muscle';                       // 骨骼肌率越高越好，其餘越低越好
 const whFmt = v => String(+(+v).toFixed(1));                  // 顯示一律 1 位小數內，去浮點尾巴
 /* BMI 目標自動換算：由紀錄反推身高平方（kg÷BMI，取最近 5 筆中位數），BMI 目標＝體重目標÷身高平方 */
 function whH2(){
@@ -3372,7 +3537,7 @@ function renderHealthPage(){
     `<div style="display:flex; justify-content:space-between; align-items:center; margin-top:8px; flex-wrap:wrap; gap:8px;">
       ${chip([['all','全部'],['1y','1年'],['90d','90天']], whRange, 'whr')}
       <span style="display:flex; flex-wrap:wrap; gap:8px; font-size:.82rem; color:var(--sub);">
-        ${comp('fat','體脂','%')} ${comp('muscle','肌肉','%')} ${comp('visceral','內臟','')} ${bmrTxt}
+        ${comp('fat','體脂','%')} ${comp('muscle','骨骼肌率','%')} ${comp('visceral','內臟','')} ${bmrTxt}
       </span>
     </div>
     <div style="overflow-x:auto;"><table class="whtbl" id="whTbl"><thead><tr>${tblHead}</tr></thead><tbody><tr>${tblRow}</tr></tbody></table></div>
@@ -5250,7 +5415,7 @@ function projRenderD(){
   $('#projD').innerHTML = mac + ios;
   const p = pjOpen && all.find(x => x.id === pjOpen);
   if (p){ projDetailRender(p);
-    $('#projDetail').insertAdjacentHTML('afterbegin', `<div class="pjdh"><b>${esc(p.name)}</b><span>${PJ_ST[p.status] ? PJ_ST[p.status].n : ''}</span><button class="lnk" id="pjClose">收起</button></div>`);
+    if (!$('#projDetail .pjdh')) $('#projDetail').insertAdjacentHTML('afterbegin', `<div class="pjdh"><b>${esc(p.name)}</b><span>${PJ_ST[p.status] ? PJ_ST[p.status].n : ''}</span><button class="lnk" id="pjClose">收起</button></div>`);
     $('#pjClose').onclick = () => { pjOpen = null; renderProjPage(); };
   } else $('#projDetail').innerHTML = '';
   const B = $('#projD');
@@ -5459,11 +5624,11 @@ $('#cDel').onclick = () => {
 const DW_M = {
   kg:{lb:'體重', u:'kg', st:.1, up:false},
   fat:{lb:'體脂', u:'%', st:.1, up:false},
-  muscle:{lb:'肌肉', u:'%', st:.1, up:true},
+  muscle:{lb:'骨骼肌率', u:'%', st:.1, up:true},
   visceral:{lb:'內臟脂肪', u:'', st:1, up:false},
   bmi:{lb:'BMI', u:'', st:.1, up:false},
   bmr:{lb:'基礎代謝', u:'kcal', st:1, up:true},
-  bodyAge:{lb:'身體年齡', u:'歲', st:1, up:false}
+  bodyAge:{lb:'體年齡', u:'歲', st:1, up:false}
 };
 const DW_SIX = ['fat','muscle','visceral','bmi','bmr','bodyAge'];
 let dwM = 'kg', dwRange = '3m', dwChart = false, dwRows = 5;
@@ -5484,6 +5649,66 @@ function dwAgo(days){ return ymd(new Date(Date.now() - days*86400000)); }
 function dwRangeStart(){ return dwAgo(dwRange === '1m' ? 30 : dwRange === '1y' ? 365 : 91); }
 /* 週一為一週開始 */
 function dwMon(d){ const x = new Date(d); x.setHours(0,0,0,0); x.setDate(x.getDate() - ((x.getDay()+6)%7)); return x; }
+
+/* ── W1130-02：跟標準比（男性；BMI／體重＝國健署，體脂／內臟脂肪／骨骼肌率／基礎代謝＝歐姆龍說明書） ── */
+const SD_KEYS = ['kg','fat','visceral','muscle','bodyAge','bmr','bmi'];
+function sdAge(){ const by = +(D.prefs.birthYear) || 1979; return +todayStr().slice(0,4) - by; }
+function sdH2(cur){ const h = whH2(); if (h) return h; return cur && +cur.kg > 0 && +cur.bmi > 0 ? +cur.kg / +cur.bmi : null; }
+function sdJudge(k, v, cur){
+  const f = x => whFmt(Math.round(x * 10) / 10), dn = (x, u) => `往下 ↓ 差 <b>${f(x)}${u || ''}</b>`, up = (x, u) => `往上 ↑ 差 <b>${f(x)}${u || ''}</b>`, okT = '<b>已達標</b>';
+  if (k === 'kg'){
+    const h2 = sdH2(cur); if (!h2) return {t:'', c:'', std:'還沒有身高（記一筆填 BMI 就會算）', gap:''};
+    const lim = 24 * h2;
+    return v > lim ? {t:'偏重', c:'hi', std:`上限 ${f(lim)} kg`, gap:dn(v - lim, ' kg')} : {t:'標準', c:'ok', std:`上限 ${f(lim)} kg`, gap:okT};
+  }
+  if (k === 'fat'){
+    const std = '標準 10～20%';
+    if (v < 10) return {t:'低', c:'lo', std, gap:up(10 - v)};
+    if (v <= 20) return {t:'標準', c:'ok', std, gap:okT};
+    return {t: v < 25 ? '偏高' : '高', c: v < 25 ? 'mh' : 'hi', std, gap:dn(v - 20)};
+  }
+  if (k === 'visceral'){
+    const std = '標準 ≦9.5';
+    if (v <= 9.5) return {t:'標準', c:'ok', std, gap:okT};
+    return {t: v < 15 ? '偏高' : '高', c: v < 15 ? 'mh' : 'hi', std, gap:dn(v - 9.5)};
+  }
+  if (k === 'muscle'){
+    const std = '標準 32.9～35.7%';
+    if (v < 32.9) return {t:'偏低', c:'lo', std, gap:up(32.9 - v)};
+    return {t: v > 35.7 ? '偏高' : '標準', c:'ok', std, gap:okT};
+  }
+  if (k === 'bodyAge'){
+    const a = sdAge(), std = `實際 ${a} 歲`;
+    return v > a ? {t:'比實際大', c:'hi', std, gap:dn(v - a, ' 歲')} : {t: v < a ? '比實際年輕' : '跟實際一樣', c:'ok', std, gap:okT};
+  }
+  if (k === 'bmr'){
+    const a = sdAge(), avg = a < 30 ? 1520 : a < 50 ? 1520 : a < 70 ? 1380 : 1230, std = `同齡平均 ${avg}`;
+    return v >= avg ? {t:'標準以上', c:'ok', std, gap:okT} : {t:'偏低', c:'lo', std, gap:up(avg - v, ' kcal')};
+  }
+  if (k === 'bmi'){
+    const std = '標準 18.5～24';
+    if (v < 18.5) return {t:'過輕', c:'lo', std, gap:up(18.5 - v)};
+    if (v < 24) return {t:'健康', c:'ok', std, gap:okT};
+    const [t, c] = v < 27 ? ['過重','mh'] : v < 30 ? ['輕度肥胖','hi'] : v < 35 ? ['中度肥胖','hi'] : ['重度肥胖','hi'];
+    return {t, c, std, gap:dn(v - 24)};
+  }
+  return {t:'', c:'', std:'', gap:''};
+}
+const SD_EX = {kg:'照國健署 BMI 24 換算的上限', fat:'脂肪佔體重幾 %', visceral:'包在肚子內臟外面的油，跟三高關係最大', muscle:'可以動的肌肉佔體重幾 %，越高代謝越好',
+  bodyAge:'體重計綜合算出的身體年齡，越低越好', bmr:'躺著不動一天消耗的熱量，跟著肌肉走', bmi:'體重跟身高配不配；體重 ÷ 身高²'};
+function sdHtml(cur){
+  const rows = SD_KEYS.map((k, i) => {
+    const has = cur && whHas(cur[k]), v = has ? +cur[k] : null, u = dwU(k);
+    const j = has ? sdJudge(k, v, cur) : null;
+    return `<div class="sd-r" data-sd="${k}"><span class="sd-n">${i + 1}</span><div class="sd-nm">${DW_M[k].lb}</div>
+      <div class="sd-v">${has ? dwNum(k, v) + (u ? `<small>${u}</small>` : '') : '<span class="dw-mute">—</span>'}</div>
+      <div class="sd-ex">${SD_EX[k]}</div>
+      <div class="sd-d">${has ? `${j.t ? `<span class="sd-t ${j.c}">${j.t}</span>` : ''}<span>${j.std}</span><span class="sd-gap">${j.gap}</span>` : '<span>—</span>'}</div></div>`;
+  }).join('');
+  return `<div class="dw-card" id="sdCard"><div class="dw-h"><b>跟標準比</b><span class="dw-mute" style="font-size:.85rem;">${cur ? mdw(cur.date) + ' 那一筆' : ''}</span></div>
+    <div class="sd-grp">${rows}</div>
+    <div class="sd-src">標準來源：BMI、體重＝衛福部國民健康署；體脂、內臟脂肪、骨骼肌率、基礎代謝＝歐姆龍體重體組成計說明書（男性）；僅供參考，不是醫學診斷。</div></div>`;
+}
 
 function renderDWeight(){
   const box = $('#dWh'); if (!box) return;
@@ -5549,7 +5774,7 @@ function renderDWeight(){
       else if (r > 0){ say2 = `差不多是 <b>${Math.max(1, Math.round(r*1000/60))} 顆雞蛋</b> 的重量`; }
       else say2 = '和這段時間開頭一樣';
     } else if (m === 'bodyAge'){
-      say = r === 0 ? '身體年齡持平' : `身體年齡${d < 0 ? '年輕' : '老了'} <em class="${cls}">${r}</em> 歲`;
+      say = r === 0 ? '體年齡持平' : `體年齡${d < 0 ? '年輕' : '老了'} <em class="${cls}">${r}</em> 歲`;
       say2 = `現在 <b>${dwNum(m, last[m])} 歲</b>`;
     } else {
       say = r === 0 ? `${MU.lb}持平` : `${MU.lb}${d < 0 ? '降了' : '升了'} <em class="${cls}">${dwNum(m, r)}</em>${dwU(m, true)}`;
@@ -5622,10 +5847,10 @@ function renderDWeight(){
   const recs = aliveW().filter(w => w.date && whHas(w.kg)).sort((a,b) => a.date < b.date ? 1 : -1);
   const cell = (w, k) => whHas(w[k]) ? dwNum(k, w[k]) : '<span class="dw-mute">—</span>';
   const tbl = `<div class="dw-card"><div class="dw-h"><b>最近紀錄</b><span class="dw-mute" style="font-size:.85rem;">點一列可以改或刪・共 ${recs.length} 筆</span></div>
-    <table class="dw-tbl"><thead><tr><th>日期</th><th>體重</th><th>體脂</th><th>肌肉</th><th>內臟</th><th>BMI</th><th class="xm">基代</th><th class="xm">年齡</th></tr></thead><tbody>
+    <table class="dw-tbl"><thead><tr><th>日期</th><th>體重</th><th>體脂</th><th>骨骼肌率</th><th>內臟</th><th>BMI</th><th class="xm">基代</th><th class="xm">體年齡</th></tr></thead><tbody>
     ${recs.slice(0, dwRows).map(w => `<tr data-dwed="${w.date}"><td>${mdS(w.date)}</td><td class="k">${dwNum('kg', w.kg)}</td><td>${cell(w,'fat')}</td><td>${cell(w,'muscle')}</td><td>${cell(w,'visceral')}</td><td>${cell(w,'bmi')}</td><td class="xm">${cell(w,'bmr')}</td><td class="xm">${cell(w,'bodyAge')}</td></tr>`).join('')}
     </tbody></table>${recs.length > dwRows ? `<button class="dw-more" data-dwmore>再顯示 ${Math.min(15, recs.length - dwRows)} 筆 ▾</button>` : ''}</div>`;
-  box.innerHTML = hero + six + feel + tbl + `<button class="btn pri dw-add" data-dwadd>＋ 記一筆</button>`;
+  box.innerHTML = hero + six + sdHtml(cur) + feel + tbl + `<button class="btn pri dw-add" data-dwadd>＋ 記一筆</button>`;
   /* 事件 */
   box.querySelectorAll('[data-dwm]').forEach(b => b.onclick = e => { if (e.target.closest('[data-dwtgt]')) return; dwM = b.dataset.dwm; renderDWeight(); });
   box.querySelectorAll('[data-dwr]').forEach(b => b.onclick = () => { dwRange = b.dataset.dwr; renderDWeight(); });
@@ -5644,41 +5869,52 @@ function renderDWeight(){
   });
 }
 
-/* ── 記一筆（半頁輸入）：7 項都預帶上一次的數字 ── */
-const WS_KEYS = ['kg','fat','muscle','visceral','bmi','bmr','bodyAge'];
+/* ── 記一筆（半頁輸入）：W1130-02 照體重計順序、無 ± 鍵、Enter 跳下一格；7 項預帶上一次的數字（灰字，focus 全選，一打就取代） ── */
+const WS_KEYS = ['kg','fat','visceral','muscle','bodyAge','bmr','bmi'];
 let wsBmiHand = false, wsEditDate = null;
+/* 身高平方：先用 whH2()（最近 5 筆 kg÷BMI 中位數）；沒有時用這一筆畫面上的 kg／BMI 反推 */
+function wsH2(){
+  const h = whH2(); if (h) return h;
+  const kg = +$('#ws_kg').dataset.v0, b = +$('#ws_bmi').dataset.v0;
+  return kg > 0 && b > 0 ? kg / b : null;
+}
 function wsFill(date){
   const ex = aliveW().find(w => w.date === date && whHas(w.kg));
   const lastOf = k => { const s = whSeries(k).filter(w => w.date <= date); return s.length ? s[s.length-1] : whLatest(k); };
   wsEditDate = ex ? date : null;
   WS_KEYS.forEach(k => {
     const src = ex && whHas(ex[k]) ? ex : (ex ? null : lastOf(k));
-    $('#ws_' + k).value = src && whHas(src[k]) ? dwNum(k, src[k]) : '';
+    const ip = $('#ws_' + k);
+    ip.value = src && whHas(src[k]) ? dwNum(k, src[k]) : '';
+    ip.dataset.v0 = src && whHas(src[k]) ? src[k] : '';
+    ip.classList.toggle('pre', !ex && ip.value !== '');
   });
-  wsBmiHand = !!(ex && whHas(ex.bmi) && !whH2());
+  wsBmiHand = !!(ex && whHas(ex.bmi) && !wsH2());
   const l = whSeries('kg').filter(w => w.date < date).pop();
   $('#wsLast').textContent = ex ? '這天已有紀錄，存檔會更新' : (l ? '上次 ' + mdS(l.date) : '第一筆');
   $('#wsDel').style.display = ex ? '' : 'none';
   wsBmiTag();
 }
-function wsBmiTag(){ $('#wsBmiTag').textContent = whH2() ? (wsBmiHand ? '手動' : '跟著體重自動算') : '手動輸入'; }
+function wsBmiTag(){
+  const t = $('#wsBmiTag'), auto = !!wsH2() && !wsBmiHand;
+  t.textContent = auto ? '自動算' : '手動';
+  t.classList.toggle('hand', !auto);
+}
 function wsAutoBmi(){
-  const h2 = whH2(), kg = +$('#ws_kg').value;
-  if (h2 && kg && !wsBmiHand) $('#ws_bmi').value = whFmt(Math.round(kg / h2 * 10) / 10);
+  const h2 = wsH2(), kg = +$('#ws_kg').value;
+  if (h2 && kg && !wsBmiHand){ const b = $('#ws_bmi'); b.value = whFmt(Math.round(kg / h2 * 10) / 10); }
+}
+function wsFocus(ip){
+  if (!ip) return;
+  try { ip.focus({preventScroll:false}); } catch(e){ ip.focus(); }
+  try { ip.select(); } catch(e){}
 }
 function openWs(date){
   const d = date || todayStr();
   $('#wsDate').value = d;
   wsFill(d);
   $('#wsMask').classList.add('on');
-}
-function wsStep(k, dir){
-  const ip = $('#ws_' + k), st = DW_M[k].st;
-  let v = whHas(ip.value) && ip.value !== '' ? +ip.value : (whLatest(k) ? +whLatest(k)[k] : 0);
-  v = Math.max(0, Math.round((v + dir*st) * 10) / 10);
-  ip.value = dwNum(k, v);
-  if (k === 'kg') wsAutoBmi();
-  if (k === 'bmi'){ wsBmiHand = true; wsBmiTag(); }
+  wsFocus($('#ws_kg'));
 }
 function wsSave(){
   const date = $('#wsDate').value;
@@ -5713,9 +5949,21 @@ function wsDelete(){
   $('#wsSave').onclick = wsSave;
   $('#wsDel').onclick = wsDelete;
   $('#wsDate').onchange = () => { if ($('#wsDate').value) wsFill($('#wsDate').value); };
-  mk.querySelectorAll('[data-wsp]').forEach(b => b.onclick = () => wsStep(b.dataset.wsp, +b.dataset.d));
-  $('#ws_kg').oninput = wsAutoBmi;
-  $('#ws_bmi').oninput = () => { wsBmiHand = true; wsBmiTag(); };
+  WS_KEYS.forEach((k, i) => {
+    const ip = $('#ws_' + k);
+    ip.addEventListener('focus', () => { try { ip.select(); } catch(e){} });
+    ip.addEventListener('mouseup', e => { if (ip.dataset.sel !== '1'){ ip.dataset.sel = '1'; e.preventDefault(); } });
+    ip.addEventListener('blur', () => { ip.dataset.sel = ''; });
+    ip.addEventListener('input', () => { ip.classList.remove('pre'); });
+    ip.addEventListener('keydown', e => {
+      if (e.key !== 'Enter' || e.isComposing) return;
+      e.preventDefault();
+      const nx = WS_KEYS[i + 1];
+      if (nx) wsFocus($('#ws_' + nx)); else ip.blur();
+    });
+  });
+  $('#ws_kg').addEventListener('input', wsAutoBmi);
+  $('#ws_bmi').addEventListener('input', () => { wsBmiHand = true; wsBmiTag(); });
 })();
 
 /* ── 年度健檢（checkups 集合，每年一筆） ── */
