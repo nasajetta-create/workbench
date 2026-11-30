@@ -959,13 +959,28 @@
   .pp{font-style:normal;}
   body[data-skin="D"] .pp{display:none;}
   body[data-skin="D"] .card.dfx{background:#fff; border:1px solid #D1D1D6; border-radius:.9rem; box-shadow:none; padding:0; overflow:hidden; margin-bottom:1rem;}
-  body[data-skin="D"] .card.dfx > h3{display:flex; align-items:center; flex-wrap:wrap; gap:.3rem .6rem; margin:0; padding:.5rem 1rem; min-height:2.9rem; background:#F7F7F9; border-bottom:1px solid #E5E5EA; font-family:inherit; font-size:1rem; font-weight:800;}
+  body[data-skin="D"] .card.dfx > h3, body[data-skin="D"] .comac .cogh{display:flex; align-items:center; flex-wrap:wrap; gap:.3rem .6rem; margin:0; padding:.5rem 1rem; min-height:2.9rem; background:#F7F7F9; border-bottom:1px solid #E5E5EA; font-family:inherit; font-size:1rem; font-weight:800;}
   body[data-skin="D"] .card.dfx > h3 .pn{display:inline-block; margin-left:auto; font-size:.75rem; color:#8E8E93; font-weight:600; text-align:right;}
   body[data-skin="D"] .card.dfx > h3 .pn + .sp{margin-left:.4rem;}
   body[data-skin="D"] .card.dfx > h3 .sp .btn{position:relative;}
   body[data-skin="D"] .card.dfx > h3 .sp .btn::before{content:''; position:absolute; inset:-.55rem -.2rem;}
   body[data-skin="D"] .card.dfx > .bd{padding:.5rem 1rem .8rem;}
   body[data-skin="D"] .card.dfx.folded > h3, body[data-skin="D"] .card.dfx.afold > h3{margin-bottom:0;}
+  /* W1130-04：主題 D 公司事務 Mac 版——每個類別一個外框＋淺灰標題列（標題列共用上面 .card.dfx > h3 那條），框與框間距 12px；表頭只在最上面一列 */
+  body[data-skin="D"] .comac .cohd{margin:.3rem .9rem 0; border:solid transparent; border-width:0 1px;}   /* 左右留跟下方外框一樣的 1px，欄位才對齊 */
+  body[data-skin="D"] .comac .cohd th{color:#3C3C43; font-weight:700; border-bottom:1px solid #C7C7CC;}
+  body[data-skin="D"] .comac .cogs{display:flex; flex-direction:column; gap:.75rem; padding:.75rem .9rem 1rem;}
+  body[data-skin="D"] .comac .cog{background:#fff; border:1px solid #D1D1D6; border-radius:.75rem; overflow:hidden;}
+  body[data-skin="D"] .comac .cogh{gap:.55rem; flex-wrap:nowrap;}
+  body[data-skin="D"] .comac .cogh u{width:.6875rem; height:.6875rem; border-radius:50%; flex:none;}
+  body[data-skin="D"] .comac .cogh b{font-size:1.0625rem; font-weight:800; color:var(--ink); min-width:0; overflow-wrap:anywhere;}
+  body[data-skin="D"] .comac .cogh span{margin-left:auto; font-size:.8125rem; color:#8E8E93; font-weight:600; white-space:nowrap; font-variant-numeric:tabular-nums;}
+  body[data-skin="D"] .comac .cogh:last-child{border-bottom:0;}
+  body[data-skin="D"] .comac .cogd .cogh{cursor:pointer;}
+  body[data-skin="D"] .comac .cogd .cogh{background:#fff;}   /* W1130-04：已完成框不加淺灰底、字改 14px，不搶類別框 */
+  body[data-skin="D"] .comac .cogd .cogh b{color:#8E8E93; font-weight:700; font-size:.875rem;}
+  body[data-skin="D"] .comac .cog .mtab tr:last-child td{border-bottom:0;}
+  body[data-skin="D"] .comac .cogemp .emp{color:#8E8E93; padding:1.6rem .9rem; text-align:center; font-size:.92rem;}
   /* W1130-02：跟標準比 */
   .sd-grp{border:1px solid var(--line); border-radius:.9rem; overflow:hidden; margin-top:.7rem;}
   .sd-r{display:grid; grid-template-columns:1.4rem minmax(0,1fr) auto; column-gap:.65rem; padding:.75rem .9rem; border-top:1px solid var(--sep); align-items:center;}
@@ -2154,8 +2169,8 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>
 'use strict';
-/* ════════ 艋舺良的工作台 W1130-03（健康頁「日常｜健檢」分段、拿掉體組成六格；財務空區塊併一框；跟標準比色籤只用偏高／標準／偏低；全站日期顯示 2026/11/26；投標大卡那案淡色；案場詳細施工進度併進頂列；設定雲端同步狀態灰字；待辦已完成沒項目不顯示；今天時間軸只列事件＋現在線；這一週已過空日不列；護照章手機一排 3 個；已踏國家目標點了才改；個人頁財務列顯示本月）／W1130-02（記一筆照體重計順序、Enter 跳下一格、無 ± 鍵；肌肉→骨骼肌率、身體年齡→體年齡；健康頁「跟標準比」；主題 D 案場詳細一個外框三欄；投標下方／待辦／財務／健康下半／設定 外框＋淺灰標題列）／W1129-02（主題 D 案場、投標、個人頁改成桌機 Mac 版（分段切換＋側邊欄＋表格、10 格方格）／手機 iPhone 版（倒數小卡＋白色面板）；今天、行事曆外框對齊公司頁；共用 .dmac/.dios）／W1129-01（主題 D 公司事務頁：桌機 Mac 版＝工具列分段切換（全部／本週／逾期）＋左側邊欄類別＋右表格依類別分組；手機 iPhone 版＝最近到期倒數小卡＋白色面板；進度改 10 格長條、用類別顏色；類別可自訂：新增、改名、換色、排序，存 prefs.coCats）／W1127-15（偏好設定逐欄同步：每一欄各自記修改時間，只推真的改過的欄、收雲端逐欄比；自動算的國家數不推；地名快取兩邊合併）／W1127-14（全部表單改成「一個外框＋細線分隔」：左標題右填值，iPhone 日期框不再撐出去重疊）／W1127-13（旅遊頁國家那一排：每一洲自己一列，洲名在左、國家在右邊換行）／W1127-12（雲端同步改「先收再推、只推本機較新的」：不再每次開都重寫全部資料、也不會把雲端較新的蓋回舊的；設定頁「最後收到雲端」只算伺服器真的送來的，寫不進雲端時紅字；本機資料另存 IndexedDB、清掉卡住的同步紀錄）／W1127-07（地圖的字和點大小跟著地圖實際寬度調：手機 2.3 倍、桌機 1 倍、中間的平板照比例，iPad mini 直向不再過大）／W1127-06（地圖城市名不再重疊：只放在點的旁邊，擠不下、會蓋到別的點、會被邊緣切到的先不顯示（點還在），點國家放大就會出來；放大時那一國的城市先排）／W1127-05（足跡：地圖移到上面；國家收成一排、城市清單預設收起；點國家（地圖上或那一排）→地圖放大到那一國，再點一次或按「看全部」回來；展開清單裡的國家也會跟著放大）／W1127-04（地名表補 178 處：廣州、深圳等中國城市、芭達雅等泰國、東南亞、歐美澳常見旅遊地）／W1127-03（足跡國家／城市改成收折列表：每國一行（前三城＋座數），點開看全部；地名辨識：補日本四國、九州、熊本、青森、十和田等 36 處，認不得的名稱當城市放「其他」，舊補登裡不是國名的自動搬到城市）／W1127-02（補登城市畫航線：每個國家一條、終點 600 km 內不重畫；點「以前去過」的章→補上日期視窗（城市國家先帶好、已完成先勾），存檔後補登自動減一次）／W1127-01（Google 行事曆完全自動：勾選的日曆寫 meta/gcalcfg，Worker 每 30 分鐘抓好放 meta/gcalcache，不用開網頁也更新；補登城市也蓋護照章「以前去過」；地標補畫米蘭、佛羅倫斯、威尼斯、羅馬、梵蒂岡、里斯本、波多）／W1126-22（旅遊頁補登改成城市或國家、同城再補登＝×2、桌機地圖也放大到去過範圍、城市名避免重疊）／W1126-21（旅遊頁：近期｜想去兩欄、我的足跡＋世界地圖、護照章含地標；旅程加國家／城市；已踏國家自動算＋補登；新增 lib/worldmap.json）／W1126-20（右上日期加西元年份與農曆，兩行）／W1126-19（個人頁待辦：「今天到期」只算今天，逾期另外顯示「逾期 N 件」）／W1126-18（主題 D 全部分頁拿掉卡片框改線條分區；當月清單：行程過了顯示已結束並收起，只有待辦才叫逾期）／W1126-17（個人頁：拿掉大標、標題放大加圖示、鎖頭縮小放標題旁、左待辦右三張）／W1126-16（Google 行事曆過期後，點頁面第一下自動續連）／W1126-15（旅程：填出發後回程自動帶入出發日、不能選更早；「工程」改名「案場」，案場頁分段 在建案／已完工；沒有進行中投標案時頂部隱藏「投標」、首頁四格變三格、公司事務頁最上面多「投標」類）／W1126-14（首頁「這一週」可切 週一～週日／從今天起，預設週一，存 prefs.wkStart）／W1126-13（首頁「這一週」：人員休假「休：」拉到日期那一列）／W1126-12（主題 D 首頁「這一週」：沒行程的日子縮窄、有行程的變寬）／W1126-11（主題 D 首頁最下方加版號小字）／W1126-10（年度健檢 A～E：今年該做的事・自費建議・已知狀況・紅字白話說明・四年趨勢・部位分組・預約勾選・看診摘要・記錄看診・健檢前提醒・搜尋；新增 D.ckplan→meta/ckplan）／W1126-09（年度健檢超過 4 年：最近 3 年＋更早下拉）／W1126-08（首頁加小工具捷徑：PDF 解密）／W1126-07（主題 D 設為預設：每台裝置一次性切到 D）／W1126-06（健康頁新版套用到 A/B/C 主題）／W1126-05（設定頁加「小工具・移除 PDF 密碼」入口 pdfunlock.html）／W1126-04（主題 D 健康頁：體重有感版＋記一筆 7 項＋年度健檢；修 .pipe 投標四格）／W1126-03（W1126-02 主題 D＋合併 W0928-02 體重多指標目標值＋達標預估＋BMI 目標自動換算） ════════ */
-const VERSION = 'W1130-03';
+/* ════════ 艋舺良的工作台 W1130-04（主題 D 公司事務 Mac 版：每個類別一個外框＋淺灰標題列 17px）／W1130-03（健康頁「日常｜健檢」分段、拿掉體組成六格；財務空區塊併一框；跟標準比色籤只用偏高／標準／偏低；全站日期顯示 2026/11/26；投標大卡那案淡色；案場詳細施工進度併進頂列；設定雲端同步狀態灰字；待辦已完成沒項目不顯示；今天時間軸只列事件＋現在線；這一週已過空日不列；護照章手機一排 3 個；已踏國家目標點了才改；個人頁財務列顯示本月）／W1130-02（記一筆照體重計順序、Enter 跳下一格、無 ± 鍵；肌肉→骨骼肌率、身體年齡→體年齡；健康頁「跟標準比」；主題 D 案場詳細一個外框三欄；投標下方／待辦／財務／健康下半／設定 外框＋淺灰標題列）／W1129-02（主題 D 案場、投標、個人頁改成桌機 Mac 版（分段切換＋側邊欄＋表格、10 格方格）／手機 iPhone 版（倒數小卡＋白色面板）；今天、行事曆外框對齊公司頁；共用 .dmac/.dios）／W1129-01（主題 D 公司事務頁：桌機 Mac 版＝工具列分段切換（全部／本週／逾期）＋左側邊欄類別＋右表格依類別分組；手機 iPhone 版＝最近到期倒數小卡＋白色面板；進度改 10 格長條、用類別顏色；類別可自訂：新增、改名、換色、排序，存 prefs.coCats）／W1127-15（偏好設定逐欄同步：每一欄各自記修改時間，只推真的改過的欄、收雲端逐欄比；自動算的國家數不推；地名快取兩邊合併）／W1127-14（全部表單改成「一個外框＋細線分隔」：左標題右填值，iPhone 日期框不再撐出去重疊）／W1127-13（旅遊頁國家那一排：每一洲自己一列，洲名在左、國家在右邊換行）／W1127-12（雲端同步改「先收再推、只推本機較新的」：不再每次開都重寫全部資料、也不會把雲端較新的蓋回舊的；設定頁「最後收到雲端」只算伺服器真的送來的，寫不進雲端時紅字；本機資料另存 IndexedDB、清掉卡住的同步紀錄）／W1127-07（地圖的字和點大小跟著地圖實際寬度調：手機 2.3 倍、桌機 1 倍、中間的平板照比例，iPad mini 直向不再過大）／W1127-06（地圖城市名不再重疊：只放在點的旁邊，擠不下、會蓋到別的點、會被邊緣切到的先不顯示（點還在），點國家放大就會出來；放大時那一國的城市先排）／W1127-05（足跡：地圖移到上面；國家收成一排、城市清單預設收起；點國家（地圖上或那一排）→地圖放大到那一國，再點一次或按「看全部」回來；展開清單裡的國家也會跟著放大）／W1127-04（地名表補 178 處：廣州、深圳等中國城市、芭達雅等泰國、東南亞、歐美澳常見旅遊地）／W1127-03（足跡國家／城市改成收折列表：每國一行（前三城＋座數），點開看全部；地名辨識：補日本四國、九州、熊本、青森、十和田等 36 處，認不得的名稱當城市放「其他」，舊補登裡不是國名的自動搬到城市）／W1127-02（補登城市畫航線：每個國家一條、終點 600 km 內不重畫；點「以前去過」的章→補上日期視窗（城市國家先帶好、已完成先勾），存檔後補登自動減一次）／W1127-01（Google 行事曆完全自動：勾選的日曆寫 meta/gcalcfg，Worker 每 30 分鐘抓好放 meta/gcalcache，不用開網頁也更新；補登城市也蓋護照章「以前去過」；地標補畫米蘭、佛羅倫斯、威尼斯、羅馬、梵蒂岡、里斯本、波多）／W1126-22（旅遊頁補登改成城市或國家、同城再補登＝×2、桌機地圖也放大到去過範圍、城市名避免重疊）／W1126-21（旅遊頁：近期｜想去兩欄、我的足跡＋世界地圖、護照章含地標；旅程加國家／城市；已踏國家自動算＋補登；新增 lib/worldmap.json）／W1126-20（右上日期加西元年份與農曆，兩行）／W1126-19（個人頁待辦：「今天到期」只算今天，逾期另外顯示「逾期 N 件」）／W1126-18（主題 D 全部分頁拿掉卡片框改線條分區；當月清單：行程過了顯示已結束並收起，只有待辦才叫逾期）／W1126-17（個人頁：拿掉大標、標題放大加圖示、鎖頭縮小放標題旁、左待辦右三張）／W1126-16（Google 行事曆過期後，點頁面第一下自動續連）／W1126-15（旅程：填出發後回程自動帶入出發日、不能選更早；「工程」改名「案場」，案場頁分段 在建案／已完工；沒有進行中投標案時頂部隱藏「投標」、首頁四格變三格、公司事務頁最上面多「投標」類）／W1126-14（首頁「這一週」可切 週一～週日／從今天起，預設週一，存 prefs.wkStart）／W1126-13（首頁「這一週」：人員休假「休：」拉到日期那一列）／W1126-12（主題 D 首頁「這一週」：沒行程的日子縮窄、有行程的變寬）／W1126-11（主題 D 首頁最下方加版號小字）／W1126-10（年度健檢 A～E：今年該做的事・自費建議・已知狀況・紅字白話說明・四年趨勢・部位分組・預約勾選・看診摘要・記錄看診・健檢前提醒・搜尋；新增 D.ckplan→meta/ckplan）／W1126-09（年度健檢超過 4 年：最近 3 年＋更早下拉）／W1126-08（首頁加小工具捷徑：PDF 解密）／W1126-07（主題 D 設為預設：每台裝置一次性切到 D）／W1126-06（健康頁新版套用到 A/B/C 主題）／W1126-05（設定頁加「小工具・移除 PDF 密碼」入口 pdfunlock.html）／W1126-04（主題 D 健康頁：體重有感版＋記一筆 7 項＋年度健檢；修 .pipe 投標四格）／W1126-03（W1126-02 主題 D＋合併 W0928-02 體重多指標目標值＋達標預估＋BMI 目標自動換算） ════════ */
+const VERSION = 'W1130-04';
 const GCAL_CLIENT_ID = '654856338073-ukdt5nvtc8riq2010lado0i0n5vuhcfl.apps.googleusercontent.com';
 const FB_CONFIG = {
   apiKey: "AIzaSyDG8bj4wB289Mzb05LsHjLfR0ofiTjyFoU",
@@ -5428,18 +5443,21 @@ function coRenderD(){
   const trow = c => { const l = coLeft(c), col = coColOf(c.cat);
     return `<tr data-co="${esc(c.id)}"${c.done ? ' class="dn"' : ''}><td class="nm">${esc(c.title)}${c.note ? `<small>${esc(c.note)}</small>` : ''}</td><td class="dt${!c.due ? ' z' : ''}">${coDateTxt(c)}</td><td class="lf ${l.cls}">${l.t}</td><td class="pg">${coSeg(c.done ? 100 : c.pct, col)}${coPctTxt(c)}</td></tr>`; };
   const gs = groupsOf(list);
-  const body = gs.length ? gs.map(g => `<tr class="gh"><td colspan="4" style="color:${coColOf(g.n)};">${esc(g.n)}<span>${g.its.length} 件</span></td></tr>` + g.its.map(trow).join('')).join('')
-    : `<tr class="emp"><td colspan="4">${coFil === 'late' ? '沒有逾期的事項' : coFil === 'week' ? '本週沒有到期的事項' : '沒有進行中的事項'}</td></tr>`;
+  /* W1130-04：每個類別自成一個外框；框頂淺灰標題列（類別色小圓點＋名稱 17px 粗體深色字＋右邊灰字 N 件）；表頭只在最上面一列 */
+  const COLS = '<colgroup><col><col style="width:7.5rem"><col style="width:5.5rem"><col style="width:10.5rem"></colgroup>';
+  const gbox = g => `<section class="cog" data-cog="${esc(g.n)}"><div class="cogh"><u style="background:${coColOf(g.n)};"></u><b>${esc(g.n)}</b><span>${g.its.length} 件</span></div><table class="mtab">${COLS}<tbody>${g.its.map(trow).join('')}</tbody></table></section>`;
+  const body = gs.length ? gs.map(gbox).join('')
+    : `<section class="cog cogemp"><div class="emp">${coFil === 'late' ? '沒有逾期的事項' : coFil === 'week' ? '本週沒有到期的事項' : '沒有進行中的事項'}</div></section>`;
   const dn = coSel ? done.filter(c => c.cat === coSel) : done;
-  const dRows = dn.length ? `<tr class="gh dg" id="coDoneTg"><td colspan="4">已完成 ${dn.length} 件 ${coDoneOpen ? '▾' : '▸'}</td></tr>` + (coDoneOpen ? dn.map(trow).join('') : '') : '';
+  const dRows = dn.length ? `<section class="cog cogd"><div class="cogh" id="coDoneTg" role="button"><b>已完成 ${dn.length} 件 ${coDoneOpen ? '▾' : '▸'}</b></div>${coDoneOpen ? `<table class="mtab">${COLS}<tbody>${dn.map(trow).join('')}</tbody></table>` : ''}</section>` : '';
   const fb = (k, t, n) => `<button data-cof="${k}" class="${coFil === k ? 'on' : ''}${k === 'late' && n ? ' r' : ''}">${t} <span>${n}</span></button>`;
   const side = (n, label, col, c) => `<button class="msi${coSel === n ? ' on' : ''}${c ? '' : ' z'}" data-cosel="${esc(n)}"><u style="background:${col};"></u><span>${esc(label)}</span><small>${c}</small></button>`;
   const nxBox = nx ? (() => { const l = coLeft(nx); return `<div class="mnx" data-co="${esc(nx.id)}"><div class="k">最近到期</div><div class="t">${esc(nx.title)}</div><div class="s ${l.cls}">${mdS(nx.due)}・${l.cls === 'late' ? l.t : l.t === '今天' ? '今天到期' : '剩 ' + l.t}</div></div>`; })() : '';
   const mac = `<div class="comac">
     <div class="mtb"><h2>公司事務</h2><div class="mseg">${fb('all', '全部', act.length)}${fb('week', '本週', wk.length)}${fb('late', '逾期', od.length)}</div><button class="btn pri coAddB">＋ 新增</button></div>
     <div class="mbd"><nav class="msb">${nxBox}<div class="msh">類別</div>${side('', '全部', '#8E8E93', act.length)}${cats.map(n => side(n, n, coColOf(n), cnt(n))).join('')}<button class="msi med coCatEd">＋ 編輯類別</button></nav>
-      <div class="mtw"><table class="mtab"><colgroup><col><col style="width:7.5rem"><col style="width:5.5rem"><col style="width:10.5rem"></colgroup>
-        <thead><tr><th>事項</th><th>期限</th><th>剩餘</th><th>進度</th></tr></thead><tbody>${body}${dRows}</tbody></table></div></div></div>`;
+      <div class="mtw"><div class="cohd"><table class="mtab">${COLS}<thead><tr><th>事項</th><th>期限</th><th>剩餘</th><th>進度</th></tr></thead></table></div>
+        <div class="cogs">${body}${dRows}</div></div></div></div>`;
   /* ── 手機：iPhone 版 ── */
   const hero = nx ? (() => { const l = coLeft(nx);
       return `<div class="ipn ihero" data-co="${esc(nx.id)}"><div class="tx"><div class="k">最近到期・<i style="color:${coColOf(nx.cat)};">${esc(nx.cat)}</i></div><div class="t">${esc(nx.title)}</div><div class="s">${coDateTxt(nx)}</div></div>
