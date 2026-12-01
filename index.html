@@ -1561,6 +1561,54 @@
     body[data-skin="D"] .dw-wk small{font-size:.6875rem;}
     body[data-skin="D"] .me-rg.cpc b{font-size:.6875rem;}
   }
+  /* ════ W1201-01 血壓：平均表＋每日清單 ════ */
+  .bpx-avg{width:100%; border:1px solid var(--line); border-collapse:separate; border-spacing:0; table-layout:fixed; font-variant-numeric:tabular-nums;}
+  .bpx-avg th, .bpx-avg td{padding:.5rem .3rem; text-align:center; font-size:.95rem; border-top:1px solid var(--hair); border-left:1px solid var(--hair); line-height:1.3;}
+  .bpx-avg thead th{border-top:none; font-size:.78rem; font-weight:700; color:var(--sub); background:var(--tint);}
+  .bpx-avg tr > :first-child{border-left:none;}
+  .bpx-avg th.rh{width:3.4rem; font-size:.82rem; font-weight:700; color:var(--sub); text-align:left; padding-left:.65rem;}
+  .bpx-v{font-weight:700; color:var(--ink);}
+  .bpx-v.hot{color:var(--urgent);}
+  .bpx-na{color:var(--sub);}
+  .bpx-lv{display:flex; align-items:center; flex-wrap:nowrap; gap:.25rem .6rem; margin-top:.35rem; font-size:.8rem; color:var(--sub);}
+.bpx-lv > span{flex:1 1 auto; min-width:0; line-height:1.4;}
+  .bpx-lv input{flex:1 1 auto; min-width:0; padding:.35rem .5rem; font-size:.88rem; min-height:2.75rem;}
+  .bpx-b{min-height:2.75rem; padding:.3rem .9rem; font-size:.85rem; white-space:nowrap;}
+  .bpx-form{margin-top:.4rem;}
+  .bpx-form input{min-height:2.75rem;}
+  .bpx-list{margin-top:.75rem; border:1px solid var(--line); overflow:hidden; font-variant-numeric:tabular-nums;}
+  .bpx-hd, .bpx-row{display:grid; grid-template-columns:4.6rem 1fr 1fr 1.5rem; align-items:center; column-gap:.4rem; padding:0 .65rem;}
+  .bpx-hd{background:var(--tint); font-size:.78rem; font-weight:700; color:var(--sub); padding-top:.4rem; padding-bottom:.4rem;}
+  .bpx-day{border-top:1px solid var(--hair);}
+  .bpx-row{width:100%; min-height:3rem; background:none; border:none; color:var(--ink); text-align:left; font:inherit; cursor:pointer; padding-top:.3rem; padding-bottom:.3rem;}
+  .bpx-row:hover{background:var(--tint);}
+  .bpx-row .dt{font-size:.92rem; font-weight:700; white-space:nowrap;}
+  .bpx-row .dt small{font-size:.78rem; font-weight:600; color:var(--sub); margin-left:.1rem;}
+  .bpx-row .c{font-size:.95rem; min-width:0;}
+  .bpx-row .c small{font-size:.75rem; color:var(--sub); margin-left:.3rem; white-space:nowrap;}
+  .bpx-no{color:var(--sub); font-size:.85rem;}
+  .bpx-row .ar{display:flex; justify-content:center; color:var(--sub);}
+  .bpx-row .ar .ic{width:1.1rem; height:1.1rem; transition:transform .15s;}
+  .bpx-day.open .bpx-row .ar .ic{transform:rotate(180deg);}
+  .bpx-day.open{background:var(--tint);}
+  .bpx-det{padding:0 .65rem .5rem 5.4rem; display:grid; gap:.3rem;}
+  .bpx-g .gh{font-size:.78rem; font-weight:700; color:var(--sub); padding:.3rem 0 .1rem;}
+  .bpx-g .gn{padding:.2rem 0 .4rem;}
+  .bpx-it{display:grid; grid-template-columns:3.2rem 4.4rem 1fr 2.75rem; align-items:center; column-gap:.4rem; min-height:2.75rem; border-top:1px solid var(--hair); font-size:.92rem;}
+  .bpx-it .tm{color:var(--sub); font-size:.85rem;}
+  .bpx-it .pl{color:var(--sub); font-size:.85rem; white-space:nowrap;}
+  .bpx-del{width:2.75rem; height:2.75rem; display:flex; align-items:center; justify-content:center; background:none; border:none; color:var(--sub); cursor:pointer;}
+  .bpx-del:hover{color:var(--urgent);}
+  .bpx-del .ic{width:1rem; height:1rem;}
+  .bpx-more{display:flex; align-items:center; gap:.6rem; margin-top:.5rem; font-size:.8rem; color:var(--sub);}
+  @media (max-width:520px){
+    .bpx-det{padding-left:.65rem;}
+    .bpx-hd, .bpx-row{grid-template-columns:4.1rem 1fr 1fr 1.25rem; column-gap:.3rem; padding-left:.5rem; padding-right:.5rem;}
+    .bpx-row .c small{display:block; margin-left:0;}
+  }
+  body[data-skin="D"] .bpx-avg, body[data-skin="D"] .bpx-list{border-radius:.85rem;}
+  body[data-skin="D"] .bpx-avg thead th:first-child{border-top-left-radius:.85rem;} body[data-skin="D"] .bpx-avg thead th:last-child{border-top-right-radius:.85rem;}
+  body[data-skin="D"] .bpx-avg{overflow:hidden;}
 </style>
 </head>
 <body data-skin="A">
@@ -2178,7 +2226,7 @@
 <script>
 'use strict';
 /* ════════ 艋舺良的工作台 W1130-05（主題 D Mac 版分組外框同色系：公司事務、案場、投標、個人待辦，標題列組色 14%、事項列 6%）／W1130-04（主題 D 公司事務 Mac 版：每個類別一個外框＋淺灰標題列 17px）／W1130-03（健康頁「日常｜健檢」分段、拿掉體組成六格；財務空區塊併一框；跟標準比色籤只用偏高／標準／偏低；全站日期顯示 2026/11/26；投標大卡那案淡色；案場詳細施工進度併進頂列；設定雲端同步狀態灰字；待辦已完成沒項目不顯示；今天時間軸只列事件＋現在線；這一週已過空日不列；護照章手機一排 3 個；已踏國家目標點了才改；個人頁財務列顯示本月）／W1130-02（記一筆照體重計順序、Enter 跳下一格、無 ± 鍵；肌肉→骨骼肌率、身體年齡→體年齡；健康頁「跟標準比」；主題 D 案場詳細一個外框三欄；投標下方／待辦／財務／健康下半／設定 外框＋淺灰標題列）／W1129-02（主題 D 案場、投標、個人頁改成桌機 Mac 版（分段切換＋側邊欄＋表格、10 格方格）／手機 iPhone 版（倒數小卡＋白色面板）；今天、行事曆外框對齊公司頁；共用 .dmac/.dios）／W1129-01（主題 D 公司事務頁：桌機 Mac 版＝工具列分段切換（全部／本週／逾期）＋左側邊欄類別＋右表格依類別分組；手機 iPhone 版＝最近到期倒數小卡＋白色面板；進度改 10 格長條、用類別顏色；類別可自訂：新增、改名、換色、排序，存 prefs.coCats）／W1127-15（偏好設定逐欄同步：每一欄各自記修改時間，只推真的改過的欄、收雲端逐欄比；自動算的國家數不推；地名快取兩邊合併）／W1127-14（全部表單改成「一個外框＋細線分隔」：左標題右填值，iPhone 日期框不再撐出去重疊）／W1127-13（旅遊頁國家那一排：每一洲自己一列，洲名在左、國家在右邊換行）／W1127-12（雲端同步改「先收再推、只推本機較新的」：不再每次開都重寫全部資料、也不會把雲端較新的蓋回舊的；設定頁「最後收到雲端」只算伺服器真的送來的，寫不進雲端時紅字；本機資料另存 IndexedDB、清掉卡住的同步紀錄）／W1127-07（地圖的字和點大小跟著地圖實際寬度調：手機 2.3 倍、桌機 1 倍、中間的平板照比例，iPad mini 直向不再過大）／W1127-06（地圖城市名不再重疊：只放在點的旁邊，擠不下、會蓋到別的點、會被邊緣切到的先不顯示（點還在），點國家放大就會出來；放大時那一國的城市先排）／W1127-05（足跡：地圖移到上面；國家收成一排、城市清單預設收起；點國家（地圖上或那一排）→地圖放大到那一國，再點一次或按「看全部」回來；展開清單裡的國家也會跟著放大）／W1127-04（地名表補 178 處：廣州、深圳等中國城市、芭達雅等泰國、東南亞、歐美澳常見旅遊地）／W1127-03（足跡國家／城市改成收折列表：每國一行（前三城＋座數），點開看全部；地名辨識：補日本四國、九州、熊本、青森、十和田等 36 處，認不得的名稱當城市放「其他」，舊補登裡不是國名的自動搬到城市）／W1127-02（補登城市畫航線：每個國家一條、終點 600 km 內不重畫；點「以前去過」的章→補上日期視窗（城市國家先帶好、已完成先勾），存檔後補登自動減一次）／W1127-01（Google 行事曆完全自動：勾選的日曆寫 meta/gcalcfg，Worker 每 30 分鐘抓好放 meta/gcalcache，不用開網頁也更新；補登城市也蓋護照章「以前去過」；地標補畫米蘭、佛羅倫斯、威尼斯、羅馬、梵蒂岡、里斯本、波多）／W1126-22（旅遊頁補登改成城市或國家、同城再補登＝×2、桌機地圖也放大到去過範圍、城市名避免重疊）／W1126-21（旅遊頁：近期｜想去兩欄、我的足跡＋世界地圖、護照章含地標；旅程加國家／城市；已踏國家自動算＋補登；新增 lib/worldmap.json）／W1126-20（右上日期加西元年份與農曆，兩行）／W1126-19（個人頁待辦：「今天到期」只算今天，逾期另外顯示「逾期 N 件」）／W1126-18（主題 D 全部分頁拿掉卡片框改線條分區；當月清單：行程過了顯示已結束並收起，只有待辦才叫逾期）／W1126-17（個人頁：拿掉大標、標題放大加圖示、鎖頭縮小放標題旁、左待辦右三張）／W1126-16（Google 行事曆過期後，點頁面第一下自動續連）／W1126-15（旅程：填出發後回程自動帶入出發日、不能選更早；「工程」改名「案場」，案場頁分段 在建案／已完工；沒有進行中投標案時頂部隱藏「投標」、首頁四格變三格、公司事務頁最上面多「投標」類）／W1126-14（首頁「這一週」可切 週一～週日／從今天起，預設週一，存 prefs.wkStart）／W1126-13（首頁「這一週」：人員休假「休：」拉到日期那一列）／W1126-12（主題 D 首頁「這一週」：沒行程的日子縮窄、有行程的變寬）／W1126-11（主題 D 首頁最下方加版號小字）／W1126-10（年度健檢 A～E：今年該做的事・自費建議・已知狀況・紅字白話說明・四年趨勢・部位分組・預約勾選・看診摘要・記錄看診・健檢前提醒・搜尋；新增 D.ckplan→meta/ckplan）／W1126-09（年度健檢超過 4 年：最近 3 年＋更早下拉）／W1126-08（首頁加小工具捷徑：PDF 解密）／W1126-07（主題 D 設為預設：每台裝置一次性切到 D）／W1126-06（健康頁新版套用到 A/B/C 主題）／W1126-05（設定頁加「小工具・移除 PDF 密碼」入口 pdfunlock.html）／W1126-04（主題 D 健康頁：體重有感版＋記一筆 7 項＋年度健檢；修 .pipe 投標四格）／W1126-03（W1126-02 主題 D＋合併 W0928-02 體重多指標目標值＋達標預估＋BMI 目標自動換算） ════════ */
-const VERSION = 'W1130-05';
+const VERSION = 'W1201-01';
 const GCAL_CLIENT_ID = '654856338073-ukdt5nvtc8riq2010lado0i0n5vuhcfl.apps.googleusercontent.com';
 const FB_CONFIG = {
   apiKey: "AIzaSyDG8bj4wB289Mzb05LsHjLfR0ofiTjyFoU",
@@ -3549,6 +3597,94 @@ function whHomeTxt(){
   if (st.hit) return '<span class="ltag">已達標</span>';
   return `目標 ${whFmt(st.tgt)}・差 ${whFmt(Math.abs(st.cur - st.tgt))}` + (st.dir==='near'||st.dir==='away' ? ' ' + whTag(st) : '');
 }
+/* ══ W1201-01 血壓：平均表（近 7 天／近 30 天／上次回診後）＋每日清單（點一行展開） ══ */
+let bpDays = 14;                 // 清單顯示幾個「有資料的日子」，看更早每次 +30
+const bpOpen = new Set();        // 展開中的日期
+let bpLvEdit = false;            // 正在改回診日
+function bpTime(b){              // 量測時間 'HH:MM'：time 欄 → 歐姆龍 id → 沒有
+  if (b.time && /^\d{1,2}:\d{2}$/.test(b.time)) return b.time.padStart(5, '0');
+  const m = /^om_\d{8}_(\d{4})/.exec(b.id || '');
+  return m ? m[1].slice(0,2) + ':' + m[1].slice(2) : '';
+}
+function bpSlot(b){ const t = bpTime(b); return t ? (t < '12:00' ? 'am' : 'pm') : (b.ampm === 'am' ? 'am' : 'pm'); }
+function bpHot(s, d){ const H = D.prefs.health; return s >= (+H.bpSys||130) || d >= (+H.bpDia||80); }
+function bpAvg(arr){             // {s,d,p,n}；p＝有填脈搏的平均
+  if (!arr.length) return null;
+  const ps = arr.filter(b => +b.pulse > 0);
+  return {s: Math.round(arr.reduce((t,b)=>t+(+b.sys||0),0)/arr.length), d: Math.round(arr.reduce((t,b)=>t+(+b.dia||0),0)/arr.length),
+          p: ps.length ? Math.round(ps.reduce((t,b)=>t+(+b.pulse),0)/ps.length) : null, n: arr.length};
+}
+function bpVal(a){ return a ? `<b class="bpx-v${bpHot(a.s,a.d)?' hot':''}">${a.s}/${a.d}</b>` : '<span class="bpx-na">—</span>'; }
+function bpDayAgo(n){ const t = new Date(); t.setHours(12,0,0,0); t.setDate(t.getDate()-n); return ymd(t); }
+function renderBP(){
+  const box = $('#bpBox'); if (!box) return;
+  const H = D.prefs.health;
+  const all = aliveBP();
+  const lv = /^\d{4}-\d{2}-\d{2}$/.test(H.lastVisit || '') ? H.lastVisit : '';
+  const cols = [{t:'近 7 天', from:bpDayAgo(6)}, {t:'近 30 天', from:bpDayAgo(29)}, lv ? {t:'上次回診後', from:lv} : {t:'近 90 天', from:bpDayAgo(89)}];
+  const st = cols.map(c => { const r = all.filter(b => b.date >= c.from);
+    return {am: bpAvg(r.filter(b => bpSlot(b) === 'am')), pm: bpAvg(r.filter(b => bpSlot(b) === 'pm')), all: bpAvg(r)}; });
+  const lvTxt = lv ? lv.replace(/-/g,'/') : '';
+  box.innerHTML =
+    `<table class="bpx-avg"><thead><tr><th class="rh"></th>${cols.map(c => `<th>${c.t}</th>`).join('')}</tr></thead><tbody>
+      <tr><th class="rh">早上</th>${st.map(x => `<td data-bpc="am">${bpVal(x.am)}</td>`).join('')}</tr>
+      <tr><th class="rh">晚上</th>${st.map(x => `<td data-bpc="pm">${bpVal(x.pm)}</td>`).join('')}</tr>
+      <tr><th class="rh">脈搏</th>${st.map(x => `<td data-bpc="p">${x.all && x.all.p ? x.all.p : '<span class="bpx-na">—</span>'}</td>`).join('')}</tr>
+      <tr><th class="rh">次數</th>${st.map(x => `<td data-bpc="n">${x.all ? x.all.n : '<span class="bpx-na">—</span>'}</td>`).join('')}</tr>
+    </tbody></table>
+    <div class="bpx-lv" id="bpLv">${bpLvEdit
+      ? `<input type="date" id="bpLvIn" value="${lv}" max="${todayStr()}" aria-label="上次回診日"><button class="btn bpx-b" id="bpLvSave">儲存</button><button class="btn bpx-b" id="bpLvCancel">取消</button>`
+      : (lv ? `<span>上次回診 ${lvTxt}（回診平均從這天算起）</span><button class="btn bpx-b" id="bpLvEdit">改日期</button>`
+            : `<span>標準 ${H.bpSys}/${H.bpDia}・還沒設上次回診日</span><button class="btn bpx-b" id="bpLvEdit">設定回診日</button>`)}</div>
+    <div class="iform bpx-form"><input type="number" id="bpSys" placeholder="收縮" inputmode="numeric"><input type="number" id="bpDia" placeholder="舒張" inputmode="numeric"><input type="number" id="bpPulse" placeholder="脈搏" inputmode="numeric"><button class="btn bpx-b" id="bpSave">記錄</button></div>
+    <div id="bpList"></div>`;
+  $('#bpLvEdit') && ($('#bpLvEdit').onclick = () => { bpLvEdit = true; renderBP(); const ip = $('#bpLvIn'); if (ip) ip.focus(); });
+  $('#bpLvCancel') && ($('#bpLvCancel').onclick = () => { bpLvEdit = false; renderBP(); });
+  $('#bpLvSave') && ($('#bpLvSave').onclick = () => {
+    const v = $('#bpLvIn').value;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(v)){ toast('請選回診日期'); return; }
+    D.prefs.health.lastVisit = v; bpLvEdit = false;
+    D.prefs.mt = now(); save(); fbPushPrefs(); renderBP(); toast('回診日已更新');
+  });
+  $('#bpSave').onclick = () => {
+    const sys = +$('#bpSys').value, dia = +$('#bpDia').value, pulse = +$('#bpPulse').value || null;
+    if (!sys || !dia){ toast('收縮壓和舒張壓都要填'); return; }
+    const d = new Date(), time = String(d.getHours()).padStart(2,'0') + ':' + String(d.getMinutes()).padStart(2,'0');
+    const b = {id:uid(), sys, dia, pulse, date:todayStr(), time, ampm: d.getHours() < 12 ? 'am' : 'pm', rv:1, mt:now(), del:false};
+    D.bp.push(b); save(); fbPushDoc('bp', b); renderHealthPage(); toast('血壓已記錄');
+  };
+  renderBPList();
+}
+function renderBPList(){
+  const el = $('#bpList'); if (!el) return;
+  const by = {};
+  aliveBP().forEach(b => { (by[b.date] = by[b.date] || []).push(b); });
+  const days = Object.keys(by).sort().reverse();
+  if (!days.length){ el.innerHTML = '<div class="empty">還沒有血壓記錄</div>'; return; }
+  const show = days.slice(0, bpDays);
+  const it = b => { const t = bpTime(b);
+    return `<div class="bpx-it"><span class="tm">${t}</span><b class="bpx-v${bpHot(b.sys,b.dia)?' hot':''}">${b.sys}/${b.dia}</b><span class="pl">${b.pulse ? '脈 ' + b.pulse : ''}</span><button class="bpx-del" data-bpdel="${esc(b.id)}" aria-label="刪除這筆" title="刪除"><svg class="ic"><use href="#i-close"></use></svg></button></div>`; };
+  const cell = arr => { const a = bpAvg(arr); return a ? `${bpVal(a)}<small>${a.n} 次</small>` : '<span class="bpx-no">沒量</span>'; };
+  el.innerHTML = `<div class="bpx-list"><div class="bpx-hd"><span>日期</span><span>早上</span><span>晚上</span><span></span></div>` +
+    show.map(dt => {
+      const arr = by[dt].slice().sort((a,b) => (bpTime(a)||'99') < (bpTime(b)||'99') ? -1 : (bpTime(a)||'99') > (bpTime(b)||'99') ? 1 : 0);
+      const am = arr.filter(b => bpSlot(b) === 'am'), pm = arr.filter(b => bpSlot(b) === 'pm'), op = bpOpen.has(dt);
+      const wd = WD[new Date(dt + 'T00:00:00').getDay()];
+      return `<div class="bpx-day${op?' open':''}" data-bpday="${dt}"><button class="bpx-row" data-bptg="${dt}" aria-expanded="${op}">` +
+        `<span class="dt">${dt.slice(5,7)}/${dt.slice(8,10)} <small>${wd}</small></span><span class="c" data-bpcell="am">${cell(am)}</span><span class="c" data-bpcell="pm">${cell(pm)}</span>` +
+        `<span class="ar"><svg class="ic"><use href="#i-down"></use></svg></span></button>` +
+        (op ? `<div class="bpx-det">` + [['am','早上',am],['pm','晚上',pm]].map(([k,t,a]) =>
+          `<div class="bpx-g" data-bpg="${k}"><div class="gh">${t}</div>${a.length ? a.map(it).join('') : '<div class="bpx-no gn">沒量</div>'}</div>`).join('') + `</div>` : '') +
+        `</div>`;
+    }).join('') + `</div>` +
+    (days.length > show.length ? `<div class="bpx-more"><button class="btn bpx-b" id="bpMore">看更早（再 30 天）</button><span>還有 ${days.length - show.length} 天</span></div>` : '');
+  el.querySelectorAll('[data-bptg]').forEach(x => x.onclick = () => { const d = x.dataset.bptg; bpOpen.has(d) ? bpOpen.delete(d) : bpOpen.add(d); renderBPList(); });
+  $('#bpMore') && ($('#bpMore').onclick = () => { bpDays += 30; renderBPList(); });
+  el.querySelectorAll('[data-bpdel]').forEach(x => x.onclick = () => {
+    const b = D.bp.find(v => v.id === x.dataset.bpdel);
+    if (b && confirm('刪除這筆血壓？')){ b.del = true; b.rv = (+b.rv||0) + 1; b.mt = now(); save(); fbPushDoc('bp', b); renderHealthPage(); }
+  });
+}
 function renderHealthPage(){
   const locked = D.settings.pin && D.settings.lockHealth && !sessionStorage.getItem('wb_health_ok');
   $('#healthLock').style.display = locked ? '' : 'none';
@@ -3666,34 +3802,9 @@ function renderHealthPage(){
     if (!n){ toast('目標沒有變更'); return; }
     D.prefs.mt = now(); save(); fbPushPrefs(); renderHealthPage(); toast('目標已儲存');
   };
-  /* ── 【54】血壓 ── */
+  /* ── 【54】血壓（W1201-01：平均表＋上次回診＋每日清單） ── */
   const H = D.prefs.health;
-  const bps = aliveBP().sort((a,b)=> (a.date+(a.ampm||'')) < (b.date+(b.ampm||'')) ? -1 : 1);
-  const bcur = bps[bps.length-1];
-  const c7 = ymd(new Date(Date.now()-7*86400000));
-  const b7 = bps.filter(b => b.date >= c7);
-  const avg = k => b7.length ? Math.round(b7.reduce((s,b)=>s+(+b[k]||0),0)/b7.length) : null;
-  const a7s = avg('sys'), a7d = avg('dia');
-  const hot = (s,d) => (s >= H.bpSys || d >= H.bpDia);
-  $('#bpBox').innerHTML =
-    `<div class="cols" style="display:flex; gap:8px;">
-      <div style="flex:1; border:1px solid var(--line); padding:6px; text-align:center;"><div style="font-size:.70rem; color:var(--sub);">最近</div><b style="${bcur&&hot(bcur.sys,bcur.dia)?'color:var(--urgent);':''}">${bcur?bcur.sys+'/'+bcur.dia:'—'}</b><div style="font-size:.70rem; color:var(--sub);">${bcur?mdw(bcur.date)+(bcur.ampm==='am'?' 早':' 晚'):''}</div></div>
-      <div style="flex:1; border:1px solid var(--line); padding:6px; text-align:center;"><div style="font-size:.70rem; color:var(--sub);">7日平均</div><b style="${a7s&&hot(a7s,a7d)?'color:var(--urgent);':''}">${a7s?a7s+'/'+a7d:'—'}</b><div style="font-size:.70rem; color:var(--sub);">${a7s&&hot(a7s,a7d)?'超標（'+H.bpSys+'/'+H.bpDia+'）':'標準 '+H.bpSys+'/'+H.bpDia}</div></div>
-      <div style="flex:1; border:1px solid var(--line); padding:6px; text-align:center;"><div style="font-size:.70rem; color:var(--sub);">脈搏</div><b>${bcur&&bcur.pulse?bcur.pulse:'—'}</b><div style="font-size:.70rem; color:var(--sub);">${b7.length} 筆/7日</div></div>
-    </div>
-    <div class="iform"><input type="number" id="bpSys" placeholder="收縮" style="max-width:76px;"><input type="number" id="bpDia" placeholder="舒張" style="max-width:76px;"><input type="number" id="bpPulse" placeholder="脈搏" style="max-width:70px;"><button class="btn pri" id="bpSave">記錄</button></div>` +
-    (bps.length ? `<ul class="list">` + bps.slice(-4).reverse().map(b =>
-      `<li><span>${mdw(b.date)} ${b.ampm==='am'?'早':'晚'}</span><span class="due" style="${hot(b.sys,b.dia)?'color:var(--urgent); font-weight:700;':''}">${b.sys}/${b.dia}${b.pulse?'・'+b.pulse:''}</span><button class="btn" style="padding:0 8px; font-size:.75rem;" data-bpdel="${b.id}">✕</button></li>`).join('') + `</ul>` : '');
-  $('#bpSave').onclick = () => {
-    const sys = +$('#bpSys').value, dia = +$('#bpDia').value, pulse = +$('#bpPulse').value || null;
-    if (!sys || !dia){ toast('收縮壓和舒張壓都要填'); return; }
-    const b = {id:uid(), sys, dia, pulse, date:todayStr(), ampm: new Date().getHours() < 12 ? 'am' : 'pm', rv:1, mt:now(), del:false};
-    D.bp.push(b); save(); fbPushDoc('bp', b); renderHealthPage(); toast('血壓已記錄 ✓');
-  };
-  $('#bpBox').querySelectorAll('[data-bpdel]').forEach(x => x.onclick = () => {
-    const b = D.bp.find(v => v.id === x.dataset.bpdel);
-    if (b && confirm('刪除這筆血壓？')){ b.del = true; b.rv++; b.mt = now(); save(); fbPushDoc('bp', b); renderHealthPage(); }
-  });
+  renderBP();
   /* ── 【55】運動 ── */
   const exN = exerciseWeekCount();
   const mon = weekMonday();
